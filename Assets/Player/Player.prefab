@@ -214,6 +214,7 @@ GameObject:
   - component: {fileID: 7065884537941970894}
   - component: {fileID: 4631846947154348158}
   - component: {fileID: 8620691023707094143}
+  - component: {fileID: 8665275091319649540}
   m_Layer: 7
   m_Name: Player
   m_TagString: Player
@@ -446,6 +447,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57331ac2797fd485caff643dbeeb07c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &8665275091319649540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 839978602859707386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3b5ec92bf5fb41e89501b1d94632100, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LeafFadeTarget
+  offset: {x: 0, y: 0}
 --- !u!1 &979618266919138849
 GameObject:
   m_ObjectHideFlags: 0
