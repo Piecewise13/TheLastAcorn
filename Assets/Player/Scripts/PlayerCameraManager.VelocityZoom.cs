@@ -111,6 +111,14 @@ public partial class PlayerCameraManager
         // eases back to the minimum zoom instead of parking on the last speed's framing.
         float size = Mathf.Lerp(MinimumZoom, maxVelocityZoom, Ease(velocityZoomCurve, t));
 
+        // Recording override: one steady lens size in every state, so the framing doesn't breathe
+        // with speed mid-take. Replaces the ramp rather than its floor, because a floor above
+        // maxVelocityZoom would make gliding zoom the camera in.
+        if (DebugSettings.Instance != null && DebugSettings.Instance.OverrideLensSize)
+        {
+            size = DebugSettings.Instance.LensSize;
+        }
+
         if (lastVelocityZoomSize >= 0f)
         {
             if (size < lastVelocityZoomSize - VelocityZoomDirectionEpsilon) velocityZoomTightening = true;

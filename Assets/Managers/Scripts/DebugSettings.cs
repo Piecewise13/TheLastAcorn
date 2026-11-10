@@ -1,4 +1,5 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 using Player;
 
@@ -31,6 +32,22 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
     [Range(0, 7)]
     [SerializeField] private int glidingLevel = 0;
 
+    [Header("Recording")]
+    [Tooltip("Hold the camera at the lens size below while playing — walking, climbing, gliding — " +
+             "instead of the normal speed-driven framing, so footage shows more of the world. Takes " +
+             "effect live. Camera zones (cave rooms), the zoom-out ability, the owl ride and " +
+             "cinematics still take over the camera as usual.")]
+    [SerializeField] private bool overrideLensSize = false;
+
+    [Tooltip("Orthographic half-height (world units from the centre of the screen to the top edge) " +
+             "to hold while the override is on. Bigger shows more.")]
+    [Min(1f)]
+    [SerializeField] private float lensSize = 30f;
+
+    [Tooltip("Hide the HUD (the acorn bar and the life meter) for clean footage. Menus and " +
+             "ability-unlock screens still show. Takes effect live.")]
+    [SerializeField] private bool hideHud = false;
+
     private const string ProductionModeKey = "Debug.ProductionMode";
 
     /// <summary>
@@ -54,6 +71,15 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
     public bool SpawnAtSceneStartOnPlay => ProductionMode || !skipSpawnAtSceneStartOnPlay;
     public bool UnlockAllAbilities => !ProductionMode && unlockAllAbilities;
     public bool OverrideUpgradeLevels => !ProductionMode && overrideUpgradeLevels;
+    public bool OverrideLensSize => !ProductionMode && overrideLensSize;
+    public float LensSize => lensSize;
+    public bool HideHud => !ProductionMode && hideHud;
+
+    // The HUD canvases this component switched off, so turning Hide HUD off again restores exactly
+    // those and never re-enables a canvas a view hid on purpose.
+    private readonly List<Canvas> hiddenHudCanvases = new();
+    private float nextHudScanTime;
+    private const float HudScanInterval = 0.5f;
 
     /// <summary>
     /// The level to force for <paramref name="stat"/>. Only consulted when
@@ -106,6 +132,56 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
             CheckpointManager.Current?.SpawnAtStart(playerTransform.gameObject);
 
         playerStartingPosition = playerTransform.position;
+    }
+
+    private void LateUpdate()
+    {
+        if (Instance != this) return;
+        UpdateHudVisibility();
+    }
+
+    /// <summary>
+    /// Switches the rendering of every HUD view off or back on. Rescans on an interval rather than
+    /// once, because HUD views arrive with scene loads and the view stack. Only the Canvas
+    /// component is toggled, so the views keep running and nothing they animate is fought over.
+    /// </summary>
+    private void UpdateHudVisibility()
+    {
+        if (!HideHud)
+        {
+            if (hiddenHudCanvases.Count > 0) RestoreHud();
+            return;
+        }
+
+        if (Time.unscaledTime < nextHudScanTime) return;
+        nextHudScanTime = Time.unscaledTime + HudScanInterval;
+
+        foreach (ViewBase view in FindObjectsByType<ViewBase>(FindObjectsInactive.Include))
+        {
+            if (view.ViewID != ViewID.HUD) continue;
+
+            // Adding a Canvas turns a plain Transform into a RectTransform, so non-UI views are left alone.
+            if (view.transform is not RectTransform) continue;
+
+            // The HUD view draws through the View Manager's shared canvas, which also draws the menus.
+            // A nested canvas of its own draws exactly as before but can be switched off by itself.
+            Canvas canvas = view.GetComponent<Canvas>();
+            if (canvas == null) canvas = view.gameObject.AddComponent<Canvas>();
+
+            if (!canvas.enabled) continue;
+            canvas.enabled = false;
+            hiddenHudCanvases.Add(canvas);
+        }
+    }
+
+    private void RestoreHud()
+    {
+        foreach (Canvas canvas in hiddenHudCanvases)
+        {
+            if (canvas != null) canvas.enabled = true;
+        }
+
+        hiddenHudCanvases.Clear();
     }
 
     private void OnValidate()
