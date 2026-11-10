@@ -27,6 +27,10 @@ public class ScatterLayer
     [Tooltip("Added to the line's sorting order for this layer, so a slower far layer can draw behind " +
              "a faster near one. Back layers want a lower (more negative) offset.")]
     public int sortingOffset;
+
+    [Tooltip("How much of this layer to keep. 1 spawns every prop, 0.5 keeps about half, 0 spawns " +
+             "none. Thinning only touches this layer; the other layers come out exactly the same.")]
+    [Range(0f, 1f)] public float density = 1f;
 }
 
 /// <summary>
@@ -86,8 +90,9 @@ public class LayeredScatterLine : ScatterLineBase
         // One shared stream across all layers so the whole stack rebuilds identically.
         var rng = new System.Random(seed);
 
-        foreach (ScatterLayer layer in layers)
+        for (int i = 0; i < layers.Count; i++)
         {
+            ScatterLayer layer = layers[i];
             if (layer == null || library.GetPropSet(layer.propSetIndex) == null)
                 continue;
 
@@ -96,11 +101,33 @@ public class LayeredScatterLine : ScatterLineBase
 
             // Layered props take a fixed per-layer factor (no Z spread), so zJitter is 0 and the
             // baked factor is the layer's own. Sorting offsets keep near layers drawing over far ones.
+            int start = placements.Count;
             AppendScatter(placements, layer.propSetIndex, material, 0f, layer.parallaxFactor,
                           sortingOrder + layer.sortingOffset, rng);
+
+            if (layer.density < 1f)
+                Thin(placements, start, layer.density, i);
         }
 
         return placements;
+    }
+
+    /// <summary>
+    /// Drops props appended since <paramref name="start"/> until roughly <paramref name="density"/>
+    /// of them remain. The layer is walked in full first, so the shared stream advances exactly as
+    /// it would at full density; the keep/drop rolls come from a separate per-layer stream. That is
+    /// what lets one layer be thinned without reshuffling the layers after it.
+    /// </summary>
+    private void Thin(List<PropPlacement> placements, int start, float density, int layerIndex)
+    {
+        var keepRng = new System.Random(unchecked(seed * 31 + layerIndex + 1));
+        int write = start;
+        for (int read = start; read < placements.Count; read++)
+        {
+            if (keepRng.NextDouble() < density)
+                placements[write++] = placements[read];
+        }
+        placements.RemoveRange(write, placements.Count - write);
     }
 
     /// <summary>

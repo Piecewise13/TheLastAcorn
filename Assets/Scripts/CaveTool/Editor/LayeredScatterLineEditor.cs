@@ -64,6 +64,7 @@ public class LayeredScatterLineEditor : ScatterLineBaseEditor
             SerializedProperty tierIndex = layer.FindPropertyRelative("materialTierIndex");
             SerializedProperty factor = layer.FindPropertyRelative("parallaxFactor");
             SerializedProperty sortingOffset = layer.FindPropertyRelative("sortingOffset");
+            SerializedProperty density = layer.FindPropertyRelative("density");
 
             using (new EditorGUILayout.VerticalScope(EditorStyles.helpBox))
             {
@@ -95,6 +96,7 @@ public class LayeredScatterLineEditor : ScatterLineBaseEditor
 
                 EditorGUILayout.PropertyField(factor, new GUIContent("Parallax Factor"));
                 EditorGUILayout.PropertyField(sortingOffset, new GUIContent("Sorting Offset"));
+                EditorGUILayout.PropertyField(density, new GUIContent("Density"));
             }
         }
 
@@ -111,6 +113,7 @@ public class LayeredScatterLineEditor : ScatterLineBaseEditor
                 added.FindPropertyRelative("materialTierIndex").intValue = 0;
                 added.FindPropertyRelative("parallaxFactor").floatValue = 0f;
                 added.FindPropertyRelative("sortingOffset").intValue = 0;
+                added.FindPropertyRelative("density").floatValue = 1f;
             }
         }
     }
