@@ -18,6 +18,12 @@ user's yes, and never push unless asked.
 If uncommitted changes already span several features, split them into one
 commit per feature. Never fold them into one "milestone" commit.
 
+**Exception: `chore` commits.** When a batch produces more than one `chore`
+commit, combine all of them into a single `chore` commit. Pick the scope that
+covers them all (e.g. `chore(world)`), or drop the scope if they span systems
+(`chore: resave shader graph and drop sycamore climb paths`). `feat`, `fix`,
+`refactor`, `scene`, and `art` commits still stay one per change.
+
 ## The proposal
 
 Show this and wait:
