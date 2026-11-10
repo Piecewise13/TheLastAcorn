@@ -113,6 +113,11 @@ public abstract class ScatterLineBase : MonoBehaviour
     [Tooltip("Randomly mirrors props left-to-right, so some read as flipped and others as rotated.")]
     [SerializeField] protected bool mirrorVariety = true;
 
+    [Tooltip("Props keep their own size however this line or its parents are scaled. Scaling a " +
+             "branch then stretches the line and refills it with same-size props instead of " +
+             "growing them. Mirroring (negative scale) still carries through.")]
+    [SerializeField] protected bool ignoreParentScale;
+
     [Header("Sorting")]
     [Tooltip("The order in layer every prop on this line spawns with. All props share this one " +
              "value; raise it to draw the whole line in front of another, lower it to push it back.")]
@@ -170,6 +175,9 @@ public abstract class ScatterLineBase : MonoBehaviour
 
     /// <summary>Editor-only flag read by the auto-regenerate hooks. See ScatterLineAutoRegenerate.</summary>
     public bool AutoRegenerate => autoRegenerate;
+
+    /// <summary>Whether props cancel the line's world scale so they keep their own size.</summary>
+    public bool IgnoreParentScale => ignoreParentScale;
 
     /// <summary>
     /// A fresh arrangement seed. Never 0, so a serialised 0 still reads as "this line has not been

@@ -77,9 +77,10 @@ public static class ScatterLineGenerator
         line.Generated.AddRange(kept);
 
         Transform parent = line.PropParent;
+        Vector3 scaleCompensation = line.IgnoreParentScale ? InverseMagnitude(parent.lossyScale) : Vector3.one;
         foreach (PropPlacement placement in placements)
         {
-            GeneratedProp record = Place(placement, parent);
+            GeneratedProp record = Place(placement, parent, scaleCompensation);
             if (record != null)
                 line.Generated.Add(record);
         }
@@ -235,7 +236,19 @@ public static class ScatterLineGenerator
         return any;
     }
 
-    private static GeneratedProp Place(PropPlacement placement, Transform parent)
+    /// <summary>1 / |scale| per axis. Magnitude only, so a mirrored parent still mirrors its props.</summary>
+    private static Vector3 InverseMagnitude(Vector3 scale)
+    {
+        return new Vector3(SafeInverse(scale.x), SafeInverse(scale.y), SafeInverse(scale.z));
+    }
+
+    private static float SafeInverse(float value)
+    {
+        float magnitude = Mathf.Abs(value);
+        return magnitude > 1e-5f ? 1f / magnitude : 1f;
+    }
+
+    private static GeneratedProp Place(PropPlacement placement, Transform parent, Vector3 scaleCompensation)
     {
         if (placement.entry == null || placement.entry.prefab == null)
             return null;
@@ -250,7 +263,8 @@ public static class ScatterLineGenerator
         t.SetParent(parent, false);
         t.position = placement.worldPosition;
         t.rotation = placement.worldRotation;
-        t.localScale = placement.localScale;
+        // Cancels the parent's scale when the line ignores it; Vector3.one otherwise.
+        t.localScale = Vector3.Scale(placement.localScale, scaleCompensation);
 
         int sortingOrder = placement.sortingOrder;
         SpriteRenderer renderer = instance.GetComponentInChildren<SpriteRenderer>();

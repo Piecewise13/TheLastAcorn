@@ -24,6 +24,7 @@ public static class ScatterLineAutoRegenerate
     static ScatterLineAutoRegenerate()
     {
         EditorApplication.playModeStateChanged += OnPlayModeChanged;
+        Undo.postprocessModifications += OnPostprocessModifications;
     }
 
     /// <summary>
@@ -43,17 +44,48 @@ public static class ScatterLineAutoRegenerate
         if (!pending.Add(line))
             return;
 
-        EditorApplication.delayCall += () =>
+        EditorApplication.delayCall += () => RunPending(line);
+    }
+
+    private static void RunPending(ScatterLineBase line)
+    {
+        // Mid-drag (scale gizmo, slider): wait for the release so the drag rebuilds once, not every tick.
+        if (GUIUtility.hotControl != 0)
         {
-            pending.Remove(line);
+            EditorApplication.delayCall += () => RunPending(line);
+            return;
+        }
 
-            if (line == null || !line.AutoRegenerate)
-                return;
-            if (EditorApplication.isPlayingOrWillChangePlaymode)
-                return;
+        pending.Remove(line);
 
-            ScatterLineGenerator.Generate(line, false);
-        };
+        if (line == null || !line.AutoRegenerate)
+            return;
+        if (EditorApplication.isPlayingOrWillChangePlaymode)
+            return;
+
+        ScatterLineGenerator.Generate(line, false);
+    }
+
+    // Rescaling a branch changes the world scale of every line under it, but never touches the line
+    // itself, so the inspector hook can't see it. Catch the scale edit here and rebuild those lines.
+    private static UndoPropertyModification[] OnPostprocessModifications(UndoPropertyModification[] modifications)
+    {
+        foreach (UndoPropertyModification modification in modifications)
+        {
+            PropertyModification current = modification.currentValue;
+            if (current == null || !current.propertyPath.StartsWith("m_LocalScale"))
+                continue;
+
+            if (current.target is Transform scaled)
+            {
+                foreach (ScatterLineBase line in scaled.GetComponentsInChildren<ScatterLineBase>(true))
+                {
+                    if (line.IgnoreParentScale)
+                        Schedule(line);
+                }
+            }
+        }
+        return modifications;
     }
 
     // Rebuild every opted-in line in the open scenes just before play starts, so pressing Play is

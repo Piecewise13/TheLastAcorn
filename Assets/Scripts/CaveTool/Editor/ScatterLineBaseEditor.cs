@@ -168,6 +168,7 @@ public abstract class ScatterLineBaseEditor : Editor
             EditorGUILayout.PropertyField(serializedObject.FindProperty("alignToNormal"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("rotationJitter"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("mirrorVariety"));
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("ignoreParentScale"));
 
         EditorGUILayout.Space();
         EditorGUILayout.LabelField("Sorting", EditorStyles.boldLabel);
