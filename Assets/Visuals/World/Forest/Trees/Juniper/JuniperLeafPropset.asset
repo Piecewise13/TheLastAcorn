@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a80e3d0f2571249d89465ab933fb060f, type: 3}
+  m_Name: JuniperLeafPropset
+  m_EditorClassIdentifier: Assembly-CSharp::PropLibrary
+  minScale: 0.9
+  maxScale: 1.5
+  propSets:
+  - name: Dark
+    props:
+    - prefab: {fileID: 7627794731181836404, guid: 0235ba0cb1505428ba740ae310d79139, type: 3}
+      weight: 1
+    - prefab: {fileID: 6026060634364416153, guid: 4c44fd1b5ab9945bfa9371b52b7a00b9, type: 3}
+      weight: 1
+    - prefab: {fileID: 3868189871225877729, guid: dde534173c23343ddae9124c22ae7871, type: 3}
+      weight: 1
+    - prefab: {fileID: 1836015866730281779, guid: 834c9799ffb8b42cfabb7615f5a7d854, type: 3}
+      weight: 1
+  - name: Highlights
+    props:
+    - prefab: {fileID: 2974124281162694195, guid: 31679507d3f104a79814c27a5767882f, type: 3}
+      weight: 1
+    - prefab: {fileID: 977054866242002510, guid: da0750a6424a34819b9227302cff284f, type: 3}
+      weight: 1
+    - prefab: {fileID: 5238222630351614485, guid: 51a07b3c0aae34973b71d35fe76d6614, type: 3}
+      weight: 1
+    - prefab: {fileID: 2069425991439479126, guid: b93cd398085894a2683d8ef564ae7c8a, type: 3}
+      weight: 1
+  - name: MedDark
+    props:
+    - prefab: {fileID: 5311950403334723953, guid: 90750a29ee11742c68c22f5aac607cc9, type: 3}
+      weight: 1
+    - prefab: {fileID: 495592764753839156, guid: 883763ae305c94998abc30a44d56544f, type: 3}
+      weight: 1
+    - prefab: {fileID: 6434314784170703720, guid: ed8a5d6fbbbb64b03aac729e90a6d298, type: 3}
+      weight: 1
+    - prefab: {fileID: 7505819140482967395, guid: 0ea6bee63f8694428a908ea2d3302152, type: 3}
+      weight: 1
+  - name: MedLight
+    props:
+    - prefab: {fileID: 3647425547522334827, guid: 03fc7a0bdd0754ed3bac5d4e0a007338, type: 3}
+      weight: 1
+    - prefab: {fileID: 4833340638894378883, guid: 9440edddfc95b43fd8f7872f3557346b, type: 3}
+      weight: 1
+    - prefab: {fileID: 1375484403575183103, guid: 19e2d17b597d74a238db30067cabeb66, type: 3}
+      weight: 1
+    - prefab: {fileID: 9100540396573387838, guid: 8e61610fcf35048d280d77c132b8130e, type: 3}
+      weight: 1
+  - name: Back
+    props:
+    - prefab: {fileID: 7627794731181836404, guid: 0235ba0cb1505428ba740ae310d79139, type: 3}
+      weight: 1
+    - prefab: {fileID: 6026060634364416153, guid: 4c44fd1b5ab9945bfa9371b52b7a00b9, type: 3}
+      weight: 1
+    - prefab: {fileID: 3868189871225877729, guid: dde534173c23343ddae9124c22ae7871, type: 3}
+      weight: 1
+    - prefab: {fileID: 1836015866730281779, guid: 834c9799ffb8b42cfabb7615f5a7d854, type: 3}
+      weight: 1
+    - prefab: {fileID: 5311950403334723953, guid: 90750a29ee11742c68c22f5aac607cc9, type: 3}
+      weight: 2
+    - prefab: {fileID: 495592764753839156, guid: 883763ae305c94998abc30a44d56544f, type: 3}
+      weight: 2
+    - prefab: {fileID: 6434314784170703720, guid: ed8a5d6fbbbb64b03aac729e90a6d298, type: 3}
+      weight: 2
+    - prefab: {fileID: 7505819140482967395, guid: 0ea6bee63f8694428a908ea2d3302152, type: 3}
+      weight: 2
+  - name: Front
+    props:
+    - prefab: {fileID: 2974124281162694195, guid: 31679507d3f104a79814c27a5767882f, type: 3}
+      weight: 1
+    - prefab: {fileID: 977054866242002510, guid: da0750a6424a34819b9227302cff284f, type: 3}
+      weight: 1
+    - prefab: {fileID: 5238222630351614485, guid: 51a07b3c0aae34973b71d35fe76d6614, type: 3}
+      weight: 1
+    - prefab: {fileID: 2069425991439479126, guid: b93cd398085894a2683d8ef564ae7c8a, type: 3}
+      weight: 1
+    - prefab: {fileID: 3647425547522334827, guid: 03fc7a0bdd0754ed3bac5d4e0a007338, type: 3}
+      weight: 2
+    - prefab: {fileID: 4833340638894378883, guid: 9440edddfc95b43fd8f7872f3557346b, type: 3}
+      weight: 2
+    - prefab: {fileID: 1375484403575183103, guid: 19e2d17b597d74a238db30067cabeb66, type: 3}
+      weight: 2
+    - prefab: {fileID: 9100540396573387838, guid: 8e61610fcf35048d280d77c132b8130e, type: 3}
+      weight: 2
+  tiers: []

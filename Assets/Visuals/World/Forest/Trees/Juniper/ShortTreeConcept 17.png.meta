@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: e8588e3e00db64a4f80084174c811c83
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3398831340377381125
+    second: ShortTreeConcept 17_0
+  - first:
+      213: -8809252176742462344
+    second: ShortTreeConcept 17_1
+  - first:
+      213: -3228984350746793848
+    second: ShortTreeConcept 17_2
+  - first:
+      213: 1997855300253004106
+    second: ShortTreeConcept 17_3
+  - first:
+      213: -7533311649424374873
+    second: ShortTreeConcept 17_4
+  - first:
+      213: -8091909725897665820
+    second: ShortTreeConcept 17_5
+  - first:
+      213: 5405552402061301201
+    second: ShortTreeConcept 17_6
+  - first:
+      213: -3891279456019279585
+    second: ShortTreeConcept 17_7
+  - first:
+      213: 4119786921015379140
+    second: ShortTreeConcept 17_8
+  - first:
+      213: 8358519713328281780
+    second: ShortTreeConcept 17_9
+  - first:
+      213: -6028699514649469195
+    second: ShortTreeConcept 17_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_0
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 3556
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6675957ece4d0d0800000000000000
+      internalID: -3398831340377381125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_1
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 3069
+        width: 1192
+        height: 789
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ccd6491df3fb580800000000000000
+      internalID: -8809252176742462344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_2
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 3362
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888217447d75033d0800000000000000
+      internalID: -3228984350746793848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_3
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 2706
+        width: 1456
+        height: 839
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41363c7fcec9bb10800000000000000
+      internalID: 1997855300253004106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 3278
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a38fb1d7fc447790800000000000000
+      internalID: -7533311649424374873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_5
+      rect:
+        serializedVersion: 2
+        x: 3288
+        y: 2240
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e257512af2c3bf80800000000000000
+      internalID: -8091909725897665820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_6
+      rect:
+        serializedVersion: 2
+        x: 3439
+        y: 1916
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d59f931541640b40800000000000000
+      internalID: 5405552402061301201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_7
+      rect:
+        serializedVersion: 2
+        x: 3413
+        y: 1835
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11123e93f56ff9c0800000000000000
+      internalID: -3891279456019279585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_8
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 812
+        width: 1316
+        height: 871
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c40c69806c6c2930800000000000000
+      internalID: 4119786921015379140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_9
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 901
+        width: 1653
+        height: 792
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b83809d46d6ff370800000000000000
+      internalID: 8358519713328281780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShortTreeConcept 17_10
+      rect:
+        serializedVersion: 2
+        x: 3790
+        y: 1107
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe9fbb9bb1c55ca0800000000000000
+      internalID: -6028699514649469195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ShortTreeConcept 17_0: -3398831340377381125
+      ShortTreeConcept 17_1: -8809252176742462344
+      ShortTreeConcept 17_10: -6028699514649469195
+      ShortTreeConcept 17_2: -3228984350746793848
+      ShortTreeConcept 17_3: 1997855300253004106
+      ShortTreeConcept 17_4: -7533311649424374873
+      ShortTreeConcept 17_5: -8091909725897665820
+      ShortTreeConcept 17_6: 5405552402061301201
+      ShortTreeConcept 17_7: -3891279456019279585
+      ShortTreeConcept 17_8: 4119786921015379140
+      ShortTreeConcept 17_9: 8358519713328281780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
