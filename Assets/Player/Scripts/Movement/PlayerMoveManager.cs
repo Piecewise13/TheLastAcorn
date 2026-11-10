@@ -92,19 +92,23 @@ public partial class PlayerMoveManager : MonoBehaviour
     [Space(20)]
     [Header("Ground Check")]
     /// <summary>
-    /// Radius for ground check overlap circle.
-    /// </summary>
-    [SerializeField] private float groundCheckRadius = 0.2f;
-
-    /// <summary>
-    /// Transform used as the origin for ground checking.
-    /// </summary>
-    [SerializeField] private Transform groundCheck;
-
-    /// <summary>
     /// LayerMask for identifying ground.
     /// </summary>
     [SerializeField] private LayerMask groundLayer;
+
+    /// <summary>
+    /// Steepest surface, in degrees from flat, the player can stand on. Steeper ones slide them off.
+    /// </summary>
+    [Range(0f, 89f)]
+    [SerializeField] private float maxGroundAngle = 45f;
+
+    /// <summary>
+    /// Seconds a grounded player stays grounded after losing flat contact, so bumps don't flicker to Fall.
+    /// </summary>
+    [SerializeField] private float groundGraceTime = 0.08f;
+
+    private readonly List<ContactPoint2D> groundContacts = new List<ContactPoint2D>();
+    private float lastFlatGroundTime = float.NegativeInfinity;
 
     #endregion
 
@@ -445,10 +449,14 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
-        // Check for ground using overlap circle
-        Collider2D col = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        Collider2D col = FindFlatGround();
+        if (col != null)
+            lastFlatGroundTime = Time.time;
 
-        bool isGrounded = col != null;
+        // Grace only keeps an existing Grounded state alive; landing still needs a real flat contact.
+        bool isGrounded = col != null
+            || (PlayerStateManager.Instance.CurrentState == PlayerState.Grounded
+                && Time.time - lastFlatGroundTime <= groundGraceTime);
 
         // If grounded, update state and animations
         if (isGrounded && PlayerStateManager.Instance.CurrentState != PlayerState.Grounded)
@@ -476,6 +484,24 @@ public partial class PlayerMoveManager : MonoBehaviour
         {
             PlayerStateManager.Instance.ChangeState(PlayerState.Fall);
         }
+    }
+
+    /// <summary>
+    /// The ground collider the player is touching on a surface no steeper than maxGroundAngle, or null.
+    /// </summary>
+    private Collider2D FindFlatGround()
+    {
+        var filter = new ContactFilter2D();
+        filter.SetLayerMask(groundLayer);
+        // A floor's contact normal points straight up (90°); accept normals within maxGroundAngle of that.
+        filter.SetNormalAngle(90f - maxGroundAngle, 90f + maxGroundAngle);
+
+        // Real contacts, unlike an overlap query, respect one-way effectors.
+        if (rb.GetContacts(filter, groundContacts) == 0)
+            return null;
+
+        ContactPoint2D contact = groundContacts[0];
+        return contact.collider.attachedRigidbody == rb ? contact.otherCollider : contact.collider;
     }
 
     /// <summary>
