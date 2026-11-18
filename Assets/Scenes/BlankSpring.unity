@@ -1389,6 +1389,7 @@ MonoBehaviour:
   alignToNormal: 0
   rotationJitter: 0
   mirrorVariety: 0
+  ignoreParentScale: 0
   sortingOrder: -5
   offsetDepthSorting: 0
   seed: 175177376
@@ -6319,6 +6320,7 @@ MonoBehaviour:
   alignToNormal: 0
   rotationJitter: 0
   mirrorVariety: 0
+  ignoreParentScale: 0
   sortingOrder: 5
   offsetDepthSorting: 0
   seed: 781286470
@@ -6961,6 +6963,7 @@ MonoBehaviour:
   alignToNormal: 0
   rotationJitter: 0
   mirrorVariety: 0
+  ignoreParentScale: 0
   sortingOrder: 3
   offsetDepthSorting: 0
   seed: 1665270253
@@ -7751,7 +7754,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2821841125048128396, guid: 804b7021cb3f04f0aa6e73a9c2075e86, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 45.08539
+      value: 106.8
       objectReference: {fileID: 0}
     - target: {fileID: 2821841125048128396, guid: 804b7021cb3f04f0aa6e73a9c2075e86, type: 3}
       propertyPath: m_LocalPosition.y
