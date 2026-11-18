@@ -20,7 +20,8 @@ public partial class PlayerMoveManager : MonoBehaviour
     [SerializeField] private LayerMask climbableLayer;
 
     /// <summary>
-    /// The layers that the player can climb without collision.
+    /// The layers the player passes through while climbing or gliding. Gliding uses
+    /// Physics2D.IgnoreCollision instead, see SetGlidePlatformPassThrough.
     /// </summary>
     [SerializeField] private LayerMask noCollisionClimbLayer;
 

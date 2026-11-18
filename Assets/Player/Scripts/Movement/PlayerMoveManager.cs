@@ -206,6 +206,9 @@ public partial class PlayerMoveManager : MonoBehaviour
         animator.SetBool("isFalling",  to == PlayerState.Fall);
         animator.SetBool("isClimbing", to == PlayerState.Climb);
         animator.SetBool("isRunning",  false); // will be overridden by movement each frame
+
+        if (to == PlayerState.Glide) SetGlidePlatformPassThrough(true);
+        else if (from == PlayerState.Glide) SetGlidePlatformPassThrough(false);
     }
 
     /// <summary>

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -156,6 +157,43 @@ public partial class PlayerMoveManager : MonoBehaviour
     void ResetGlide()
     {
 
+    }
+
+    /// <summary>
+    /// Platform colliders currently ignored by the player because a glide is in progress.
+    /// </summary>
+    private readonly List<Collider2D> glideIgnoredPlatforms = new List<Collider2D>();
+
+    /// <summary>
+    /// Makes the player pass through every collider on <see cref="noCollisionClimbLayer"/> (the
+    /// Platform layer) for the length of a glide, and restores them after.
+    /// Uses Physics2D.IgnoreCollision rather than excludeLayers: the platforms' PlatformEffector2D
+    /// has Use Collider Mask on, which replaces the layer rules that excludeLayers works through,
+    /// so excludeLayers has no effect on them. IgnoreCollision applies per collider pair and wins
+    /// over every mask.
+    /// </summary>
+    private void SetGlidePlatformPassThrough(bool passThrough)
+    {
+        if (passThrough)
+        {
+            glideIgnoredPlatforms.Clear();
+            foreach (Collider2D platform in FindObjectsByType<Collider2D>())
+            {
+                if (platform.isTrigger) continue;
+                if ((noCollisionClimbLayer.value & (1 << platform.gameObject.layer)) == 0) continue;
+
+                Physics2D.IgnoreCollision(playerCollider, platform, true);
+                glideIgnoredPlatforms.Add(platform);
+            }
+            return;
+        }
+
+        foreach (Collider2D platform in glideIgnoredPlatforms)
+        {
+            // Platforms destroyed mid-glide come back as null.
+            if (platform != null) Physics2D.IgnoreCollision(playerCollider, platform, false);
+        }
+        glideIgnoredPlatforms.Clear();
     }
 
     private void LogGlideDebug(Vector2 velocityBefore, Vector2 velocityAfter, float graphicY, float direction)
