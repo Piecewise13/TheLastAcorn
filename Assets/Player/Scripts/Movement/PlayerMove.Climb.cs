@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -55,13 +56,25 @@ public partial class PlayerMoveManager : MonoBehaviour
     
     private float attachVelocity;
 
+    [SerializeField] private AnimationCurve climbRechargeCurve;
+
+    [Header("Moss")]
     [SerializeField] private bool isAttachedToMoss = false;
 
     [SerializeField] private float mossSlipSpeed;
     private float mossSlipAmount;
-    [SerializeField] private float mossDetachTime;
 
-    [SerializeField] private AnimationCurve climbRechargeCurve;
+    [Tooltip("World units inside a painted moss edge before the slip starts. Keep it at or under 0.5 " +
+             "(the climb's overlap radius) so a patch across two trunk pieces still reads as one.")]
+    [SerializeField, Min(0f)] private float mossEdgeCushion = 0.3f;
+
+    [Tooltip("How solid the painted moss must be to count, 0..1. Only matters at soft brush edges.")]
+    [SerializeField, Range(0f, 1f)] private float mossThreshold = 0.5f;
+
+    [Tooltip("Draw the moss cushion points in the Scene view: green on moss, red off it.")]
+    [SerializeField] private bool drawMossCushion;
+
+    private readonly List<MossMask> touchedMoss = new();
 
     // Slippery surface settings: when overlapping these layers while climbing the player will accelerate downward
     [Header("Slippery")]
@@ -189,19 +202,12 @@ public partial class PlayerMoveManager : MonoBehaviour
         // Check if moveLocation is still inside any climbable collider
         bool insideAny = false;
 
-        isAttachedToMoss = false;
+        isAttachedToMoss = IsOnMoss(transform.position, overlappingColliders);
         bool isOnSlippery = false;
         bool isOnNormalClimbable = false;
 
         foreach (var col in overlappingColliders)
         {
-
-            if (col.gameObject.CompareTag("Moss"))
-            {
-                isAttachedToMoss = true;
-                break;
-            }
-
             // detect slippery layers by layer mask
             if ((slipperyLayer.value & (1 << col.gameObject.layer)) != 0)
             {
@@ -340,6 +346,53 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         animator.SetBool("isClimbing", true);
         animator.SetBool("isGliding", false);
+    }
+
+    private static readonly Vector2[] MossCushionDirections =
+        { Vector2.zero, Vector2.up, Vector2.down, Vector2.left, Vector2.right };
+
+    /// <summary>
+    /// True when the squirrel is far enough inside painted moss to slip: its centre and four points
+    /// <see cref="mossEdgeCushion"/> out (up, down, left, right) must all be on moss. Each point takes
+    /// the strongest reading across the trunk pieces being touched, so one patch can span pieces.
+    /// </summary>
+    private bool IsOnMoss(Vector2 center, Collider2D[] colliders)
+    {
+        touchedMoss.Clear();
+        foreach (Collider2D col in colliders)
+        {
+            if (col.TryGetComponent(out MossMask mask) && mask.IsPainted) touchedMoss.Add(mask);
+        }
+        if (touchedMoss.Count == 0) return false;
+
+        bool onMoss = true;
+        foreach (Vector2 direction in MossCushionDirections)
+        {
+            Vector2 point = center + direction * mossEdgeCushion;
+            bool pointOnMoss = MossAt(point) >= mossThreshold;
+
+            if (drawMossCushion)
+            {
+                Debug.DrawLine(center, point + Vector2.right * 0.02f, pointOnMoss ? Color.green : Color.red);
+            }
+            else if (!pointOnMoss)
+            {
+                return false;
+            }
+            onMoss &= pointOnMoss;
+        }
+        return onMoss;
+    }
+
+    /// <summary>Strongest painted moss at a world point across the trunk pieces being touched.</summary>
+    private float MossAt(Vector2 point)
+    {
+        float strongest = 0f;
+        foreach (MossMask mask in touchedMoss)
+        {
+            strongest = Mathf.Max(strongest, mask.SampleWorld(point));
+        }
+        return strongest;
     }
 
     /// <summary>
