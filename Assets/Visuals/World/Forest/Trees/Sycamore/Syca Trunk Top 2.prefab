@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 3703705837872354777}
   - component: {fileID: 2947417238016335614}
   - component: {fileID: 2743200383195235824}
+  - component: {fileID: 6154315503791869369}
+  - component: {fileID: -5397230614536295769}
   m_Layer: 6
   m_Name: Syca Trunk Top 2
   m_TagString: Untagged
@@ -59,7 +61,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 6751f0032a45e472db3883032e0c0808, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -738,3 +740,31 @@ PolygonCollider2D:
       - {x: 2.277778, y: -7.766667}
       - {x: 2.2555556, y: -7.744445}
   m_UseDelaunayMesh: 1
+--- !u!114 &6154315503791869369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261529956532760409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cdc94dc984bd479d91d502f4615aaf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MossMask
+  spritePixelsPerCell: 4
+  width: 0
+  height: 0
+  encodedCells: 
+--- !u!114 &-5397230614536295769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261529956532760409}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 590b9430496f5481098d0494e511a7ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MossCoverage
