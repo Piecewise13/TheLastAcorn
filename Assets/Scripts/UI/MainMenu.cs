@@ -46,7 +46,7 @@ public class MainMenu : MonoBehaviour
             ScoreManager.Instance.ResetScore();
         }
         
-        StartCoroutine(WaitForTransition(waitTime, "Cut Scenes"));
+        StartCoroutine(WaitForTransition(waitTime, "Level1"));
     }
 
     private IEnumerator WaitForTransition(float time, string sceneName)
