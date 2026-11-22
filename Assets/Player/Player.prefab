@@ -266,9 +266,7 @@ MonoBehaviour:
   recoverSpeed: 0.7
   climbRechargeDelay: 0.5
   climbEdgeNudge: 1
-  isAttachedToMoss: 0
-  mossSlipSpeed: 15
-  mossDetachTime: 2
+  sideClimbAngle: 60
   climbRechargeCurve:
     serializedVersion: 2
     m_Curve:
@@ -293,6 +291,12 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+  isAttachedToMoss: 0
+  mossSlipSpeed: 15
+  mossSlipHalfLife: 0.25
+  mossEdgeCushion: 0.3
+  mossThreshold: 0.5
+  drawMossCushion: 0
   slipperyLayer:
     serializedVersion: 2
     m_Bits: 8192

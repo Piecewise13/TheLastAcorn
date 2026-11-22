@@ -50,6 +50,10 @@ public partial class PlayerMoveManager : MonoBehaviour
     /// </summary>
     [SerializeField] private float climbEdgeNudge = 0.5f;
 
+    [Tooltip("Angle from straight up, in degrees, that a full sideways climb takes. Upward speed stays " +
+             "the same, so wider angles cover more ground sideways. 45 matches the old diagonal.")]
+    [SerializeField, Range(0f, 80f)] private float sideClimbAngle = 45f;
+
     /// <summary>
     /// Current elapsed climb time.
     /// </summary>
@@ -201,7 +205,10 @@ public partial class PlayerMoveManager : MonoBehaviour
         climbEndTime = Time.time;
 
         // Calculate intended move location
-        Vector2 moveLocation = transform.position + (Vector3)(Vector3.right * (moveInput.x * Time.deltaTime * currentClimbSpeed) + Vector3.up * (currentClimbSpeed * Time.deltaTime));
+        // Upward step is fixed; sideways is tan(angle) of it, so sideClimbAngle sets the diagonal.
+        float climbStep = currentClimbSpeed * Time.deltaTime;
+        float sideStep = moveInput.x * Mathf.Tan(sideClimbAngle * Mathf.Deg2Rad) * climbStep;
+        Vector2 moveLocation = (Vector2)transform.position + new Vector2(sideStep, climbStep);
         Debug.DrawLine(transform.position, moveLocation, Color.red, 0.1f);
 
         // Check if moveLocation is still inside any climbable collider
