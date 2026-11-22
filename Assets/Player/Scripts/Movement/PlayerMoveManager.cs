@@ -264,6 +264,18 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         FallingLogic();
 
+        // A mushroom bounce goes straight up: side input is ignored until the lock time or the rise runs out.
+        if (isBounceLocked)
+        {
+            if (Time.time < bounceLockEndTime
+                && rb.linearVelocity.y > 0f
+                && PlayerStateManager.Instance.CurrentState == PlayerState.Fall)
+            {
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                return;
+            }
+            isBounceLocked = false;
+        }
 
         // Handle gliding logic
         if (PlayerStateManager.Instance.CurrentState == PlayerState.Glide)
@@ -379,6 +391,42 @@ public partial class PlayerMoveManager : MonoBehaviour
         // Flip graphic if moving horizontally
         if (moveInput.x != 0)
             FlipGraphic(moveInput.x);
+    }
+
+    /// <summary>
+    /// True from a mushroom bounce until the lock time runs out or upward velocity reaches 0.
+    /// </summary>
+    private bool isBounceLocked;
+
+    /// <summary>
+    /// Time.time at which the current mushroom bounce lock ends.
+    /// </summary>
+    private float bounceLockEndTime;
+
+    /// <summary>
+    /// Launches the player straight up and ignores side input for a while.
+    /// </summary>
+    /// <param name="force">Upward impulse, same units as ForceMode2D.Impulse.</param>
+    /// <param name="lockDuration">Seconds side input is ignored; also ends at the top of the bounce.</param>
+    public void MushroomBounce(float force, float lockDuration)
+    {
+        // Set the velocity now rather than AddForce: an impulse only lands on the next physics step,
+        // so the lock check in FixedUpdate would see y = 0 first and release immediately.
+        rb.linearVelocity = Vector2.up * (force / rb.mass);
+        isBounceLocked = lockDuration > 0f;
+        bounceLockEndTime = Time.time + lockDuration;
+
+        // Leave Grounded/Glide so ground movement and glide steering don't run during the rise.
+        if (PlayerStateManager.Instance.CurrentState == PlayerState.Glide)
+        {
+            animator.SetBool("isGliding", false);
+            PlayerStateManager.Instance.ChangeState(PlayerState.Fall);
+        }
+        else if (PlayerStateManager.Instance.CurrentState == PlayerState.Grounded)
+        {
+            PlayerStateManager.Instance.ChangeState(PlayerState.Fall);
+            jumpBufferTimer = jumpBufferTime;
+        }
     }
 
     /// <summary>

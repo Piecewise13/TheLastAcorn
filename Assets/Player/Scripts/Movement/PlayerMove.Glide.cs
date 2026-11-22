@@ -86,8 +86,9 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
-        // Only allow gliding if falling and not stunned
-        if (PlayerStateManager.Instance.CurrentState != PlayerState.Fall
+        // Only allow gliding if falling and not stunned, and not mid mushroom bounce
+        if (isBounceLocked
+            || PlayerStateManager.Instance.CurrentState != PlayerState.Fall
             || PlayerStateManager.Instance.CurrentState == PlayerState.STUNNED)
         {
             return;

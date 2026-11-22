@@ -2,12 +2,17 @@ using System;
 using System.Collections;
 using Cysharp.Threading.Tasks;
 using MoreMountains.Feedbacks;
+using Player;
 using UnityEngine;
 
 public class Mushroom : MonoBehaviour
 {
     [SerializeField] private Animator animator = null!;
     [SerializeField] private float bounceForce = 15f;
+
+    [Tooltip("Seconds after the bounce that side input is ignored. The lock also ends at the top " +
+             "of the bounce if that comes first.")]
+    [SerializeField, Min(0f)] private float horizontalLockDuration = 0.25f;
 
     [Header("Glow Effects")] 
     [SerializeField]private float glowDuration;
@@ -71,8 +76,8 @@ public class Mushroom : MonoBehaviour
 
     private void LaunchPlayer(GameObject player)
     {
-        var rb = player.GetComponent<Rigidbody2D>();
-        rb.linearVelocity = Vector2.zero;
-        rb.AddForce(Vector2.up * bounceForce, ForceMode2D.Impulse);
+        var move = player.GetComponentInChildren<PlayerMoveManager>();
+        if (move == null) return;
+        move.MushroomBounce(bounceForce, horizontalLockDuration);
     }
 }
