@@ -229,7 +229,10 @@ public static class SaveLoadManager
     // Clear all save data (for testing or reset)
     public static void ClearAllSaveData()
     {
+        // DeleteAll also wipes the editor's Production Mode toggle, so carry it across.
+        bool productionMode = DebugSettings.ProductionMode;
         PlayerPrefs.DeleteAll();
+        DebugSettings.ProductionMode = productionMode;
         PlayerPrefs.Save();
     }
 }

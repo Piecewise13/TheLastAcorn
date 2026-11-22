@@ -57,7 +57,13 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
     /// </summary>
     public static bool ProductionMode
     {
+        // Player builds always ship in production mode. The editor's PlayerPrefs aren't the
+        // build's, so the editor toggle never reaches a build on its own.
+#if UNITY_EDITOR
         get => PlayerPrefs.GetInt(ProductionModeKey, 0) == 1;
+#else
+        get => true;
+#endif
         set
         {
             PlayerPrefs.SetInt(ProductionModeKey, value ? 1 : 0);
