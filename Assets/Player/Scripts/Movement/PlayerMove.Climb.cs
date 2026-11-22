@@ -65,6 +65,10 @@ public partial class PlayerMoveManager : MonoBehaviour
     [SerializeField] private float mossSlipSpeed;
     private float mossSlipAmount;
 
+    [Tooltip("After leaving moss, the slide keeps going and halves in speed every this many seconds, " +
+             "until the climb overtakes it.")]
+    [SerializeField, Min(0.01f)] private float mossSlipHalfLife = 0.25f;
+
     [Tooltip("World units inside a painted moss edge before the slip starts. Keep it at or under 0.5 " +
              "(the climb's overlap radius) so a patch across two trunk pieces still reads as one.")]
     [SerializeField, Min(0f)] private float mossEdgeCushion = 0.3f;
@@ -242,6 +246,14 @@ public partial class PlayerMoveManager : MonoBehaviour
 
             transform.position = moveLocation;
             return;
+        }
+
+        // Off the moss, the slide carries on and decays exponentially until the climb wins again.
+        if (mossSlipAmount > 0f)
+        {
+            mossSlipAmount *= Mathf.Pow(0.5f, Time.deltaTime / mossSlipHalfLife);
+            if (mossSlipAmount < 0.01f) mossSlipAmount = 0f;
+            moveLocation -= Vector2.up * mossSlipAmount * Time.deltaTime;
         }
 
         // If on slippery surface while climbing, accelerate downward over time
