@@ -118,7 +118,21 @@ public partial class PlayerMoveManager : MonoBehaviour
     /// Speed at which the player moves.
     /// </summary>
     [SerializeField] private float groundMoveSpeed = 12.0f;
-    [SerializeField] private float airMoveSpeed = 9.0f;
+    [Tooltip("Top sideways speed the stick can reach in the air. Keep it under ground and glide speed.")]
+    [SerializeField] private float airMoveSpeed = 8.0f;
+
+    [Tooltip("Air: units/s² gained while pushing the way you're already moving (or from a standstill).")]
+    [SerializeField, Min(0f)] private float airAcceleration = 30f;
+
+    [Tooltip("Air: units/s² while pushing against your current sideways motion.")]
+    [SerializeField, Min(0f)] private float airTurnAcceleration = 45f;
+
+    [Tooltip("Air: units/s² lost with the stick released, while at or under Air Move Speed.")]
+    [SerializeField, Min(0f)] private float airReleaseDeceleration = 10f;
+
+    [Tooltip("Air: units/s² lost while faster than Air Move Speed (glide exit, tree leap, vine). " +
+             "Low keeps that momentum; 0 keeps it forever.")]
+    [SerializeField, Min(0f)] private float airOverspeedDeceleration = 2f;
 
     [SerializeField] private ParticleSystem speedLineParticles;
 
@@ -251,7 +265,6 @@ public partial class PlayerMoveManager : MonoBehaviour
         FallingLogic();
 
 
-
         // Handle gliding logic
         if (PlayerStateManager.Instance.CurrentState == PlayerState.Glide)
         {
@@ -272,6 +285,11 @@ public partial class PlayerMoveManager : MonoBehaviour
             // Reset horizontal movement and update animation
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
             animator.SetBool("isRunning", false);
+        }
+        else if (PlayerStateManager.Instance.CurrentState == PlayerState.Fall)
+        {
+            // Stick released in the air: drift slows down instead of carrying on forever.
+            AirMovement(0f);
         }
     }
 
@@ -349,23 +367,9 @@ public partial class PlayerMoveManager : MonoBehaviour
         animator.SetBool("isRunning", moveInput.x != 0 && PlayerStateManager.Instance.CurrentState == PlayerState.Grounded);
 
         // Apply horizontal velocity
-        if (PlayerStateManager.Instance.CurrentState == PlayerState.Fall && ShouldApplyAirControl(moveInput.x, rb.linearVelocity.x))
+        if (PlayerStateManager.Instance.CurrentState == PlayerState.Fall)
         {
-            rb.linearVelocity = new Vector2(
-                rb.linearVelocity.x + moveInput.x * airMoveSpeed * Time.deltaTime,
-                rb.linearVelocity.y
-            );
-        }
-        else if (PlayerStateManager.Instance.CurrentState == PlayerState.Fall)
-        {
-            if (Mathf.Abs(moveInput.x * airMoveSpeed) > Mathf.Abs(rb.linearVelocity.x))
-            {
-                rb.linearVelocity = new Vector2(
-    moveInput.x * airMoveSpeed,
-    rb.linearVelocity.y
-);
-            }
-
+            AirMovement(moveInput.x);
         }
         else
         {
@@ -377,10 +381,44 @@ public partial class PlayerMoveManager : MonoBehaviour
             FlipGraphic(moveInput.x);
     }
 
-    private bool ShouldApplyAirControl(float inputX, float velocityX)
+    /// <summary>
+    /// Eases sideways air speed toward the stick instead of snapping, so small corrections work
+    /// but air movement stays slower than running or gliding.
+    /// </summary>
+    /// <param name="inputX">Horizontal stick value, -1 to 1. 0 when released.</param>
+    private void AirMovement(float inputX)
     {
-        // Only apply air control if input direction is opposite to current velocity
-        return (inputX > 0) ^ (velocityX > 0);
+        float vx = rb.linearVelocity.x;
+        bool hasInput = Mathf.Abs(inputX) > 0.01f;
+        bool pushingAgainst = hasInput && Mathf.Abs(vx) > 0.01f && Mathf.Sign(inputX) != Mathf.Sign(vx);
+
+        float target;
+        float rate;
+        if (pushingAgainst)
+        {
+            target = inputX * airMoveSpeed;
+            rate = airTurnAcceleration;
+        }
+        else if (Mathf.Abs(vx) > airMoveSpeed)
+        {
+            // Outside momentum above the cap fades slowly whether or not the stick is held.
+            target = Mathf.Sign(vx) * airMoveSpeed;
+            rate = airOverspeedDeceleration;
+        }
+        else if (!hasInput)
+        {
+            target = 0f;
+            rate = airReleaseDeceleration;
+        }
+        else
+        {
+            target = inputX * airMoveSpeed;
+            rate = airAcceleration;
+        }
+
+        rb.linearVelocity = new Vector2(
+            Mathf.MoveTowards(vx, target, rate * Time.fixedDeltaTime),
+            rb.linearVelocity.y);
     }
 
     private void FlipGraphic(float inputX)
@@ -424,7 +462,9 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
-        rb.linearVelocity = Vector2.zero;
+        // Keep running speed so the jump carries it; AirMovement fades anything above airMoveSpeed.
+        // Zeroing x here made air control rebuild speed from 0 and the player stall on takeoff.
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
         // Apply upward force for jump
         rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
         Jumped?.Invoke();

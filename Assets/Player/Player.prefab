@@ -340,13 +340,17 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 512
   collisionLaunchForce: 10
-  groundCheckRadius: 0.2
-  groundCheck: {fileID: 8478822095377455077}
   groundLayer:
     serializedVersion: 2
     m_Bits: 2561
+  maxGroundAngle: 45
+  groundGraceTime: 0.08
   groundMoveSpeed: 12
-  airMoveSpeed: 12
+  airMoveSpeed: 10
+  airAcceleration: 30
+  airTurnAcceleration: 45
+  airReleaseDeceleration: 10
+  airOverspeedDeceleration: 2
   speedLineParticles: {fileID: 4563255273299823582}
   jumpForce: 8
 --- !u!114 &4666516038342513158
