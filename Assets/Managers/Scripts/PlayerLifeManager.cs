@@ -135,11 +135,9 @@ public class PlayerLifeManager : PersistentSingleton<PlayerLifeManager>
             SetLives(CurrentLives - 1);
             BeginImmunity();
 
-            if (CurrentLives <= 0)
-            {
-                Die();
-                return;
-            }
+            // Out of lives: refill and still go to this trigger's respawn point, rather than
+            // running the death flow back to the checkpoint.
+            if (CurrentLives <= 0) SetLives(maxLives);
 
             OnPlayerDamaged?.Invoke();
         }
