@@ -76,6 +76,8 @@ public class MossBrushTool : EditorTool
                 GUIUtility.hotControl = id;
                 Undo.IncrementCurrentGroup();
                 Undo.SetCurrentGroupName(erase ? "Erase Moss" : "Paint Moss");
+                rng = new System.Random(Environment.TickCount);
+                strokeCarry = 0f;
                 StampAt(e.mousePosition, radius, erase);
                 lastMouse = e.mousePosition;
                 e.Use();
@@ -118,27 +120,70 @@ public class MossBrushTool : EditorTool
 
     // ---- Painting -------------------------------------------------------------------------------
 
-    /// <summary>Stamps from the last mouse position to this one, spaced a quarter brush apart.</summary>
+    /// <summary>
+    /// One brush placement. In Mossy mode every dab gets its own rotation, size, scatter and noise
+    /// seed, so the tip is a fresh moss blot each time instead of a fixed pattern showing through.
+    /// </summary>
+    private struct Dab
+    {
+        public Vector2 Offset;   // scatter, in brush radii along the mask's right/up
+        public float Size;       // radius multiplier
+        public float Cos, Sin;   // tip rotation
+        public Vector2 Seed;     // where in noise space this tip is cut from
+        public int GrainSeed;
+    }
+
+    private System.Random rng = new System.Random();
+
+    /// <summary>Stamps from the last mouse position to this one, one dab every Spacing.</summary>
     private void StrokeTo(Vector2 mouse, float radius, bool erase)
     {
         Vector3 from = CursorWorld(lastMouse);
         Vector3 to = CursorWorld(mouse);
-        float spacing = Mathf.Max(radius * 0.25f, 0.0001f);
-        int steps = Mathf.Clamp(Mathf.CeilToInt(Vector3.Distance(from, to) / spacing), 1, 200);
-        for (int i = 1; i <= steps; i++)
-            StampAt(Vector2.Lerp(lastMouse, mouse, i / (float)steps), radius, erase);
+        float spacing = MossBrushSettings.Shape == MossBrushShape.Mossy
+            ? radius * 2f * MossBrushSettings.Spacing
+            : radius * 0.25f;
+        spacing = Mathf.Max(spacing, 0.0001f);
+
+        // Carry the leftover distance between events so dabs stay evenly spaced along the stroke.
+        float dist = Vector3.Distance(from, to);
+        if (strokeCarry + dist < spacing) { strokeCarry += dist; lastMouse = mouse; return; }
+        int stamped = 0;
+        for (float s = spacing - strokeCarry; s <= dist && stamped < 200; s += spacing, stamped++)
+            StampAt(Vector2.Lerp(lastMouse, mouse, s / dist), radius, erase);
+        strokeCarry = (strokeCarry + dist) % spacing;
         lastMouse = mouse;
     }
+
+    private float strokeCarry;
 
     private void StampAt(Vector2 mouse, float radius, bool erase)
     {
         Ray ray = HandleUtility.GUIPointToWorldRay(mouse);
+        Dab dab = NextDab();
         foreach (MossMask mask in masks)
             if (mask != null && mask.isActiveAndEnabled)
-                Stamp(mask, ray, radius, MossBrushSettings.Strength, MossBrushSettings.Hardness, erase);
+                Stamp(mask, ray, radius, MossBrushSettings.Strength, MossBrushSettings.Hardness, erase, dab);
     }
 
-    private static void Stamp(MossMask mask, Ray ray, float radius, float strength, float hardness, bool erase)
+    private Dab NextDab()
+    {
+        var dab = new Dab { Size = 1f, Cos = 1f };
+        if (MossBrushSettings.Shape != MossBrushShape.Mossy) return dab;
+
+        float R() => (float)rng.NextDouble();
+        float angle = R() * Mathf.PI * 2f;
+        float scatterAngle = R() * Mathf.PI * 2f, scatter = Mathf.Sqrt(R()) * MossBrushSettings.Scatter;
+        dab.Offset = new Vector2(Mathf.Cos(scatterAngle), Mathf.Sin(scatterAngle)) * scatter;
+        dab.Size = 1f + (R() * 2f - 1f) * MossBrushSettings.SizeJitter;
+        dab.Cos = Mathf.Cos(angle);
+        dab.Sin = Mathf.Sin(angle);
+        dab.Seed = new Vector2(R() * 1000f, R() * 1000f);
+        dab.GrainSeed = rng.Next();
+        return dab;
+    }
+
+    private static void Stamp(MossMask mask, Ray ray, float radius, float strength, float hardness, bool erase, Dab dab)
     {
         Rect rect = mask.LocalRect;
         if (rect.width <= 0f || rect.height <= 0f) return;
@@ -146,12 +191,14 @@ public class MossBrushTool : EditorTool
 
         Transform t = mask.transform;
         if (!new Plane(t.forward, t.position).Raycast(ray, out float hit)) return;
-        Vector3 center = ray.GetPoint(hit);
+        Vector3 axisX = t.right.normalized, axisY = t.up.normalized;
+        Vector3 center = ray.GetPoint(hit) + (axisX * dab.Offset.x + axisY * dab.Offset.y) * radius;
+        radius *= dab.Size;
 
         // The circle's bounding square, mapped into mask UV, gives the cells worth checking.
         Matrix4x4 spriteToWorld = SpriteToWorld(mask);
         Matrix4x4 worldToSprite = spriteToWorld.inverse;
-        Vector3 right = t.right.normalized * radius, up = t.up.normalized * radius;
+        Vector3 right = axisX * radius, up = axisY * radius;
         Vector2 min = Vector2.positiveInfinity, max = Vector2.negativeInfinity;
         foreach (Vector3 corner in new[] { center - right - up, center + right - up, center - right + up, center + right + up })
         {
@@ -175,17 +222,44 @@ public class MossBrushTool : EditorTool
         Vector3 stepX = UVToWorld(spriteToWorld, rect, new Vector2(1.5f / w, 0.5f / h)) - origin;
         Vector3 stepY = UVToWorld(spriteToWorld, rect, new Vector2(0.5f / w, 1.5f / h)) - origin;
 
+        bool mossy = MossBrushSettings.Shape == MossBrushShape.Mossy;
+        // Clump size and grain are in world units; convert them to brush radii for the tip.
+        float clumpsPerRadius = radius / MossBrushSettings.PatternScale;
+        float grainPerRadius = radius / (MossBrushSettings.PatternScale * 0.025f);
+        float grain = MossBrushSettings.Grain;
+
         bool changed = false;
         for (int y = y0; y <= y1; y++)
         for (int x = x0; x <= x1; x++)
         {
-            float d = Vector3.Distance(origin + stepX * x + stepY * y, center) / radius;
-            if (d >= 1f) continue;
+            Vector3 offset = origin + stepX * x + stepY * y - center;
+            float tip = 1f;
+            float d;
+            if (mossy)
+            {
+                // Brush-local coordinates, rotated by this dab's angle.
+                float lx = Vector3.Dot(offset, axisX) / radius, ly = Vector3.Dot(offset, axisY) / radius;
+                float u = lx * dab.Cos - ly * dab.Sin, v = lx * dab.Sin + ly * dab.Cos;
+                d = Mathf.Sqrt(u * u + v * v);
+                tip = MossTip(u, v, ref d, dab, clumpsPerRadius, grainPerRadius, grain);
+            }
+            else d = offset.magnitude / radius;
+            if (d >= 1f || tip <= 0f) continue;
+
             float falloff = d <= hardness ? 1f : 1f - Mathf.SmoothStep(0f, 1f, (d - hardness) / (1f - hardness));
             float amount = strength * falloff;
 
             byte before = mask.GetCell(x, y);
-            float after = erase ? before * (1f - amount) : before + (255f - before) * amount;
+            float after;
+            if (erase) after = before * (1f - amount * tip);
+            else
+            {
+                // Each dab raises a cell toward its own tip value, so one dab leaves its texture
+                // behind; overlapping dabs (different tips) fill in gradually, like in Photoshop.
+                float target = 255f * tip;
+                if (before >= target) continue;
+                after = before + (target - before) * amount;
+            }
             byte value = (byte)Mathf.Clamp(erase ? Mathf.FloorToInt(after) : Mathf.CeilToInt(after), 0, 255);
             if (value == before) continue;
             mask.SetCell(x, y, value);
@@ -195,6 +269,46 @@ public class MossBrushTool : EditorTool
         mask.Commit();
         if (changed && PrefabUtility.IsPartOfPrefabInstance(mask))
             PrefabUtility.RecordPrefabInstancePropertyModifications(mask);
+    }
+
+    // ---- Mossy tip ------------------------------------------------------------------------------
+
+    /// <summary>
+    /// The moss tip at brush-local (u, v), radius 1: clumps with thin gaps, speckle, and a ragged rim
+    /// (it pushes <paramref name="d"/> in and out). Every dab samples a different patch of noise.
+    /// </summary>
+    private static float MossTip(float u, float v, ref float d, Dab dab, float clumpsPerRadius, float grainPerRadius, float grain)
+    {
+        d += (Fbm(u * clumpsPerRadius * 3f + dab.Seed.y, v * clumpsPerRadius * 3f - dab.Seed.x) - 0.5f) * 0.7f;
+
+        float clump = Fbm(u * clumpsPerRadius + dab.Seed.x, v * clumpsPerRadius + dab.Seed.y);
+        float coverage = Mathf.Lerp(0.15f, 1f, Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.35f, 0.62f, clump)));
+
+        float speck = Hash(Mathf.FloorToInt(u * grainPerRadius) ^ dab.GrainSeed, Mathf.FloorToInt(v * grainPerRadius));
+        return coverage * Mathf.Lerp(1f, Mathf.Sqrt(speck), grain);
+    }
+
+    /// <summary>Three octaves of Perlin noise, roughly 0–1.</summary>
+    private static float Fbm(float x, float y)
+    {
+        float sum = 0f, amp = 0.5f, norm = 0f;
+        for (int i = 0; i < 3; i++)
+        {
+            sum += Mathf.PerlinNoise(x + 113.1f * i, y - 57.9f * i) * amp;
+            norm += amp;
+            x *= 2.03f; y *= 2.03f; amp *= 0.5f;
+        }
+        return sum / norm;
+    }
+
+    private static float Hash(int x, int y)
+    {
+        unchecked
+        {
+            uint h = (uint)x * 374761393u + (uint)y * 668265263u;
+            h = (h ^ (h >> 13)) * 1274126177u;
+            return ((h ^ (h >> 16)) & 0xFFFFFF) / 16777215f;
+        }
     }
 
     /// <summary>Sprite space (the sprite's rect, unflipped) to world, including the renderer's flips.</summary>
@@ -264,11 +378,54 @@ public class MossBrushTool : EditorTool
     }
 }
 
+internal enum MossBrushShape { Soft, Mossy }
+
 /// <summary>Brush settings, kept between sessions in EditorPrefs.</summary>
 internal static class MossBrushSettings
 {
     public static event Action Changed;
     public static int MaskCount;
+
+    public static MossBrushShape Shape
+    {
+        get => (MossBrushShape)EditorPrefs.GetInt("TLA.MossBrush.Shape", (int)MossBrushShape.Mossy);
+        set { EditorPrefs.SetInt("TLA.MossBrush.Shape", (int)value); Changed?.Invoke(); }
+    }
+
+    /// <summary>World size of one moss clump.</summary>
+    public static float PatternScale
+    {
+        get => EditorPrefs.GetFloat("TLA.MossBrush.PatternScale", 0.6f);
+        set { EditorPrefs.SetFloat("TLA.MossBrush.PatternScale", Mathf.Clamp(value, 0.05f, 10f)); Changed?.Invoke(); }
+    }
+
+    /// <summary>Gap between dabs, as a fraction of the brush diameter.</summary>
+    public static float Spacing
+    {
+        get => EditorPrefs.GetFloat("TLA.MossBrush.Spacing", 0.3f);
+        set { EditorPrefs.SetFloat("TLA.MossBrush.Spacing", Mathf.Clamp(value, 0.02f, 2f)); Changed?.Invoke(); }
+    }
+
+    /// <summary>How far each dab can land from the cursor, in brush radii.</summary>
+    public static float Scatter
+    {
+        get => EditorPrefs.GetFloat("TLA.MossBrush.Scatter", 0.35f);
+        set { EditorPrefs.SetFloat("TLA.MossBrush.Scatter", Mathf.Clamp(value, 0f, 2f)); Changed?.Invoke(); }
+    }
+
+    /// <summary>Random size change per dab, 0 = none, 0.5 = between half and one and a half.</summary>
+    public static float SizeJitter
+    {
+        get => EditorPrefs.GetFloat("TLA.MossBrush.SizeJitter", 0.3f);
+        set { EditorPrefs.SetFloat("TLA.MossBrush.SizeJitter", Mathf.Clamp(value, 0f, 0.9f)); Changed?.Invoke(); }
+    }
+
+    /// <summary>0 = smooth clumps, 1 = heavy speckle.</summary>
+    public static float Grain
+    {
+        get => EditorPrefs.GetFloat("TLA.MossBrush.Grain", 0.6f);
+        set { EditorPrefs.SetFloat("TLA.MossBrush.Grain", Mathf.Clamp01(value)); Changed?.Invoke(); }
+    }
 
     public static float Size
     {
@@ -303,6 +460,17 @@ internal class MossBrushOverlay : Overlay, ITransientOverlay
         AddSlider(root, "Strength", 0.05f, 1f, MossBrushSettings.Strength, v => MossBrushSettings.Strength = v);
         AddSlider(root, "Hardness", 0f, 0.99f, MossBrushSettings.Hardness, v => MossBrushSettings.Hardness = v);
 
+        var shape = new EnumField("Shape", MossBrushSettings.Shape);
+        shape.RegisterValueChangedCallback(e => MossBrushSettings.Shape = (MossBrushShape)e.newValue);
+        root.Add(shape);
+        var mossyOptions = new VisualElement();
+        AddSlider(mossyOptions, "Clump Size", 0.05f, 5f, MossBrushSettings.PatternScale, v => MossBrushSettings.PatternScale = v);
+        AddSlider(mossyOptions, "Grain", 0f, 1f, MossBrushSettings.Grain, v => MossBrushSettings.Grain = v);
+        AddSlider(mossyOptions, "Spacing", 0.02f, 2f, MossBrushSettings.Spacing, v => MossBrushSettings.Spacing = v);
+        AddSlider(mossyOptions, "Scatter", 0f, 2f, MossBrushSettings.Scatter, v => MossBrushSettings.Scatter = v);
+        AddSlider(mossyOptions, "Size Jitter", 0f, 0.9f, MossBrushSettings.SizeJitter, v => MossBrushSettings.SizeJitter = v);
+        root.Add(mossyOptions);
+
         var count = new Label();
         var help = new Label("Drag to paint · Shift+drag to erase · [ ] size")
         {
@@ -316,6 +484,7 @@ internal class MossBrushOverlay : Overlay, ITransientOverlay
         void Sync()
         {
             size.SetValueWithoutNotify(MossBrushSettings.Size);
+            mossyOptions.style.display = MossBrushSettings.Shape == MossBrushShape.Mossy ? DisplayStyle.Flex : DisplayStyle.None;
             count.text = MossBrushSettings.MaskCount == 0
                 ? "No Moss Masks in the scene yet. Select trunk pieces and add one."
                 : $"{MossBrushSettings.MaskCount} Moss Mask(s) in the scene";
