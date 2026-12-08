@@ -1,0 +1,67 @@
+# Reach-test room. Luke plays it and reports the biggest gap/ledge/wall he can clear.
+scene  Assets/Scenes/Prototypes/_Calibration.unity
+theme  cave
+spawn  1 1
+
+# --- Gap ladder: gaps of 4, 5, 6, 7, 8, 9, 10 units ---
+room 0 0 Gap ladder
+block ground   -4  -1   10 1
+label 6 1.5 gap 4
+block ground   10  -1    4 1
+label 14 1.5 gap 5
+block ground   19  -1    4 1
+label 23 1.5 gap 6
+block ground   29  -1    4 1
+label 33 1.5 gap 7
+block ground   40  -1    4 1
+label 44 1.5 gap 8
+block ground   52  -1    4 1
+label 56 1.5 gap 9
+block ground   65  -1    4 1
+label 69 1.5 gap 10
+block ground   79  -1   10 1
+block ground   -6  -7   95 1   pit floor
+block climb    -6  -6    1 6   climb back up
+
+# --- Ledge ladder: steps 2, 2.5, 3, 3.5, 4 units tall ---
+room 92 0 Ledge ladder
+block ground   89  -1   10 1
+block ground   99   0    4 2
+label 99 2.5 2
+block ground  103   0    4 4.5
+label 103 5 2.5
+block ground  107   0    4 7.5
+label 107 8 3
+block ground  111   0    4 11
+label 111 11.5 3.5
+block ground  115   0    4 15
+label 115 15.5 4
+
+# --- Climb walls: 4, 6, 8, 10, 12 tall ---
+room 122 0 Climb walls
+block ground  119  -1   50 1
+block climb   126   0    2 4
+label 126 4.5 4
+block climb   133   0    2 6
+label 133 6.5 6
+block climb   140   0    2 8
+label 140 8.5 8
+block climb   147   0    2 10
+label 147 10.5 10
+block climb   154   0    2 12
+label 154 12.5 12
+
+# --- Mushroom: how high does it throw you? Height marks every 4 units ---
+room 172 0 Mushroom height
+block ground  169  -1   14 1
+prefab mushroom 177 0
+block deco    180   4    0.2 0.2
+label 180.5 4 4
+block deco    180   8    0.2 0.2
+label 180.5 8 8
+block deco    180  12    0.2 0.2
+label 180.5 12 12
+block deco    180  16    0.2 0.2
+label 180.5 16 16
+block deco    180  20    0.2 0.2
+label 180.5 20 20
