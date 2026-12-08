@@ -48,6 +48,10 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
              "ability-unlock screens still show. Takes effect live.")]
     [SerializeField] private bool hideHud = false;
 
+    [Tooltip("Remove all painted moss for before/after footage: trunks draw bare and climbing never " +
+             "slips on painted moss. Takes effect live in Play. The painted masks are untouched.")]
+    [SerializeField] private bool hideMoss = false;
+
     private const string ProductionModeKey = "Debug.ProductionMode";
 
     /// <summary>
@@ -80,6 +84,9 @@ public class DebugSettings : PersistentSingleton<DebugSettings>
     public bool OverrideLensSize => !ProductionMode && overrideLensSize;
     public float LensSize => lensSize;
     public bool HideHud => !ProductionMode && hideHud;
+
+    /// <summary>True while the Hide Moss recording toggle is on. False outside Play (no instance yet).</summary>
+    public static bool MossHidden => Instance != null && !ProductionMode && Instance.hideMoss;
 
     // The HUD canvases this component switched off, so turning Hide HUD off again restores exactly
     // those and never re-enables a canvas a view hid on purpose.

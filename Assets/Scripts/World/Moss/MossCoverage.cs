@@ -42,7 +42,8 @@ public class MossCoverage : MonoBehaviour
         if (sprite == null) return;
 
         spriteRenderer.GetPropertyBlock(block);
-        block.SetTexture(MossMaskId, mask.Texture);
+        // A black mask is zero coverage everywhere, so the trunk draws bare without losing the paint.
+        block.SetTexture(MossMaskId, DebugSettings.MossHidden ? Texture2D.blackTexture : mask.Texture);
         block.SetVector(MossMaskRectId, SheetRect(sprite));
         spriteRenderer.SetPropertyBlock(block);
     }

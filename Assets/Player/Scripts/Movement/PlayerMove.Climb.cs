@@ -378,6 +378,16 @@ public partial class PlayerMoveManager : MonoBehaviour
     /// </summary>
     private bool IsOnMoss(Vector2 center, Collider2D[] colliders)
     {
+        // Recording toggle: with the moss hidden, it shouldn't make the player slip either.
+        if (DebugSettings.MossHidden) return false;
+
+        // TEMP, footage capture only: a white box tagged "Moss" slides too, with no cushion.
+        // Delete this loop once the prototype shots are filmed.
+        foreach (Collider2D col in colliders)
+        {
+            if (col.CompareTag("Moss")) return true;
+        }
+
         touchedMoss.Clear();
         foreach (Collider2D col in colliders)
         {
