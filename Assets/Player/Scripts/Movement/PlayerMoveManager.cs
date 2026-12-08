@@ -264,14 +264,14 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         FallingLogic();
 
-        // A mushroom bounce goes straight up: side input is ignored until the lock time or the rise runs out.
+        // A mushroom bounce keeps its own sideways speed: side input is ignored until the lock time or the rise runs out.
         if (isBounceLocked)
         {
             if (Time.time < bounceLockEndTime
                 && rb.linearVelocity.y > 0f
                 && PlayerStateManager.Instance.CurrentState == PlayerState.Fall)
             {
-                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                rb.linearVelocity = new Vector2(bounceLockVelocityX, rb.linearVelocity.y);
                 return;
             }
             isBounceLocked = false;
@@ -404,15 +404,25 @@ public partial class PlayerMoveManager : MonoBehaviour
     private float bounceLockEndTime;
 
     /// <summary>
-    /// Launches the player straight up and ignores side input for a while.
+    /// Horizontal speed from the current mushroom bounce, held while side input is locked.
     /// </summary>
-    /// <param name="force">Upward impulse, same units as ForceMode2D.Impulse.</param>
+    private float bounceLockVelocityX;
+
+    /// <summary>
+    /// Launches the player along bounceDir and ignores side input for a while.
+    /// </summary>
+    /// <param name="force">Impulse size, same units as ForceMode2D.Impulse.</param>
     /// <param name="lockDuration">Seconds side input is ignored; also ends at the top of the bounce.</param>
-    public void MushroomBounce(float force, float lockDuration)
+    /// <param name="bounceDir">Launch direction; any length, z is ignored. Zero falls back to straight up.</param>
+    public void MushroomBounce(float force, float lockDuration, Vector3 bounceDir)
     {
+        Vector2 dir = new Vector2(bounceDir.x, bounceDir.y);
+        dir = dir.sqrMagnitude > 0.0001f ? dir.normalized : Vector2.up;
+
         // Set the velocity now rather than AddForce: an impulse only lands on the next physics step,
-        // so the lock check in FixedUpdate would see y = 0 first and release immediately.
-        rb.linearVelocity = Vector2.up * (force / rb.mass);
+        // so the lock check in FixedUpdate would see the old velocity first and release immediately.
+        rb.linearVelocity = dir * (force / rb.mass);
+        bounceLockVelocityX = rb.linearVelocity.x;
         isBounceLocked = lockDuration > 0f;
         bounceLockEndTime = Time.time + lockDuration;
 

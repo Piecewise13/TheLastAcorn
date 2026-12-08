@@ -1798,7 +1798,8 @@ GameObject:
   - component: {fileID: 912642359521414640}
   - component: {fileID: 4577416589226543663}
   - component: {fileID: 5588068453912070646}
-  - component: {fileID: 2598228949633313818}
+  - component: {fileID: 8609650579220344418}
+  - component: {fileID: 6514892954806740898}
   m_Layer: 8
   m_Name: BouncyMushroom
   m_TagString: Untagged
@@ -1838,6 +1839,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Mushroom
   animator: {fileID: 4577416589226543663}
   bounceForce: 30
+  bounceCollider: {fileID: 8609650579220344418}
+  horizontalLockDuration: 0.25
   glowDuration: 2
   onBounceFeedback: {fileID: 2249975124416338411}
   enterGlowFeedback: {fileID: 1872655568733998953}
@@ -1894,8 +1897,8 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
---- !u!60 &2598228949633313818
-PolygonCollider2D:
+--- !u!58 &8609650579220344418
+CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1925,31 +1928,30 @@ PolygonCollider2D:
     serializedVersion: 2
     m_Bits: 4294967295
   m_IsTrigger: 1
-  m_UsedByEffector: 0
+  m_UsedByEffector: 1
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Points:
-    m_Paths:
-    - - {x: 3.120926, y: 0.8324528}
-      - {x: -1.9067535, y: 0.81840515}
-      - {x: -6.1264954, y: -1.5977287}
-      - {x: -8.214866, y: -6.3645935}
-      - {x: -2.267549, y: -9.4347725}
-      - {x: 7.188202, y: -9.319544}
-      - {x: 10.5301075, y: -7.8912163}
-      - {x: 9.213623, y: -2.9142914}
-      - {x: 6.8074865, y: -0.28116614}
-  m_UseDelaunayMesh: 1
+  m_Offset: {x: 1.1, y: -7.72}
+  m_Radius: 8.8
+--- !u!251 &6514892954806740898
+PlatformEffector2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4593649195396759734}
+  m_Enabled: 1
+  m_UseColliderMask: 1
+  m_ColliderMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RotationalOffset: 0
+  m_UseOneWay: 1
+  m_UseOneWayGrouping: 0
+  m_SurfaceArc: 180
+  m_UseSideFriction: 0
+  m_UseSideBounce: 0
+  m_SideArc: 1
 --- !u!1 &4718646688815360802
 GameObject:
   m_ObjectHideFlags: 0
@@ -2478,7 +2480,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2991488793077554980
 Transform:
   m_ObjectHideFlags: 0

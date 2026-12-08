@@ -9,6 +9,14 @@ public class Mushroom : MonoBehaviour
 {
     [SerializeField] private Animator animator = null!;
     [SerializeField] private float bounceForce = 15f;
+    [SerializeField] private CircleCollider2D bounceCollider = null!;
+
+    [Tooltip("How much the hit point tilts the bounce away from straight up. 0 = always straight up, " +
+             "1 = full angle from the mushroom center to the player.")]
+    [SerializeField, Range(0f, 1f)] private float directionInfluence = 0.35f;
+
+    [Tooltip("Largest tilt from straight up, in degrees, no matter where the player hits.")]
+    [SerializeField, Range(0f, 89f)] private float maxBounceAngle = 30f;
 
     [Tooltip("Seconds after the bounce that side input is ignored. The lock also ends at the top " +
              "of the bounce if that comes first.")]
@@ -37,8 +45,10 @@ public class Mushroom : MonoBehaviour
        // mushroomSFX?.Play();
        
        onBounceFeedback.PlayFeedbacks();
+
+       var bounceDir = GetBounceDirection(collision.gameObject.transform.position);
        //StartGlow();
-       LaunchPlayer(collision.gameObject.transform.root.gameObject);
+       LaunchPlayer(collision.gameObject.transform.root.gameObject, bounceDir);
     }
 
     private void Update()
@@ -74,10 +84,26 @@ public class Mushroom : MonoBehaviour
         glowTimer = glowDuration;
     }
 
-    private void LaunchPlayer(GameObject player)
+    /// <summary>
+    /// Straight up, tilted toward the side the player hit on. The tilt is the center-to-player angle
+    /// scaled by directionInfluence and capped at maxBounceAngle, so the bounce always goes upward.
+    /// </summary>
+    private Vector2 GetBounceDirection(Vector3 playerPosition)
     {
+        Vector2 fromCenter = playerPosition - bounceCollider.bounds.center;
+        if (fromCenter.sqrMagnitude < 0.0001f) return Vector2.up;
+
+        // Negative = hit on the right, positive = hit on the left (degrees from up, counterclockwise).
+        float hitAngle = Vector2.SignedAngle(Vector2.up, fromCenter);
+        float tilt = Mathf.Clamp(hitAngle * directionInfluence, -maxBounceAngle, maxBounceAngle);
+        return Quaternion.Euler(0f, 0f, tilt) * Vector2.up;
+    }
+
+    private void LaunchPlayer(GameObject player, Vector3 bounceDir)
+    {
+        
         var move = player.GetComponentInChildren<PlayerMoveManager>();
         if (move == null) return;
-        move.MushroomBounce(bounceForce, horizontalLockDuration);
+        move.MushroomBounce(bounceForce, horizontalLockDuration, bounceDir);
     }
 }
