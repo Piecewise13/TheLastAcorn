@@ -13,23 +13,19 @@ MonoBehaviour:
   m_Name: BlueRockParallaxProfile
   m_EditorClassIdentifier: Assembly-CSharp::CaveParallaxProfile
   tiers:
-  - name: Black
-    zJitter: 0
-    maxParallaxFactor: -0.2
-    minParallaxFactor: -0.2
   - name: BlueLayer1
     zJitter: 0.3
-    maxParallaxFactor: -0.1
-    minParallaxFactor: -0.08
+    maxParallaxFactor: -0.2
+    minParallaxFactor: -0.4
   - name: BlueLayer2
     zJitter: 0.3
-    maxParallaxFactor: -0.05
-    minParallaxFactor: -0.07
+    maxParallaxFactor: -0.1
+    minParallaxFactor: -0.2
   - name: BehindLayer1
     zJitter: 0.3
     maxParallaxFactor: 0.05
     minParallaxFactor: 0.02
   - name: BehindLayer2
     zJitter: 0.3
-    maxParallaxFactor: 0.1
-    minParallaxFactor: 0.08
+    maxParallaxFactor: 0.15
+    minParallaxFactor: 0.1
