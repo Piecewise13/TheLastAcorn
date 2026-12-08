@@ -28,14 +28,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 680856285245333970}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: -0.32978132, w: 0.9440574}
-  m_LocalPosition: {x: 323.55008, y: 43.27, z: 0}
+  m_LocalRotation: {x: 0.0000003736211, y: 0.000000025744697, z: 0.068759404, w: 0.9976333}
+  m_LocalPosition: {x: 323.55008, y: 43.27, z: -4.7555206e-12}
   m_LocalScale: {x: 0.7559166, y: 0.6294949, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 33953225792572368}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -38.511}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 7.885}
 --- !u!212 &3536490148533856652
 SpriteRenderer:
   serializedVersion: 3
@@ -168,7 +168,7 @@ PlatformEffector2D:
   m_ColliderMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_RotationalOffset: -6.214638
+  m_RotationalOffset: -7.885457
   m_UseOneWay: 1
   m_UseOneWayGrouping: 0
   m_SurfaceArc: 160
