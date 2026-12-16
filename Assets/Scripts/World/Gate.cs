@@ -135,10 +135,26 @@ public class Gate : MonoBehaviour
         OpenGateSequence(destroyCancellationToken).Forget();
     }
 
-    private async UniTask OpenGateSequence(CancellationToken cancellationToken)
+    // Play Mode only: runs the full open (feedbacks, Glide unlock, GateOpened) without collecting charges.
+    [NaughtyAttributes.Button("Debug: Activate Gate")]
+    private void DebugActivateGate()
+    {
+        if (!Application.isPlaying || isActivated) return;
+
+        // Held at the full count so Update stops treating a grounded player as a reset.
+        numChargeCollected = gateCharges.Count;
+        isActivated = true;
+
+        OpenGateSequence(destroyCancellationToken, waitForCharges: false).Forget();
+    }
+
+    private async UniTask OpenGateSequence(CancellationToken cancellationToken, bool waitForCharges = true)
     {
         // Charges can be collected in any order, so wait on all of them rather than the last in the list
-        await UniTask.WaitUntil(AllChargesFinishedMovement, cancellationToken: cancellationToken);
+        if (waitForCharges)
+        {
+            await UniTask.WaitUntil(AllChargesFinishedMovement, cancellationToken: cancellationToken);
+        }
 
         // Move all charges towards the gate top
         List<UniTask> moveTasks = new List<UniTask>();
@@ -150,15 +166,15 @@ public class Gate : MonoBehaviour
 
         // Wait for all charges to reach the gate top
         await UniTask.WhenAll(moveTasks);
-
-        await activateFeedback.PlayFeedbacksAsync(destroyCancellationToken);
-
+        
         // Delete the gate charges
         foreach (GateCharge gateCharge in gateCharges)
         {
             Destroy(gateCharge.gameObject);
         }
 
+        await activateFeedback.PlayFeedbacksAsync(destroyCancellationToken);
+        
         PlayerAbilityManager.Instance.UnlockAbility(PlayerAbilityManager.Abilities.Glide);
         GateOpened?.Invoke();
     }
