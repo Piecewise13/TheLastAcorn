@@ -42,10 +42,16 @@ public class GateCharge : MonoBehaviour
     [SerializeField] private float resetDuration = 1f;
 
 
-    void Start()
+    // The sprite is cached in Awake, not Start, because Gate.Start calls ActivateCharge and Unity
+    // does not order one object's Start against another's. Every Awake runs before any Start.
+    void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         activatedColor = spriteRenderer.color;
+    }
+
+    void Start()
+    {
 
         originalPosition = transform.position;
 
