@@ -19,8 +19,8 @@ MonoBehaviour:
     minParallaxFactor: -0.09
   - name: BlueLayer2
     zJitter: 0.3
-    maxParallaxFactor: -0.05
-    minParallaxFactor: -0.02
+    maxParallaxFactor: -0.02
+    minParallaxFactor: -0.05
   - name: BehindLayer1
     zJitter: 0.3
     maxParallaxFactor: 0.05
