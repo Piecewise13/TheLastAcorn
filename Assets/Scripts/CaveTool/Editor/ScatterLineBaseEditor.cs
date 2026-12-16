@@ -91,7 +91,7 @@ public abstract class ScatterLineBaseEditor : Editor
             EditorStyles.miniLabel);
 
         bool wasAddMode = addMode;
-        addMode = GUILayout.Toggle(addMode, addMode ? "Adding Points (click to stop)" : "Add Points",
+        addMode = GUILayout.Toggle(addMode, addMode ? "Adding Points (click or Space to stop)" : "Add Points",
             "Button", GUILayout.Height(24f));
         if (addMode != wasAddMode)
             SceneView.RepaintAll();
@@ -128,7 +128,7 @@ public abstract class ScatterLineBaseEditor : Editor
             EditorGUILayout.HelpBox(
                 $"Click in the Scene view to add a point {where}. Click a handle first to draw on " +
                 "from that node instead of the end. Shift-click near the line to insert one between " +
-                "two existing points. Select a handle and press Delete to remove it.",
+                "two existing points. Select a handle and press Delete to remove it. Press Space to stop adding.",
                 MessageType.Info);
         }
     }
@@ -270,8 +270,11 @@ public abstract class ScatterLineBaseEditor : Editor
 
         Undo.RecordObject(line, "Delete Scatter Line Point");
         line.Points.RemoveAt(selectedPoint);
-        selectedPoint = -1;
+        // Step back to the previous point so repeated Delete presses walk backwards down the line.
+        // Deleting point 0 has no previous point, so the new point 0 takes the selection.
+        selectedPoint = Mathf.Max(0, selectedPoint - 1);
         EditorUtility.SetDirty(line);
+        Repaint();
         SceneView.RepaintAll();
         ScatterLineAutoRegenerate.Schedule(line);
     }
@@ -423,6 +426,16 @@ public abstract class ScatterLineBaseEditor : Editor
         {
             AddPoint(line, MouseToWorld(evt.mousePosition), evt.shift);
             evt.Use();
+            return;
+        }
+
+        // Space ends a drawing run without a trip back to the Inspector button.
+        if (addMode && evt.type == EventType.KeyDown && evt.keyCode == KeyCode.Space)
+        {
+            addMode = false;
+            evt.Use();
+            Repaint();
+            SceneView.RepaintAll();
             return;
         }
 

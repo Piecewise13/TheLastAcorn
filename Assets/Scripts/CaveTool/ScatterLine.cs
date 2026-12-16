@@ -9,6 +9,7 @@ using UnityEngine;
 ///
 /// Existing cave/cliff components deserialize onto this type, so their look is unchanged.
 /// </summary>
+[SelectionBase]
 public class ScatterLine : ScatterLineBase
 {
     [Header("Graded content")]

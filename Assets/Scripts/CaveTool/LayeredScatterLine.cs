@@ -41,6 +41,7 @@ public class ScatterLayer
 ///
 /// The whole stack shares the line's one seed, so a rebuild is reproducible; layers walk in order.
 /// </summary>
+[SelectionBase]
 public class LayeredScatterLine : ScatterLineBase
 {
     [Header("Layers")]
