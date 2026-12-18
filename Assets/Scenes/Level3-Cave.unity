@@ -3084,6 +3084,7 @@ MonoBehaviour:
   alignToNormal: 1
   rotationJitter: 10.3
   mirrorVariety: 1
+  ignoreParentScale: 0
   sortingOrder: 3
   offsetDepthSorting: 0
   seed: 3
@@ -4450,6 +4451,7 @@ MonoBehaviour:
   alignToNormal: 1
   rotationJitter: 18
   mirrorVariety: 1
+  ignoreParentScale: 0
   sortingOrder: 3
   offsetDepthSorting: 0
   seed: 3
@@ -19600,11 +19602,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2517045357991778630, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 75.953674
+      value: 118.832184
       objectReference: {fileID: 0}
     - target: {fileID: 2517045357991778630, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.2255096
+      value: 1.3952751
       objectReference: {fileID: 0}
     - target: {fileID: 3479654395587787292, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: m_Name
@@ -19644,11 +19646,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5842013337900111419, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 75.953674
+      value: 118.832184
       objectReference: {fileID: 0}
     - target: {fileID: 5842013337900111419, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.2255096
+      value: 1.3952751
       objectReference: {fileID: 0}
     - target: {fileID: 5917484444695677336, guid: 0fa78b0f3adf8493b88a27bba0e844bb, type: 3}
       propertyPath: Lens.OrthographicSize
