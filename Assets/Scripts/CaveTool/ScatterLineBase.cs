@@ -110,6 +110,11 @@ public abstract class ScatterLineBase : MonoBehaviour
     [Tooltip("Random +/- degrees on top of the surface rotation.")]
     [Range(0f, 45f)] [SerializeField] protected float rotationJitter = 6f;
 
+    [Tooltip("Turns any prop that would come out upside down (its top pointing below horizontal) " +
+             "180 degrees so it stands the right way up. Leave off for cave ceilings, where hanging " +
+             "props are the point.")]
+    [SerializeField] protected bool keepUpright;
+
     [Tooltip("Randomly mirrors props left-to-right, so some read as flipped and others as rotated.")]
     [SerializeField] protected bool mirrorVariety = true;
 
@@ -127,6 +132,11 @@ public abstract class ScatterLineBase : MonoBehaviour
              "(more offset, away from the path) draw further back; props nearer the path draw in " +
              "front. 0 keeps every prop on the shared sorting order above.")]
     [Min(0f)] [SerializeField] protected float offsetDepthSorting;
+
+    [Header("Collision")]
+    [Tooltip("Turns every collider on this line's props on or off. Off makes the whole line pure " +
+             "decoration the player passes through. Applies instantly, no regenerate needed.")]
+    [SerializeField] protected bool collisionEnabled = true;
 
     [Header("Randomisation")]
     [Tooltip("Same seed and same shape always produce the same props. Every new line starts on its " +
@@ -189,6 +199,31 @@ public abstract class ScatterLineBase : MonoBehaviour
     }
 
     public bool HasSeed => seed != 0;
+
+    /// <summary>Whether props that land upside down get turned 180 degrees to stand upright.</summary>
+    public bool KeepUpright => keepUpright;
+
+    /// <summary>Whether this line's props keep their colliders switched on.</summary>
+    public bool CollisionEnabled => collisionEnabled;
+
+    /// <summary>
+    /// Sets every 2D and 3D collider on every placed prop to match <see cref="collisionEnabled"/>.
+    /// Hand-moved props are included, since they still belong to this line.
+    /// </summary>
+    public void ApplyCollision()
+    {
+        foreach (GeneratedProp record in generated)
+        {
+            if (record == null || record.instance == null)
+                continue;
+
+            foreach (Collider2D col in record.instance.GetComponentsInChildren<Collider2D>(true))
+                col.enabled = collisionEnabled;
+
+            foreach (Collider col in record.instance.GetComponentsInChildren<Collider>(true))
+                col.enabled = collisionEnabled;
+        }
+    }
 
     /// <summary>
     /// Unity message, editor only: a line added to a scene seeds itself, so dropping two of them on

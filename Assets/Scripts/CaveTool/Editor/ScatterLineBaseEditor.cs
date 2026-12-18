@@ -58,6 +58,7 @@ public abstract class ScatterLineBaseEditor : Editor
         DrawParallaxSection(line);
         bool settingsChanged = EditorGUI.EndChangeCheck();
 
+        DrawCollisionSection(line);
         DrawGenerateSection(line);
 
         serializedObject.ApplyModifiedProperties();
@@ -166,6 +167,7 @@ public abstract class ScatterLineBaseEditor : Editor
         EditorGUILayout.LabelField("Orientation", EditorStyles.boldLabel);
         if (!fill)
             EditorGUILayout.PropertyField(serializedObject.FindProperty("alignToNormal"));
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("keepUpright"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("rotationJitter"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("mirrorVariety"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("ignoreParentScale"));
@@ -174,6 +176,35 @@ public abstract class ScatterLineBaseEditor : Editor
         EditorGUILayout.LabelField("Sorting", EditorStyles.boldLabel);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("sortingOrder"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("offsetDepthSorting"));
+    }
+
+    /// <summary>
+    /// Collision toggle. Drawn outside the regenerate change check: flipping it only switches
+    /// colliders on the props already placed, so there is nothing to rebuild.
+    /// </summary>
+    private void DrawCollisionSection(ScatterLineBase line)
+    {
+        EditorGUILayout.Space();
+        EditorGUILayout.LabelField("Collision", EditorStyles.boldLabel);
+
+        EditorGUI.BeginChangeCheck();
+        EditorGUILayout.PropertyField(serializedObject.FindProperty("collisionEnabled"));
+        if (!EditorGUI.EndChangeCheck())
+            return;
+
+        serializedObject.ApplyModifiedProperties();
+
+        // Record each collider so the toggle undoes in one step along with the field.
+        foreach (GeneratedProp record in line.Generated)
+        {
+            if (record == null || record.instance == null)
+                continue;
+
+            Undo.RecordObjects(record.instance.GetComponentsInChildren<Collider2D>(true), "Toggle Scatter Line Collision");
+            Undo.RecordObjects(record.instance.GetComponentsInChildren<Collider>(true), "Toggle Scatter Line Collision");
+        }
+
+        line.ApplyCollision();
     }
 
     private void DrawGenerateSection(ScatterLineBase line)

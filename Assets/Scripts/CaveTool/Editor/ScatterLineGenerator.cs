@@ -80,10 +80,13 @@ public static class ScatterLineGenerator
         Vector3 scaleCompensation = line.IgnoreParentScale ? InverseMagnitude(parent.lossyScale) : Vector3.one;
         foreach (PropPlacement placement in placements)
         {
-            GeneratedProp record = Place(placement, parent, scaleCompensation);
+            GeneratedProp record = Place(placement, parent, scaleCompensation, line.KeepUpright);
             if (record != null)
                 line.Generated.Add(record);
         }
+
+        // Fresh prefab instances arrive with their colliders on; match the line's toggle.
+        line.ApplyCollision();
 
         // Put the pivot in the middle of what was just placed, so the line's own transform sits at
         // the centre of the prop cluster rather than wherever the line happened to start.
@@ -248,7 +251,8 @@ public static class ScatterLineGenerator
         return magnitude > 1e-5f ? 1f / magnitude : 1f;
     }
 
-    private static GeneratedProp Place(PropPlacement placement, Transform parent, Vector3 scaleCompensation)
+    private static GeneratedProp Place(PropPlacement placement, Transform parent, Vector3 scaleCompensation,
+                                       bool keepUpright)
     {
         if (placement.entry == null || placement.entry.prefab == null)
             return null;
@@ -265,6 +269,11 @@ public static class ScatterLineGenerator
         t.rotation = placement.worldRotation;
         // Cancels the parent's scale when the line ignores it; Vector3.one otherwise.
         t.localScale = Vector3.Scale(placement.localScale, scaleCompensation);
+
+        // Checked on the final matrix, so a negative Y scale or a mirrored parent counts too. A
+        // 180 turn about world Z flips the art's up back above horizontal without mirroring it.
+        if (keepUpright && t.localToWorldMatrix.MultiplyVector(Vector3.up).y < 0f)
+            t.Rotate(0f, 0f, 180f, Space.World);
 
         int sortingOrder = placement.sortingOrder;
         SpriteRenderer renderer = instance.GetComponentInChildren<SpriteRenderer>();
