@@ -15,13 +15,13 @@ MonoBehaviour:
   tiers:
   - name: CliffRockBehind
     zJitter: 0.3
-    maxParallaxFactor: 0.1
-    minParallaxFactor: 0.05
+    maxParallaxFactor: 0.05
+    minParallaxFactor: 0.025
   - name: CliffRockMiddle
     zJitter: 0.3
-    maxParallaxFactor: 0
-    minParallaxFactor: -0.1
+    maxParallaxFactor: 0.025
+    minParallaxFactor: 0.005
   - name: CliffRockFront
     zJitter: 0.3
-    maxParallaxFactor: -0.1
-    minParallaxFactor: -0.2
+    maxParallaxFactor: -0.025
+    minParallaxFactor: -0.05
