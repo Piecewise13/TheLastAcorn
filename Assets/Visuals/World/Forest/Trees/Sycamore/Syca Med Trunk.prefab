@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 9000849972432902370}
   - component: {fileID: 4730952696613646538}
   - component: {fileID: -2775587121871335954}
+  - component: {fileID: 1199637049758822179}
   m_Layer: 6
   m_Name: Syca Med Trunk
   m_TagString: Untagged
@@ -444,3 +445,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 590b9430496f5481098d0494e511a7ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MossCoverage
+--- !u!114 &1199637049758822179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7128449707796770411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e01f544c9ae4a50909dd1dea1b9fcb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TreePiece
+  pieceType: 1
+  sockets:
+  - name: In
+    role: 0
+    isBranchPoint: 0
+    a: {x: -2.540709, y: -12.453793}
+    b: {x: 2.0062327, y: -12.382923}
+  - name: Out
+    role: 1
+    isBranchPoint: 0
+    a: {x: -1.4561825, y: 13.434956}
+    b: {x: 2.5469496, y: 13.507378}

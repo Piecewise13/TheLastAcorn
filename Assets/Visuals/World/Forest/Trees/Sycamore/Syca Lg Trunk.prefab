@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 1774329904361984762}
   - component: {fileID: 8500149838337554049}
   - component: {fileID: -4326675879150278249}
+  - component: {fileID: 8036472788942040810}
   m_Layer: 6
   m_Name: Syca Lg Trunk
   m_TagString: Untagged
@@ -31,8 +32,8 @@ Transform:
   m_GameObject: {fileID: 6717082285290592853}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.0212555, y: 44.036808, z: -0.1}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 13.38, y: 44.04, z: -0.1}
+  m_LocalScale: {x: 1, y: 0.9966, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -542,3 +543,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 590b9430496f5481098d0494e511a7ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MossCoverage
+--- !u!114 &8036472788942040810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6717082285290592853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e01f544c9ae4a50909dd1dea1b9fcb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TreePiece
+  pieceType: 1
+  sockets:
+  - name: In
+    role: 0
+    isBranchPoint: 0
+    a: {x: -2.599495, y: -16.702415}
+    b: {x: 1.9648266, y: -16.66231}
+  - name: Out
+    role: 1
+    isBranchPoint: 0
+    a: {x: -0.9355612, y: 17.299267}
+    b: {x: 2.6272469, y: 17.2651}

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 972e9e36fa1884490a4433844883e356, type: 3}
+  m_Name: SycamoreTreeLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::TreePieceLibrary
+  species:
+  - name: Sycamore
+    bases:
+    - {fileID: 7858679494410735387, guid: 1e134e6000d6848e2983e4739b6b08a9, type: 3}
+    - {fileID: 8054998210293061740, guid: faf0d2b2353f84f6dada3e0deb4a24b4, type: 3}
+    - {fileID: 361450576663210014, guid: 093aea2bb1f334d6b87c310ba017cdb6, type: 3}
+    trunks:
+    - {fileID: 6717082285290592853, guid: f0738c7b1cbc445e69d4ca266fbc451d, type: 3}
+    - {fileID: 7128449707796770411, guid: 84d3ca1cdbcb248ecbcab9b29b1d9add, type: 3}
+    - {fileID: 2298450010412255695, guid: 0f8347cd46cf54c79b66371b09bc9d1d, type: 3}
+    splits:
+    - {fileID: 7305692758250406574, guid: ff6fa9b01c186492ebcf14f57bd408b7, type: 3}
+    - {fileID: 5436347955871269522, guid: 0477e312534644ed4a66718e212c2a8e, type: 3}
+    - {fileID: 3762755092030773181, guid: 7f75319e7d736436e88f6447a4de5b11, type: 3}
+    - {fileID: 568263430271173017, guid: 173c205faa3ba4c4eadb9c8cfe7dce68, type: 3}
+    limbs:
+    - {fileID: 5756317150066162081, guid: f25f211d247c047038f93df1b16f73fb, type: 3}
+    - {fileID: 3145127384027457203, guid: 9b58c69affb88471db28541a4c511351, type: 3}
+    - {fileID: 4175728888881366940, guid: aae794584d5514f6ca17fe3379c3f11b, type: 3}
+    - {fileID: 8589457771153768942, guid: 525a29df1bf7b456780ce2a9dfec9928, type: 3}
+    tops:
+    - {fileID: 6566216292554559283, guid: e396f03430b6f46eaa1a7445bf4d3d06, type: 3}
+    - {fileID: 261529956532760409, guid: 88c12f1c89f6f4053a6a2d8849696be9, type: 3}
+    leaves:
+    - {fileID: 3207098770990197539, guid: 9ff2d6360f5b84bcb97477ccb1252bef, type: 3}
+    - {fileID: 229595426053140081, guid: 9375c4acaaefb4dd784e8c04c94663f2, type: 3}
+    - {fileID: 1404503561414360285, guid: cc0ae96d533f4428db09f0b93899f259, type: 3}
+    - {fileID: 7744713718096513719, guid: 281a69c807f2d4352a1eea97b450ada1, type: 3}

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 /// <summary>
 /// A named set of tree piece prefabs for one species (e.g. Sycamore, Birch). Each
@@ -21,11 +22,16 @@ public class TreeSpeciesEntry
     [Tooltip("Split pieces that fan one trunk into two limbs and expose a branch point.")]
     public List<GameObject> splits = new List<GameObject>();
 
-    [Tooltip("Limb segments chained along a branch stroke.")]
-    public List<GameObject> branches = new List<GameObject>();
+    [Tooltip("Narrow limb segments (the 2nd Trunks) used above a Y-fork, on both arms. " +
+             "Leave empty to use Trunks there too.")]
+    [FormerlySerializedAs("branches")]
+    public List<GameObject> limbs = new List<GameObject>();
 
-    [Tooltip("Canopy / cap pieces that finish a stroke (In socket only).")]
+    [Tooltip("Cap pieces that finish every limb tip (In socket only).")]
     public List<GameObject> tops = new List<GameObject>();
+
+    [Tooltip("Leaf clumps placed on every cap, in front of the trunk (1-3 per cap). They need no TreePiece.")]
+    public List<GameObject> leaves = new List<GameObject>();
 }
 
 /// <summary>
