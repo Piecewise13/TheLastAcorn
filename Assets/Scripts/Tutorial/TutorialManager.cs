@@ -37,7 +37,11 @@ public class TutorialManager : MonoBehaviour
         ReachScentTrail = 5,
         ReachBranchBreakAcorn = 6,
         CollectFirstAcorn = 7,
-        ReachSensesTrigger = 8
+        ReachSensesTrigger = 8,
+        WaitForPlayer2 = 9,
+        WaitForPlayer3 = 10,
+        WaitForPlayer4 = 11,
+        WaitForPlayer5 = 12,
     }
 
     [Serializable]
