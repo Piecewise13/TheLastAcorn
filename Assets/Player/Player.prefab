@@ -260,13 +260,13 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 2048
   climbCheckOrigin: {fileID: 7051655410438313344}
-  maxClimbTime: 1.8
-  baselineClimbSpeed: 0
+  maxClimbTime: 3
+  baselineClimbSpeed: 8
   fastClimbSpeed: 20
   recoverSpeed: 0.7
   climbRechargeDelay: 0.5
-  climbEdgeNudge: 1
-  sideClimbAngle: 60
+  climbEdgeNudge: 0
+  sideClimbAngle: 54.5
   climbRechargeCurve:
     serializedVersion: 2
     m_Curve:
@@ -294,9 +294,9 @@ MonoBehaviour:
   isAttachedToMoss: 0
   mossSlipSpeed: 15
   mossSlipHalfLife: 0.25
-  mossEdgeCushion: 0.3
-  mossThreshold: 0.5
-  drawMossCushion: 0
+  mossEdgeCushion: 0
+  mossThreshold: 0.267
+  drawMossCushion: 1
   slipperyLayer:
     serializedVersion: 2
     m_Bits: 8192
