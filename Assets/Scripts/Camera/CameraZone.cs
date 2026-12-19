@@ -94,6 +94,10 @@ public class CameraZone : MonoBehaviour
     {
         AcquireRoomClaim(CameraBlendMode.Instant);
         CameraDirector.For(gameObject.scene)?.SnapNow();
+
+        // Instant was only for this snap. Left on, any later handoff to this claim (a zoom hold
+        // releasing, a cinematic ending) would pop instead of easing.
+        roomClaim?.WithDurationBlend(transitionDuration, HasCurve ? transitionCurve : null);
     }
 
     private void AcquireRoomClaim(CameraBlendMode mode)
