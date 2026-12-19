@@ -67,10 +67,12 @@ MonoBehaviour:
   fillJitter: 0.7
   alignToNormal: 1
   rotationJitter: 45
+  keepUpright: 0
   mirrorVariety: 0
   ignoreParentScale: 1
   sortingOrder: 0
   offsetDepthSorting: 0
+  collisionEnabled: 1
   seed: 743278740
   verticalInfluence: 0
   autoRegenerate: 1
@@ -273,14 +275,13 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: 5.7340274, y: 0.7939102}
-      - {x: 2.7238984, y: 0.11686708}
+      - {x: 2.7039804, y: 0.22931343}
       - {x: 0.59674054, y: 0.20460278}
-      - {x: -1.680619, y: 0.2720647}
-      - {x: -4.122381, y: -0.027481437}
+      - {x: -2.0593286, y: 0.10834901}
       - {x: -5.6548443, y: -0.26329088}
       - {x: -6.871132, y: -0.13174413}
       - {x: -5.680624, y: -0.4936359}
-      - {x: -2.1384256, y: -0.00014060736}
+      - {x: -1.9858196, y: -0.09117398}
       - {x: -0.1632384, y: -0.11042571}
       - {x: 3.1051831, y: -0.3958392}
       - {x: 6.888285, y: 0.31576008}
@@ -298,7 +299,7 @@ PlatformEffector2D:
   m_ColliderMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_RotationalOffset: -24.039042
+  m_RotationalOffset: 8.998769
   m_UseOneWay: 1
   m_UseOneWayGrouping: 0
   m_SurfaceArc: 160
