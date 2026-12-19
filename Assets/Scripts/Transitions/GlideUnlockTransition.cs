@@ -203,12 +203,13 @@ public class GlideUnlockTransition : MonoBehaviour
             UniTask endGlide = EndGlideOnRelease(glideInput, token);
 
             await OverlayCameraController.Current.ReleasePlayerOverlay();
-            await PopTextView(unlockView, token);
 
-            // The zoom was held until the glide began; it's begun, so let it go now rather than
-            // whenever the player lets go of the button.
+            // Release the zoom before the pop: the view's Hide drops the position claim, so zoom and
+            // position hand off together instead of a second apart.
             preservedZoom?.Release();
             preservedZoom = null;
+
+            await PopTextView(unlockView, token);
 
             await endGlide;
         }
