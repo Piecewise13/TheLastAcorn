@@ -44,11 +44,22 @@ public partial class PlayerMoveManager : MonoBehaviour
 
     [SerializeField] private float climbRechargeDelay = 1f;
 
+    [Tooltip("Climb speed along a branch edge, as a fraction of normal climb speed. When a climb step " +
+             "would run off the side, the squirrel slides up the edge's slope at this speed instead of stopping.")]
+    [SerializeField, Range(0.1f, 1f)] private float edgeClimbSpeed = 0.75f;
+
+    [Tooltip("While sliding along an edge, how fast the squirrel drifts back onto the branch, " +
+             "as a fraction of climb speed.")]
+    [SerializeField, Range(0f, 1f)] private float edgePull = 0.3f;
+
     /// <summary>
-    /// Sideways push back onto the surface when a climb move would leave it, as a fraction of climb speed.
-    /// Keeps the climb going up instead of stalling on the edge.
+    /// The edge slide only runs when its direction points at least this much upward (unit vector y).
+    /// Flatter than that is the top or end of a branch, where the climb should stop.
     /// </summary>
-    [SerializeField] private float climbEdgeNudge = 0.5f;
+    private const float EdgeSlideMinUp = 0.2f;
+
+    /// <summary>How far inside the branch to hold the squirrel when a slide overshoots a curving edge.</summary>
+    private const float EdgeSkin = 0.02f;
 
     [Tooltip("Angle from straight up, in degrees, that a full sideways climb takes. Upward speed stays " +
              "the same, so wider angles cover more ground sideways. 45 matches the old diagonal.")]
@@ -300,18 +311,33 @@ public partial class PlayerMoveManager : MonoBehaviour
 
             if (closest != null && minDist < 0.5f)
             {
+                Vector2 position = transform.position;
                 Vector2 targetPos = closest.ClosestPoint(moveLocation);
-                float towardSurface = targetPos.x - moveLocation.x;
+                Vector2 outward = moveLocation - targetPos;
 
-                // Climb assist: the move ran off the side of the trunk. Keep the upward progress and
-                // nudge back toward the middle instead of stalling on the edge.
-                Vector2 assisted = new Vector2(
-                    transform.position.x + Mathf.Sign(towardSurface) * climbEdgeNudge * currentClimbSpeed * Time.deltaTime,
-                    moveLocation.y);
+                // Climb assist: the move ran off the side of the branch. Slide up along the edge's
+                // slope instead of stalling, so slanted branches carry the climb at a slower pace.
+                Vector2 outwardDir = outward.normalized;
+                Vector2 along = new Vector2(-outwardDir.y, outwardDir.x);
+                if (along.y < 0f) along = -along;
 
-                if (Mathf.Abs(towardSurface) > 0.001f && Physics2D.OverlapPoint(assisted, climbableLayer) != null)
+                if (outward.sqrMagnitude > 1e-8f && along.y > EdgeSlideMinUp)
                 {
-                    transform.position = assisted;
+                    // Keep any moss or slippery slide already added to the step.
+                    Vector2 slip = moveLocation - position - new Vector2(sideStep, climbStep);
+                    Vector2 slid = position
+                                 + (along * edgeClimbSpeed - outwardDir * edgePull) * climbStep
+                                 + slip;
+
+                    // A curving edge can still leave the branch: hold the squirrel just inside it.
+                    if (Physics2D.OverlapPoint(slid, climbableLayer) == null)
+                    {
+                        Vector2 slidEdge = closest.ClosestPoint(slid);
+                        Vector2 inward = slidEdge - slid;
+                        if (inward.sqrMagnitude > 1e-8f) slid = slidEdge + inward.normalized * EdgeSkin;
+                    }
+
+                    transform.position = slid;
                 }
                 else
                 {
