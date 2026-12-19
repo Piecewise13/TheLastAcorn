@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 /// <summary>
 /// One path of a built tree. The trunk is the first path and its first point is the base. A branch starts on its
@@ -23,6 +24,7 @@ public class TreeBuildSettings
     public TreePieceLibrary library;
     public int speciesIndex;
     public bool scaleToFit = true;
+    public float minThickness = 1.2f;
     public bool followPath = true;
     public float maxBendPerPiece = 25f;
     public float varietyTolerance = 8f;
@@ -37,8 +39,8 @@ public class TreeBuildSettings
 /// <summary>
 /// Sits on the root of a tree made with the Tree Builder and keeps the paths it was grown from, so the tree can be
 /// reopened and edited at any time (Tools > The Last Acorn > Tree Builder, then click the tree's paths). The
-/// generated pieces live under <see cref="pieces"/> and are replaced whenever the tree is rebuilt; anything else
-/// parented to the root is left alone. Move the tree by moving its root.
+/// generated pieces sit directly under the root, are listed in <see cref="generated"/>, and are replaced whenever
+/// the tree is rebuilt; anything else parented to the root is left alone. Move the tree by moving its root.
 /// </summary>
 [DisallowMultipleComponent]
 public class TreePaths : MonoBehaviour
@@ -46,6 +48,10 @@ public class TreePaths : MonoBehaviour
     public TreeBuildSettings settings = new TreeBuildSettings();
     public List<TreePath> paths = new List<TreePath>();
 
-    [Tooltip("Parent of the generated pieces. Cleared and refilled on every rebuild.")]
-    public Transform pieces;
+    [Tooltip("Pieces the Tree Builder placed under this root. Replaced on every rebuild.")]
+    public List<GameObject> generated = new List<GameObject>();
+
+    [Tooltip("The \"Pieces\" container older trees used. Removed on the next rebuild.")]
+    [FormerlySerializedAs("pieces"), HideInInspector]
+    public Transform legacyPieces;
 }

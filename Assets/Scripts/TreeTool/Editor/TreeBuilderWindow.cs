@@ -71,6 +71,9 @@ public class TreeBuilderWindow : EditorWindow
     private TreePaths cachedData;
     private readonly List<TreePaths> sceneTrees = new List<TreePaths>();
     private TreePaths hoverTree;
+
+    /// <summary>Pieces placed by the rebuild in progress; written to the tree in one recorded step at the end.</summary>
+    private readonly List<GameObject> building = new List<GameObject>();
     private HoverKind hoverKind;
     private int hoverPath = -1;
     private int hoverPoint = -1;
@@ -127,6 +130,12 @@ public class TreeBuilderWindow : EditorWindow
         new[] { -0.23f, 0.14f },
         new[] { -0.3f, 0.05f, 0.28f }
     };
+
+    /// <summary>
+    /// World Z each piece moves toward the camera per unit of height above the tree's root, so where pieces overlap
+    /// the one higher up the tree draws in front (sprites on the same sorting order sort by Z).
+    /// </summary>
+    private const float DepthPerUnit = 0.01f;
 
     /// <summary>With Override Sorting Order on, leaf clumps get this much above the base so they stay in front.</summary>
     private const int LeafSortingOffset = 1000;
@@ -264,6 +273,14 @@ public class TreeBuilderWindow : EditorWindow
         s.scaleToFit = EditorGUILayout.Toggle(
             new GUIContent("Scale To Fit", "Uniformly scale each piece so both connection points line up exactly."),
             s.scaleToFit);
+        using (new EditorGUI.DisabledScope(!s.scaleToFit))
+        {
+            s.minThickness = Mathf.Max(0f, EditorGUILayout.FloatField(
+                new GUIContent("Min Thickness", "Thinnest a piece may get: the width of its In seam, in world units. " +
+                                                "Pieces on thinner seams are scaled up to this, so limbs still taper but " +
+                                                "stop shrinking at the tips. 0 = no limit."),
+                s.minThickness));
+        }
         s.followPath = EditorGUILayout.Toggle(
             new GUIContent("Follow Path", "Bend pieces so the tree follows the path. Off: pieces stack straight " +
                                           "along their sockets and only the path's length is used."),
@@ -856,26 +873,21 @@ public class TreeBuilderWindow : EditorWindow
             return;
 
         TreePaths tree = Data;
-        if (tree.pieces == null)
+
+        // Trees built before pieces went straight under the root have a "Pieces" container: remove it.
+        if (tree.legacyPieces != null)
         {
-            var pieces = new GameObject("Pieces");
-            Undo.RegisterCreatedObjectUndo(pieces, "Build Tree");
-            Undo.SetTransformParent(pieces.transform, tree.transform, "Build Tree");
-            pieces.transform.localPosition = Vector3.zero;
-            pieces.transform.localRotation = Quaternion.identity;
-            pieces.transform.localScale = Vector3.one;
-            Undo.RecordObject(tree, "Build Tree");
-            tree.pieces = pieces.transform;
+            DeselectIfUnder(tree, tree.legacyPieces);
+            Undo.DestroyObjectImmediate(tree.legacyPieces.gameObject);
         }
-        else
+        foreach (GameObject old in tree.generated)
         {
-            // A selected piece is about to be replaced: select the tree instead so the Inspector isn't left on a
-            // destroyed object.
-            if (Selection.activeTransform != null && Selection.activeTransform.IsChildOf(tree.pieces))
-                Selection.activeGameObject = tree.gameObject;
-            for (int i = tree.pieces.childCount - 1; i >= 0; i--)
-                Undo.DestroyObjectImmediate(tree.pieces.GetChild(i).gameObject);
+            if (old == null)
+                continue;
+            DeselectIfUnder(tree, old.transform);
+            Undo.DestroyObjectImmediate(old);
         }
+        building.Clear();
 
         int sortCounter = 0;
         TreePath trunk = paths[0];
@@ -889,7 +901,7 @@ public class TreeBuilderWindow : EditorWindow
 
         if (baseObj != null)
         {
-            TreePiece basePiece = InstantiatePiece(baseObj, Data.pieces, ref sortCounter);
+            TreePiece basePiece = InstantiatePiece(baseObj, ref sortCounter);
             basePiece.transform.position = start;
             TreeSocket baseOut = basePiece.GetMainOutSocket();
             if (baseOut == null)
@@ -906,7 +918,30 @@ public class TreeBuilderWindow : EditorWindow
         if (trunk.points.Count >= 2)
             GrowPath(entry, 0, seamA, seamB, false, ref sortCounter);
 
+        // Higher pieces sit closer to the camera, so where pieces overlap the one further up the tree is in front.
+        Vector3 rootPosition = tree.transform.position;
+        foreach (GameObject piece in building)
+        {
+            Vector3 p = piece.transform.position;
+            Undo.RecordObject(piece.transform, "Build Tree");
+            piece.transform.position = new Vector3(p.x, p.y, rootPosition.z - (p.y - rootPosition.y) * DepthPerUnit);
+        }
+
+        // Recorded last: creating and destroying objects flushes earlier records, so a list edited along the way
+        // would be missed by Undo.
+        Undo.RecordObject(tree, "Build Tree");
+        tree.generated = new List<GameObject>(building);
+        tree.legacyPieces = null;
+        building.Clear();
+
         SceneView.RepaintAll();
+    }
+
+    /// <summary>A selected object about to be destroyed: select the tree instead so the Inspector isn't left on it.</summary>
+    private static void DeselectIfUnder(TreePaths tree, Transform doomed)
+    {
+        if (Selection.activeTransform != null && Selection.activeTransform.IsChildOf(doomed))
+            Selection.activeGameObject = tree.gameObject;
     }
 
     /// <summary>
@@ -1177,7 +1212,7 @@ public class TreeBuilderWindow : EditorWindow
     {
         Vector2 baseScale = new Vector2(Mathf.Abs(cap.rootScale.x), Mathf.Abs(cap.rootScale.y));
         float socketWidth = cap.inWidth * baseScale.x;
-        float scale = S.scaleToFit && socketWidth > 1e-5f ? seamWidth / socketWidth : 1f;
+        float scale = S.scaleToFit && socketWidth > 1e-5f ? FitWidth(seamWidth) / socketWidth : 1f;
         return Vector2.Scale(cap.LeafAnchor - cap.inMid, baseScale).magnitude * scale;
     }
 
@@ -1196,7 +1231,7 @@ public class TreeBuilderWindow : EditorWindow
                 if (!CapGeometry(prefab, out CapShape cap))
                     continue;
                 float socketWidth = cap.inWidth * Mathf.Abs(cap.rootScale.x);
-                float mismatch = S.scaleToFit && socketWidth > 1e-5f ? Mathf.Abs(Mathf.Log(seamWidth / socketWidth)) : 0f;
+                float mismatch = S.scaleToFit && socketWidth > 1e-5f ? Mathf.Abs(Mathf.Log(FitWidth(seamWidth) / socketWidth)) : 0f;
                 fits.Add((prefab, mismatch));
                 best = Mathf.Min(best, mismatch);
             }
@@ -1212,9 +1247,10 @@ public class TreeBuilderWindow : EditorWindow
         GameObject topPrefab = PickCap(entry, Vector3.Distance(seamA, seamB));
         if (topPrefab == null)
             return;
-        TreePiece top = InstantiatePiece(topPrefab, Data.pieces, ref sortCounter);
+        TreePiece top = InstantiatePiece(topPrefab, ref sortCounter);
         if (!AlignPieceIn(top, seamA, seamB))
         {
+            building.Remove(top.gameObject);
             Undo.DestroyObjectImmediate(top.gameObject);
             return;
         }
@@ -1254,8 +1290,9 @@ public class TreeBuilderWindow : EditorWindow
             pool.RemoveAt(pick);
 
             var leaf = (GameObject)PrefabUtility.InstantiatePrefab(prefab);
-            leaf.transform.SetParent(Data.pieces, true);
+            leaf.transform.SetParent(Data.transform, true);
             Undo.RegisterCreatedObjectUndo(leaf, "Place Leaves");
+            building.Add(leaf);
 
             float width = 0f;
             foreach (SpriteRenderer renderer in leaf.GetComponentsInChildren<SpriteRenderer>())
@@ -1532,7 +1569,7 @@ public class TreeBuilderWindow : EditorWindow
 
     private void PlacePiece(Candidate candidate, PiecePose pose, ref int sortCounter)
     {
-        TreePiece piece = InstantiatePiece(candidate.prefab, Data.pieces, ref sortCounter);
+        TreePiece piece = InstantiatePiece(candidate.prefab, ref sortCounter);
         ApplyPose(piece, pose);
     }
 
@@ -1611,19 +1648,23 @@ public class TreeBuilderWindow : EditorWindow
 
         float scale = 1f;
         if (S.scaleToFit && uLen > 1e-5f)
-            scale = vLen / uLen;
+            scale = FitWidth(vLen) / uLen;
 
         float thetaTarget = Mathf.Atan2(v.y, v.x);
         float thetaLocal = Mathf.Atan2(u.y, u.x);
         float thetaDeg = (thetaTarget - thetaLocal) * Mathf.Rad2Deg;
         Quaternion rotation = Quaternion.Euler(0f, 0f, thetaDeg);
 
-        Vector3 scaledLocalA = new Vector3(localA.x, localA.y, 0f) * scale;
-        Vector3 position = worldA - rotation * scaledLocalA;
+        // Centre the In seam on the target seam, so a piece held at Min Thickness overhangs it evenly on both sides.
+        Vector2 localMid = (localA + localB) * 0.5f;
+        Vector3 position = (worldA + worldB) * 0.5f - rotation * (new Vector3(localMid.x, localMid.y, 0f) * scale);
 
         pose = new PiecePose { position = position, rotation = rotation, scale = scale, baseScale = baseScale };
         return true;
     }
+
+    /// <summary>The width a piece is fitted to on a seam this wide: the seam's own width, but never under Min Thickness.</summary>
+    private float FitWidth(float seamWidth) => S.scaleToFit ? Mathf.Max(seamWidth, S.minThickness) : seamWidth;
 
     /// <summary>The root scale the prefab asset was authored with (an instance's own scale may already be changed).</summary>
     private static Vector3 PrefabBaseScale(Transform piece)
@@ -1634,11 +1675,13 @@ public class TreeBuilderWindow : EditorWindow
         return source != null ? source.localScale : piece.localScale;
     }
 
-    private TreePiece InstantiatePiece(GameObject prefab, Transform parent, ref int sortCounter)
+    /// <summary>Places a prefab directly under the open tree's root and lists it as generated.</summary>
+    private TreePiece InstantiatePiece(GameObject prefab, ref int sortCounter)
     {
         GameObject instance = (GameObject)PrefabUtility.InstantiatePrefab(prefab);
-        instance.transform.SetParent(parent, true);
+        instance.transform.SetParent(Data.transform, true);
         Undo.RegisterCreatedObjectUndo(instance, "Place Tree Piece");
+        building.Add(instance);
 
         TreePiece piece = instance.GetComponent<TreePiece>();
         if (piece == null)
