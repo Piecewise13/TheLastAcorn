@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 3237073830849754690}
   - component: {fileID: 4225337338904525421}
   - component: {fileID: -1813196420392532136}
+  - component: {fileID: 7068424781322946095}
+  - component: {fileID: 2853468068404601218}
   m_Layer: 0
   m_Name: Squirrel Mother
   m_TagString: Untagged
@@ -35,6 +37,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4225337338904525421
 SpriteRenderer:
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -53,6 +56,8 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -74,9 +79,11 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
+  m_MaskInteraction: 0
   m_Sprite: {fileID: 5544403088270506010, guid: 6b790fa8dfe0c7040a63adee1d435fc7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -86,8 +93,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!95 &-1813196420392532136
 Animator:
   serializedVersion: 7
@@ -110,3 +117,86 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7068424781322946095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4651567635300819284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c62f9f57bd9e74deba1ec53267d3057c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MotherSquirrelMover
+  movement:
+    feetOffset: 1.9
+    airBodySize: {x: 2.6, y: 1.6}
+    standClearance: {x: 0.6, y: 1.8}
+    maxGroundAngle: 45
+    runSpeed: 12
+    jumpVelocity: 8
+    riseGravityScale: 1.8
+    fallGravityScale: 2.8
+    airMoveSpeed: 10
+    airAcceleration: 30
+    airTurnAcceleration: 45
+    airReleaseDeceleration: 10
+    airOverspeedDeceleration: 2
+    climbSpeed: 8
+    climbReach: 1.7
+    sideClimbAngle: 54.5
+    leapHorizontalMultiplier: 2
+    leapVelocity: 8
+    canGlide: 1
+    glideAngle: 105
+    maxGlideSpeed: 45
+    glideGravityScale: 2.8
+    energyShiftSpeed: 2
+    glideMigrationMinRate: 0.6
+  navigation:
+    groundLayers:
+      serializedVersion: 2
+      m_Bits: 2561
+    platformLayers:
+      serializedVersion: 2
+      m_Bits: 2048
+    climbableLayers:
+      serializedVersion: 2
+      m_Bits: 64
+    surfaceSpacing: 0.75
+    climbSpacing: 1
+    maxAirTime: 6
+    glideReleaseInterval: 0.12
+    maxGlideReleases: 20
+    jumpCost: 0.1
+    leapCost: 0.15
+    glideCost: 0.35
+    mountCost: 0.25
+    grabCost: 0.2
+    safeFallHeight: 10
+    fallCostPerUnit: 0.08
+    heuristicSpeed: 20
+    maxSearchNodes: 200000
+  navigationController: {fileID: 9100000, guid: cdc17d058b73e42c7aa2014f96f15947, type: 2}
+  arriveRadius: 2.5
+  planningBudget: 4
+  warmUpInBackground: 1
+  drawRoute: 1
+--- !u!114 &2853468068404601218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4651567635300819284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7dbdf022b6804d0b84107fc886361ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MotherSquirrelGuide
+  stops: []
+  cutscene: {fileID: 0}
+  startAutomatically: 1
+  facePlayerWhileWaiting: 1
+  debugTarget: {fileID: 0}
