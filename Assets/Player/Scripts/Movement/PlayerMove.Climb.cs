@@ -75,6 +75,17 @@ public partial class PlayerMoveManager : MonoBehaviour
     /// <summary>How far inside the branch to hold the squirrel when a slide overshoots a curving edge.</summary>
     private const float EdgeSkin = 0.02f;
 
+    /// <summary>
+    /// True when <paramref name="point"/> is on <paramref name="col"/>. OverlapPoint checks the exact
+    /// shape, but ClosestPoint counts Physics2D's contact offset (0.1) as inside. In that strip the
+    /// climb used to see "off the edge" with no outward direction and crawl at 20% speed, so either
+    /// check saying inside counts.
+    /// </summary>
+    private static bool IsInsideClimbable(Collider2D col, Vector2 point)
+    {
+        return col.OverlapPoint(point) || (col.ClosestPoint(point) - point).sqrMagnitude < 1e-8f;
+    }
+
     [Tooltip("Angle from straight up, in degrees, that a full sideways climb takes. Upward speed stays " +
              "the same, so wider angles cover more ground sideways. 45 matches the old diagonal.")]
     [SerializeField, Range(0f, 80f)] private float sideClimbAngle = 45f;
@@ -202,9 +213,20 @@ public partial class PlayerMoveManager : MonoBehaviour
             }
         }
 
-        // Smoothly move towards the closest climbable collider's edge
-        Vector2 targetPos = new Vector2(closest.ClosestPoint(bodyPosition).x, bodyPosition.y);
-        transform.position = Vector2.Lerp(bodyPosition, targetPos, 0.2f);
+        // Land on the surface, not 20% of the way: Climb() drops the squirrel the next step if it's
+        // more than 0.5 away, and attach reaches up to climbCheckReach.
+        Vector2 edge = closest.ClosestPoint(bodyPosition);
+        Vector2 toEdge = edge - bodyPosition;
+        if (toEdge.sqrMagnitude > 1e-8f)
+        {
+            // ClosestPoint sits on the contact-offset outline, so step past it to be truly inside.
+            float inset = Physics2D.defaultContactOffset + EdgeSkin;
+            transform.position = edge + toEdge.normalized * inset;
+        }
+        else
+        {
+            transform.position = bodyPosition;
+        }
 
         StartClimb();
         return true;
@@ -308,7 +330,7 @@ public partial class PlayerMoveManager : MonoBehaviour
                 isOnNormalClimbable = true;
             }
 
-            if (col.OverlapPoint(moveLocation))
+            if (IsInsideClimbable(col, moveLocation))
             {
                 insideAny = true;
             }
