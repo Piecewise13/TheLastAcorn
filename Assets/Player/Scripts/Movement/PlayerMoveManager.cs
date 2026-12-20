@@ -269,6 +269,13 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
+        // Early/late attach presses get their second chance here, before falling or gliding moves the body.
+        UpdateAttachForgiveness();
+        if (PlayerStateManager.Instance.CurrentState == PlayerState.Climb)
+        {
+            return;
+        }
+
         // Check if player is grounded
         GroundCheck();
 

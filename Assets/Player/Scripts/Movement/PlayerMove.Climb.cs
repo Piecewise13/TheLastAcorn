@@ -44,6 +44,20 @@ public partial class PlayerMoveManager : MonoBehaviour
 
     [SerializeField] private float climbRechargeDelay = 1f;
 
+    [Tooltip("Attach cushion, in seconds, both ways. Early: hold attach a little before reaching a " +
+             "climbable and it grabs as soon as one is in reach. Late: press a little after passing one " +
+             "and the squirrel snaps back to where it last had it in reach. 0 turns it off.")]
+    [SerializeField, Range(0f, 0.3f)] private float attachCushion = 0.1f;
+
+    /// <summary>Time of the last attach press that didn't grab anything. Spent by StartClimb.</summary>
+    private float attachPressTime = float.NegativeInfinity;
+
+    /// <summary>Last physics step a climbable was in reach while not climbing.</summary>
+    private float lastClimbReachTime = float.NegativeInfinity;
+
+    /// <summary>Body position and climb check origin at <see cref="lastClimbReachTime"/>.</summary>
+    private Vector2 lastClimbReachPosition, lastClimbReachOrigin;
+
     [Tooltip("Climb speed along a branch edge, as a fraction of normal climb speed. When a climb step " +
              "would run off the side, the squirrel slides up the edge's slope at this speed instead of stopping.")]
     [SerializeField, Range(0.1f, 1f)] private float edgeClimbSpeed = 0.75f;
@@ -145,31 +159,83 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
-        // Find all climbable colliders in reach
-        Collider2D[] climbableColliders = Physics2D.OverlapCircleAll(climbCheckOrigin.position, climbCheckReach, climbableLayer);
-
-        if (climbableColliders.Length > 0)
+        if (TryAttach(climbCheckOrigin.position, transform.position))
         {
-            // Find the closest climbable collider to the player
-            Collider2D closest = climbableColliders[0];
-            float minDist = Vector2.Distance(transform.position, closest.ClosestPoint(transform.position));
-            for (int i = 1; i < climbableColliders.Length; i++)
+            return;
+        }
+
+        // Late press: a climbable was in reach a moment ago. Snap back there and grab it.
+        if (Time.time - lastClimbReachTime <= attachCushion
+            && TryAttach(lastClimbReachOrigin, lastClimbReachPosition))
+        {
+            return;
+        }
+
+        // Early press: remembered so UpdateAttachForgiveness can grab once something comes in reach.
+        attachPressTime = Time.time;
+    }
+
+    /// <summary>
+    /// Attaches to the closest climbable within climbCheckReach of <paramref name="origin"/>, moving
+    /// the body from <paramref name="bodyPosition"/> toward it. False when nothing is in reach.
+    /// </summary>
+    private bool TryAttach(Vector2 origin, Vector2 bodyPosition)
+    {
+        // Find all climbable colliders in reach
+        Collider2D[] climbableColliders = Physics2D.OverlapCircleAll(origin, climbCheckReach, climbableLayer);
+
+        if (climbableColliders.Length == 0)
+        {
+            return false;
+        }
+
+        // Find the closest climbable collider to the player
+        Collider2D closest = climbableColliders[0];
+        float minDist = Vector2.Distance(bodyPosition, closest.ClosestPoint(bodyPosition));
+        for (int i = 1; i < climbableColliders.Length; i++)
+        {
+            float dist = Vector2.Distance(bodyPosition, climbableColliders[i].ClosestPoint(bodyPosition));
+            if (dist < minDist)
             {
-
-                float dist = Vector2.Distance(transform.position, climbableColliders[i].ClosestPoint(transform.position));
-                if (dist < minDist)
-                {
-                    closest = climbableColliders[i];
-                    minDist = dist;
-                }
+                closest = climbableColliders[i];
+                minDist = dist;
             }
+        }
 
-            // Smoothly move towards the closest climbable collider's edge
-            Vector2 targetPos = new Vector2(closest.ClosestPoint(transform.position).x, transform.position.y);
-            // Use Lerp for smooth transition
-            transform.position = Vector2.Lerp(transform.position, targetPos, 0.2f);
+        // Smoothly move towards the closest climbable collider's edge
+        Vector2 targetPos = new Vector2(closest.ClosestPoint(bodyPosition).x, bodyPosition.y);
+        transform.position = Vector2.Lerp(bodyPosition, targetPos, 0.2f);
 
-            StartClimb();
+        StartClimb();
+        return true;
+    }
+
+    /// <summary>
+    /// Runs each physics step while not climbing. Remembers the last spot a climbable was in reach
+    /// (for late presses) and grabs on for an early press that's still held.
+    /// </summary>
+    private void UpdateAttachForgiveness()
+    {
+        if (attachCushion <= 0f)
+        {
+            return;
+        }
+
+        Vector2 origin = climbCheckOrigin.position;
+        if (Physics2D.OverlapCircle(origin, climbCheckReach, climbableLayer) == null)
+        {
+            return;
+        }
+
+        lastClimbReachTime = Time.time;
+        lastClimbReachPosition = transform.position;
+        lastClimbReachOrigin = origin;
+
+        // Must still be held: climbing only ends on the button's release, which would never come.
+        bool earlyPressWaiting = Time.time - attachPressTime <= attachCushion && attachAction.IsPressed();
+        if (earlyPressWaiting && climbTime <= maxClimbTime)
+        {
+            TryAttach(origin, transform.position);
         }
     }
 
@@ -384,7 +450,9 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         currentMaxClimbSpeed = (attachVelocity >= glideSuperSpeedMin) ? fastClimbSpeed : baselineClimbSpeed;
 
-        // Climbing off the ground doesn't leave an invisible ledge to jump from.
+        // Spend the buffered press so a leap doesn't re-grab, and climbing off the ground
+        // doesn't leave an invisible ledge to jump from.
+        attachPressTime = float.NegativeInfinity;
         lastGroundedTime = float.NegativeInfinity;
 
 
