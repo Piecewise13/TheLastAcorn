@@ -384,6 +384,9 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         currentMaxClimbSpeed = (attachVelocity >= glideSuperSpeedMin) ? fastClimbSpeed : baselineClimbSpeed;
 
+        // Climbing off the ground doesn't leave an invisible ledge to jump from.
+        lastGroundedTime = float.NegativeInfinity;
+
 
         PlayerStateManager.Instance.ChangeState(PlayerState.Climb);
 

@@ -143,6 +143,16 @@ public partial class PlayerMoveManager : MonoBehaviour
     /// </summary>
     [SerializeField] private float jumpForce = 5.0f;
 
+    [Tooltip("Invisible ledge: seconds after leaving the ground (walking off, not jumping) that a jump " +
+             "still works. Starts after Ground Grace Time runs out. 0 turns it off.")]
+    [SerializeField, Range(0f, 0.3f)] private float coyoteTime = 0.1f;
+
+    /// <summary>
+    /// Last physics step the player was Grounded. Cleared when anything launches them (jump, bounce,
+    /// climb) so the invisible ledge only follows a walk-off.
+    /// </summary>
+    private float lastGroundedTime = float.NegativeInfinity;
+
     private float jumpHeldDuration = 0f;
 
     private float jumpBufferTime = 0.1f; // Adjust as needed (0.1s = ~6 frames at 60fps)
@@ -261,6 +271,11 @@ public partial class PlayerMoveManager : MonoBehaviour
 
         // Check if player is grounded
         GroundCheck();
+
+        if (PlayerStateManager.Instance.CurrentState == PlayerState.Grounded)
+        {
+            lastGroundedTime = Time.time;
+        }
 
         FallingLogic();
 
@@ -437,6 +452,9 @@ public partial class PlayerMoveManager : MonoBehaviour
             PlayerStateManager.Instance.ChangeState(PlayerState.Fall);
             jumpBufferTimer = jumpBufferTime;
         }
+
+        // A bounce is a launch, not a walk-off: no invisible-ledge jump after it.
+        lastGroundedTime = float.NegativeInfinity;
     }
 
     /// <summary>
@@ -514,11 +532,17 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
-        // Only allow jumping if grounded and not stunned
-        if (PlayerStateManager.Instance.CurrentState != PlayerState.Grounded)
+        // Grounded, or just walked off a ledge (invisible ledge / coyote time).
+        bool grounded = PlayerStateManager.Instance.CurrentState == PlayerState.Grounded;
+        bool onInvisibleLedge = PlayerStateManager.Instance.CurrentState == PlayerState.Fall
+                                && Time.time - lastGroundedTime <= coyoteTime;
+        if (!grounded && !onInvisibleLedge)
         {
             return;
         }
+
+        // Spend the ledge so a second press in the window can't double jump.
+        lastGroundedTime = float.NegativeInfinity;
 
         // Keep running speed so the jump carries it; AirMovement fades anything above airMoveSpeed.
         // Zeroing x here made air control rebuild speed from 0 and the player stall on takeoff.
