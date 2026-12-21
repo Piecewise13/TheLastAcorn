@@ -25,6 +25,11 @@ public class CreditsGateActivator : MonoBehaviour
              "Negative waits for the whole feedback to finish instead.")]
     [SerializeField] private float rainAfterActivate = 0.6f;
 
+    [SerializeField] private CreditsQuitButton quitButton;
+
+    [Tooltip("Seconds after the rain starts before the quit button fades in.")]
+    [SerializeField, Min(0f)] private float quitButtonAfterRain = 4f;
+
     private void Start()
     {
         Run(destroyCancellationToken).Forget();
@@ -56,6 +61,12 @@ public class CreditsGateActivator : MonoBehaviour
         if (acornRain != null)
         {
             acornRain.StartRain();
+        }
+
+        if (quitButton != null)
+        {
+            await UniTask.WaitForSeconds(quitButtonAfterRain, cancellationToken: cancellationToken);
+            quitButton.Show();
         }
     }
 }
