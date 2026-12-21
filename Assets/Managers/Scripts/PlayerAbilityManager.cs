@@ -96,6 +96,7 @@ public class PlayerAbilityManager : PersistentSingleton<PlayerAbilityManager>
         playerMoveManager.DisableMove();
         CameraRig.Current.SetTrackingTarget(playerMoveManager.transform);
         ViewManager.Instance.ClearViewsInstant();
+        SatieAudio.PlayOnce("ability_reveal", 1f);
         await ViewManager.Instance.PushView(unlockZoomView);
     }
 
@@ -105,6 +106,7 @@ public class PlayerAbilityManager : PersistentSingleton<PlayerAbilityManager>
         if (!HasPendingUnlock()) return;
         
         abilityUnlocked[(int)ability] = true;
+        SatieAudio.PlayOnce("ability_unlocked", 1f);
         
         OnAbilityUnlocked?.Invoke(ability);
         SaveAbilities();

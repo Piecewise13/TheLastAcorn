@@ -59,6 +59,7 @@ public class UpgradeEnergyOrb : MonoBehaviour
         if (trail != null) trail.emitting = false;
         if (sparkles != null) sparkles.Stop(true, ParticleSystemStopBehavior.StopEmitting);
 
+        SatieAudio.PlayOnce("skill_absorb", 1f); // the orb has reached the squirrel
         FadeOutAndDestroy(destroyCancellationToken).Forget();
     }
 
