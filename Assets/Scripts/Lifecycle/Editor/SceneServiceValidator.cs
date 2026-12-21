@@ -21,6 +21,7 @@ public static class SceneServiceValidator
     private static readonly HashSet<string> ExemptScenes = new(StringComparer.OrdinalIgnoreCase)
     {
         "Main Menu",
+        "UnityFellowshipEndCredit", // Credits only: a plain Main Camera, no player or camera rig.
     };
 
     // Scene services that only some scenes need. Camera zones exist in caves, not the
