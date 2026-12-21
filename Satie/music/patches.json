@@ -1,0 +1,975 @@
+{
+ "_note": "Patches for Satie's synthesizer, made into takes with satie_take { synth: true, patch }. Notes are semitones above the root (48 = C3). Each acorn phrase is three notes of one chord over a bass note: 1 C, 2 Gm, 3 F, 4 C, 5 Gm, 6 F, 7 Fm, 8 Gm, 9 C (groups of 3, 4, 2 follow the upgrade bar). Never more than three notes in an arpeggio. The sound is a dark, soft piano (drc-additive, tilt 2.6, cutoff 2800): bright bells and plucks read as 8-bit and were dropped everywhere. To change one, edit it, make a new take and put its id in takes.tsv.",
+ "acorn_melody_1": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 1",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       24,
+       28,
+       31,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       0,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_2": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 2",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       26,
+       31,
+       34,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       7,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_3": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 3",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       29,
+       33,
+       36,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       5,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_4": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 4",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       31,
+       28,
+       36,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       0,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_5": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 5",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       34,
+       31,
+       38,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       7,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_6": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 6",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       36,
+       33,
+       41,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       5,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_7": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 7",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       36,
+       32,
+       29,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       5,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_8": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 8",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       38,
+       34,
+       31,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       7,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ },
+ "acorn_melody_9": {
+  "durationS": 6,
+  "patch": {
+   "title": "acorn piano 9",
+   "root": 48,
+   "layers": [
+    {
+     "name": "right hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.6,
+       "damp": 1.3,
+       "even": 1
+      }
+     },
+     "level": -3,
+     "pan": 0.1,
+     "attack": 0.012,
+     "decay": 2.4,
+     "sustain": 0,
+     "release": 2.5,
+     "cutoff": 2800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       28,
+       31,
+       36,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    },
+    {
+     "name": "left hand",
+     "instrument": {
+      "id": "drc-additive",
+      "version": 1,
+      "params": {
+       "stretch": 1.002,
+       "tilt": 2.8,
+       "damp": 1,
+       "even": 1
+      }
+     },
+     "level": -8,
+     "pan": -0.15,
+     "attack": 0.015,
+     "decay": 3,
+     "sustain": 0,
+     "release": 3,
+     "cutoff": 1800,
+     "play": {
+      "kind": "sequence",
+      "steps": [
+       0,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "step": 0.38,
+      "length": 0.9
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 3.5,
+    "mix": 0.35,
+    "tone": 0.35
+   }
+  }
+ }
+}

@@ -1,0 +1,602 @@
+{
+ "Audio/ability_reveal__7e64606b": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/09b46583-6198-4a2e-9440-6561ca971fce_gen.mp3",
+  "name": "ability_reveal__7e64606b",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/ability_unlocked__3836e4a9": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ab452874-f06e-48d6-b656-f24d28501bf5_gen.mp3",
+  "name": "ability_unlocked__3836e4a9",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Acorn/Acorn%201.wav",
+  "name": "acorn_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Acorn/Acorn%202.wav",
+  "name": "acorn_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_1__ac275eb4": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/8876c70e-01a4-4d3b-806c-bd3aad684c45_gen.mp3",
+  "name": "acorn_melody_1__ac275eb4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_2__59a69382": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/288f21b5-abb0-4aa3-9162-eec10f7b5c92_gen.mp3",
+  "name": "acorn_melody_2__59a69382",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_3__8d50df4d": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/abd52923-accc-4d74-8e36-ccf6ceaed2c3_gen.mp3",
+  "name": "acorn_melody_3__8d50df4d",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_4__d9ab523c": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/1eb7855b-af53-477d-ad63-39adababad32_gen.mp3",
+  "name": "acorn_melody_4__d9ab523c",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_5__ce224a0a": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/bd014028-359b-4e84-861f-aca320400d86_gen.mp3",
+  "name": "acorn_melody_5__ce224a0a",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_6__7c012748": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/04af38c6-69c8-4105-a20e-1568a8470c31_gen.mp3",
+  "name": "acorn_melody_6__7c012748",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_7__bf3047d2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/69dc1333-f45f-4731-87a6-ce1880cd4770_gen.mp3",
+  "name": "acorn_melody_7__bf3047d2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_8__43b28e87": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/02f83249-b80a-4ea3-9b89-01e1775a998e_gen.mp3",
+  "name": "acorn_melody_8__43b28e87",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/acorn_melody_9__966eea39": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/c44f9e7f-933e-4748-9f74-5add00a30461_gen.mp3",
+  "name": "acorn_melody_9__966eea39",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/boing_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_1.wav",
+  "name": "boing_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/boing_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_2.wav",
+  "name": "boing_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/boing_3": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_3.wav",
+  "name": "boing_3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_hard__09b4a071": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/fe3e0142ecde56a2.mp3",
+  "name": "bump_wood_hard__09b4a071",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_hard__09b4a071#2": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/ccedccb625702e44.mp3",
+  "name": "bump_wood_hard__09b4a071_v2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_hard__09b4a071#3": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/ea06c9d3ec68d8b0.mp3",
+  "name": "bump_wood_hard__09b4a071_v3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_hard__09b4a071#4": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/4bb9beb36d3bcaac.mp3",
+  "name": "bump_wood_hard__09b4a071_v4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_soft__5189e355": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/21c55dd4aecc229d.mp3",
+  "name": "bump_wood_soft__5189e355",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_soft__5189e355#2": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/9d7b65156bf5e38f.mp3",
+  "name": "bump_wood_soft__5189e355_v2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_soft__5189e355#3": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/accf7c5ecefc22a8.mp3",
+  "name": "bump_wood_soft__5189e355_v3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/bump_wood_soft__5189e355#4": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/cf5095c2e0326217.mp3",
+  "name": "bump_wood_soft__5189e355_v4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/c_drone__3c6df515": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/594c6b5e-dffd-4466-b3a2-c41ea715e6bb_gen.mp3",
+  "name": "c_drone__3c6df515",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/cave_air__b902cc32": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/5f2a379e-3780-49e6-9058-794a611a5ee2_gen.mp3",
+  "name": "cave_air__b902cc32",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/cave_bloom__84131d6e": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/96ec8e88-6334-482b-b25a-410f2ed1335f_gen.mp3",
+  "name": "cave_bloom__84131d6e",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/cave_drone__85c0a8a6": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/be7229b6-d09d-4881-ad84-6552a22cceec_gen.mp3",
+  "name": "cave_drone__85c0a8a6",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/cave_forrest_ambient__2742cdba": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/Background/Forrest_Ambient.wav",
+  "name": "cave_forrest_ambient__2742cdba",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/cave_warm__0c032503": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6a0f5673-e4f7-4dde-ae57-aaac1859d837_gen.mp3",
+  "name": "cave_warm__0c032503",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_1__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_1__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_2__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_2__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_3__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_3__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_4__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_4__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_5__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_5__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_6__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_6__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_7__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_7__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_8__654feda2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6848e2c6-2e8f-4f89-b157-784564693999_gen.mp3",
+  "name": "charge_8__654feda2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/charge_reset__8c00a72d": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/941c6f2f-1486-429b-b9b9-eb8655093e83_gen.mp3",
+  "name": "charge_reset__8c00a72d",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/climb_grab__8473dffe": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/223d2955-5746-41c8-b9cb-9492bf372a8a_gen.mp3",
+  "name": "climb_grab__8473dffe",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/climbing": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Climbing.wav",
+  "name": "climbing",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/drone_air__b38ddca3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/aa396b4a-990a-476f-bf4d-4ade99c1e063_gen.mp3",
+  "name": "drone_air__b38ddca3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/drone_bloom__5fbaf26d": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ffa34c86-a755-4486-87bd-cebac00b0441_gen.mp3",
+  "name": "drone_bloom__5fbaf26d",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/drone_warm__24c46e4f": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/5fdae234-b554-48b5-a879-15b696539f6e_gen.mp3",
+  "name": "drone_warm__24c46e4f",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/footsteps": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/footsteps.wav",
+  "name": "footsteps",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/forrest_ambient": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/Background/Forrest_Ambient.wav",
+  "name": "forrest_ambient",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/glide": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Glide.wav",
+  "name": "glide",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/hurt_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_1.wav",
+  "name": "hurt_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/hurt_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_2.wav",
+  "name": "hurt_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/hurt_3": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_3.wav",
+  "name": "hurt_3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/hurt_4": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_4.wav",
+  "name": "hurt_4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/hurt_5": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_5.wav",
+  "name": "hurt_5",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/in": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/In.wav",
+  "name": "in",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/jump_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_1.wav",
+  "name": "jump_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/jump_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_2.wav",
+  "name": "jump_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/jump_3": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_3.wav",
+  "name": "jump_3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/jump_4": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_4.wav",
+  "name": "jump_4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/jump_5": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_5.wav",
+  "name": "jump_5",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/land_grass__89e0668b": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-52.flac",
+  "name": "land_grass__89e0668b",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/land_grass__89e0668b#2": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-39.flac",
+  "name": "land_grass__89e0668b_v2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/land_grass__89e0668b#3": {
+  "url": "https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-37.flac",
+  "name": "land_grass__89e0668b_v3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/letgo_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_1.wav",
+  "name": "letgo_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/letgo_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_2.wav",
+  "name": "letgo_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/letgo_3": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_3.wav",
+  "name": "letgo_3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/letgo_4": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_4.wav",
+  "name": "letgo_4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/letgo_5": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_5.wav",
+  "name": "letgo_5",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/note": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Note.mp3",
+  "name": "note",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/notready": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/NotReady.mp3",
+  "name": "notready",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/out": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/Out.wav",
+  "name": "out",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/play_button": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/Play_Button.wav",
+  "name": "play_button",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/sfx_bubble_01": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_01.wav",
+  "name": "sfx_bubble_01",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/sfx_bubble_02": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_02.wav",
+  "name": "sfx_bubble_02",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/sfx_bubble_03": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_03.wav",
+  "name": "sfx_bubble_03",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/sfx_whoosh_14": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Whoosh_14.wav",
+  "name": "sfx_whoosh_14",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/skill_absorb__24c16587": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/56e7611a-7468-45e8-86fa-55308f5f2759_gen.mp3",
+  "name": "skill_absorb__24c16587",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/snake_attack": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Snake/Snake_Attack.wav",
+  "name": "snake_attack",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/snake_movement": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Snake/Snake_Movement.wav",
+  "name": "snake_movement",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a1dec1bc-7437-4889-abb7-8e6dbbb33683_proc.mp3",
+  "name": "step_grass_a__458edd9f",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ffcb2768-7a1f-4eae-b925-e9d327c8db23_proc.mp3",
+  "name": "step_grass_a__458edd9f_v2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/f7238fb8-2c66-4c17-9a9b-9bda63b1f12a_proc.mp3",
+  "name": "step_grass_a__458edd9f_v3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#4": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/814356b0-ca76-42b7-949f-da63b11c720e_proc.mp3",
+  "name": "step_grass_a__458edd9f_v4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#5": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a0e024db-efb2-498c-8ea9-3d64d9eac7d6_proc.mp3",
+  "name": "step_grass_a__458edd9f_v5",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#6": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/e22ee811-870d-44ad-98a0-8fb31f3a1c91_gen.mp3",
+  "name": "step_grass_a__458edd9f_v6",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#7": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/dbbaf7fb-4bd5-46fc-a047-b63d817e376d_gen.mp3",
+  "name": "step_grass_a__458edd9f_v7",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_a__458edd9f#8": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/c9551eb9-929f-4297-b765-a3f1c7af5a9c_gen.mp3",
+  "name": "step_grass_a__458edd9f_v8",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a1dec1bc-7437-4889-abb7-8e6dbbb33683_proc.mp3",
+  "name": "step_grass_b__458edd9f",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#2": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ffcb2768-7a1f-4eae-b925-e9d327c8db23_proc.mp3",
+  "name": "step_grass_b__458edd9f_v2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#3": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/f7238fb8-2c66-4c17-9a9b-9bda63b1f12a_proc.mp3",
+  "name": "step_grass_b__458edd9f_v3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#4": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/814356b0-ca76-42b7-949f-da63b11c720e_proc.mp3",
+  "name": "step_grass_b__458edd9f_v4",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#5": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a0e024db-efb2-498c-8ea9-3d64d9eac7d6_proc.mp3",
+  "name": "step_grass_b__458edd9f_v5",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#6": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/e22ee811-870d-44ad-98a0-8fb31f3a1c91_gen.mp3",
+  "name": "step_grass_b__458edd9f_v6",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#7": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/dbbaf7fb-4bd5-46fc-a047-b63d817e376d_gen.mp3",
+  "name": "step_grass_b__458edd9f_v7",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/step_grass_b__458edd9f#8": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/c9551eb9-929f-4297-b765-a3f1c7af5a9c_gen.mp3",
+  "name": "step_grass_b__458edd9f_v8",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/upgrade_bar_gold__1a760008": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/fc032c9a-2139-46c4-be2b-fe019fb37486_gen.mp3",
+  "name": "upgrade_bar_gold__1a760008",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/upgrade_chosen__e812e2c0": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/abaade62-545d-4a5b-9933-691af8dbb968_gen.mp3",
+  "name": "upgrade_chosen__e812e2c0",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/upgrade_glow__e2851383": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/9deeed67-7e1e-4ad2-8b73-b8c6a29c7994_gen.mp3",
+  "name": "upgrade_glow__e2851383",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/upgrade_orb__5703815d": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a1eeef9e-b74a-4979-a134-3f1487a46f47_gen.mp3",
+  "name": "upgrade_orb__5703815d",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/win_1": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_1.wav",
+  "name": "win_1",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/win_2": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_2.wav",
+  "name": "win_2",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
+ "Audio/win_3": {
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_3.wav",
+  "name": "win_3",
+  "source": "provided",
+  "license": "The Last Acorn"
+ }
+}

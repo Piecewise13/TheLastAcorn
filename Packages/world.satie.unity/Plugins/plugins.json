@@ -1,0 +1,39 @@
+{
+  "abi": 7,
+  "commit": "3a9f509c913dc058aeb9966f73f64f41254b9d18",
+  "run": 43574708361,
+  "coreSourceSha256": "9f58418ff5a24caa63805f9f51ef5d52bcf153fa4a79ed9bc3ecb3684d41c116",
+  "files": {
+    "macOS/libsatie_core.dylib": "3490cf9cb4754559d2a6e9dc96f3c2b320966915a286d368da93e9486e59968d",
+    "Windows/x86_64/satie_core.dll": "35f3eca8ea56fd79798e8b85b4cba367b04b866b48c66a9a47f3f67a67330031",
+    "Linux/x86_64/libsatie_core.so": "92879ea963ac727b62fbbf7af3a514728ca542f189b6ef2af54e54b6a4ae8489",
+    "Android/arm64-v8a/libsatie_core.so": "bdfbc1f8e3673216abe3e44985c549527747ff27075d973acfd3e728c291ad41"
+  },
+  "built": {
+    "macOS/libsatie_core.dylib": {
+      "abi": 7,
+      "coreSourceSha256": "9f58418ff5a24caa63805f9f51ef5d52bcf153fa4a79ed9bc3ecb3684d41c116",
+      "from": "built locally on darwin arm64, 2026-11-19"
+    },
+    "Windows/x86_64/satie_core.dll": {
+      "abi": 4,
+      "coreSourceSha256": "8cfa275bf0339b3db44ff206322b74346d42d78822418cb142621e704b5e2c19",
+      "from": "CI run 43574708361 at 3a9f509c"
+    },
+    "Linux/x86_64/libsatie_core.so": {
+      "abi": 4,
+      "coreSourceSha256": "8cfa275bf0339b3db44ff206322b74346d42d78822418cb142621e704b5e2c19",
+      "from": "CI run 43574708361 at 3a9f509c"
+    },
+    "Android/arm64-v8a/libsatie_core.so": {
+      "abi": 4,
+      "coreSourceSha256": "8cfa275bf0339b3db44ff206322b74346d42d78822418cb142621e704b5e2c19",
+      "from": "CI run 43574708361 at 3a9f509c"
+    }
+  },
+  "stale": [
+    "Windows/x86_64/satie_core.dll",
+    "Linux/x86_64/libsatie_core.so",
+    "Android/arm64-v8a/libsatie_core.so"
+  ]
+}
