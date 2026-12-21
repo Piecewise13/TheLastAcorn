@@ -77,8 +77,8 @@ public partial class PlayerCameraManager : MonoBehaviour
     [SerializeField] private float playerZoomBlendRate = 6f;
 
     [Header("Zoom-out ability feedback")]
-    [SerializeField] private AudioPlayer zoomInSFX;
-    [SerializeField] private AudioPlayer zoomOutSFX;
+    [SerializeField] private SatiePlayer zoomInSFX;
+    [SerializeField] private SatiePlayer zoomOutSFX;
 
     public event Action OnZoomStarted;
     public event Action OnZoomEnded;

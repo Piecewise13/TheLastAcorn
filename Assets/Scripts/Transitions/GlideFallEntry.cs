@@ -18,7 +18,7 @@ public class GlideFallEntry : MonoBehaviour
     [SerializeField] private float initialDownwardVelocity = 5f;
 
     [Tooltip("Optional falling loop/whoosh played as the fall begins.")]
-    [SerializeField] private AudioPlayer fallingSfx;
+    [SerializeField] private SatiePlayer fallingSfx;
 
     /// <summary>The player this entry positioned, for the orchestrator to re-enable afterwards.</summary>
     public PlayerMoveManager Player { get; private set; }

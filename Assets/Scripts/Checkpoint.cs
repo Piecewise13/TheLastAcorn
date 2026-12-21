@@ -11,7 +11,7 @@ public class Checkpoint : MonoBehaviour
     [SerializeField] private ParticleSystem frontFireFly;
     [SerializeField] private ParticleSystem backFireFly;
     [SerializeField] private GrowAndShrink growAndShrink;
-    [SerializeField] private AudioPlayer sfxPlayer;
+    [SerializeField] private SatiePlayer sfxPlayer;
 
     private void Awake()
     {

@@ -22,7 +22,7 @@ public class PlayerEffectsManager : MonoBehaviour
     private Vector3 graphicOriginalLocalPos;
 
     [Header("Damage")]
-    [SerializeField] private AudioPlayer hurtSfx;
+    [SerializeField] private SatiePlayer hurtSfx;
 
     [Tooltip("Seconds per fade step of the immunity flicker.")]
     [SerializeField] private float immunityFlashStep = 0.2f;
