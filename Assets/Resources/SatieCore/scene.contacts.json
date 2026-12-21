@@ -1,0 +1,938 @@
+{
+  "version": "satie.contacts/v1",
+  "bodies": {},
+  "bodyList": [],
+  "eventList": [
+    {
+      "name": "ability_reveal",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_ability_reveal",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "ability_unlocked",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_ability_unlocked",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_6",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_6",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_7",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_7",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_8",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_8",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "acorn_melody_9",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_acorn_melody_9",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "boing_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_boing_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "boing_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_boing_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "boing_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_boing_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "bump_wood_hard",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_bump_wood_hard",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "bump_wood_soft",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_bump_wood_soft",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_6",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_6",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_7",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_7",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_8",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_8",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "charge_reset",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_charge_reset",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "climb_grab",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_climb_grab",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "climbing",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_climbing",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "footsteps",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_footsteps",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "glide",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_glide",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "hurt_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_hurt_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "hurt_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_hurt_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "hurt_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_hurt_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "hurt_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_hurt_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "hurt_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_hurt_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "in",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_in",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "jump_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_jump_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "jump_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_jump_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "jump_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_jump_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "jump_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_jump_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "jump_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_jump_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "land_grass",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_land_grass",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "letgo_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_letgo_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "letgo_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_letgo_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "letgo_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_letgo_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "letgo_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_letgo_4",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "letgo_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_letgo_5",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "note",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_note",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "notready",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_notready",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "out",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_out",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "play_button",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_play_button",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "sfx_bubble_01",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_sfx_bubble_01",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "sfx_bubble_02",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_sfx_bubble_02",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "sfx_bubble_03",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_sfx_bubble_03",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "sfx_whoosh_14",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_sfx_whoosh_14",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "skill_absorb",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_skill_absorb",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "snake_attack",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_snake_attack",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "snake_movement",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_snake_movement",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "step_grass_a",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_step_grass_a",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "step_grass_b",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_step_grass_b",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "upgrade_bar_gold",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_upgrade_bar_gold",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "upgrade_chosen",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_upgrade_chosen",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "upgrade_glow",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_upgrade_glow",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "upgrade_orb",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_upgrade_orb",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "win_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_win_1",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "win_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_win_2",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "win_3",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_win_3",
+      "surfaces": [],
+      "keys": []
+    }
+  ],
+  "signalList": [
+    {
+      "name": "c_drone_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "c_drone_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_air_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_air_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_bloom_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_bloom_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_drone_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_drone_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_forrest_ambient_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_forrest_ambient_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_warm_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_warm_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "climbing_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "climbing_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_climbing_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_climbing_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "drone_air_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "drone_air_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "drone_bloom_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "drone_bloom_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "drone_warm_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "drone_warm_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "footsteps_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "footsteps_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_footsteps_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_footsteps_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "forrest_ambient_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "forrest_ambient_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "glide_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "glide_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_glide_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_glide_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "snake_movement_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "snake_movement_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_snake_movement_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_snake_movement_pitch",
+      "hasInitial": true,
+      "initial": 1
+    }
+  ],
+  "occlusion": {
+    "rays": 9,
+    "refreshS": 0.2,
+    "smoothS": 0.15,
+    "maxDtS": 0.1,
+    "testsPerUpdate": 12,
+    "minRadiusM": 0.35,
+    "maxRadiusM": 3,
+    "endMarginM": 0.05,
+    "jumpM": 3,
+    "sphere": [
+      0.7071067811865475,
+      0,
+      0.7071067811865475,
+      0.7071067811865475,
+      0,
+      -0.7071067811865475,
+      -0.7071067811865475,
+      0,
+      0.7071067811865475,
+      -0.7071067811865475,
+      0,
+      -0.7071067811865475,
+      0.5,
+      0.7071067811865475,
+      0.5,
+      0.5,
+      0.7071067811865475,
+      -0.5,
+      -0.5,
+      0.7071067811865475,
+      0.5,
+      -0.5,
+      0.7071067811865475,
+      -0.5
+    ],
+    "materials": [
+      {
+        "name": "wood",
+        "muffle": 0.6347566066803598,
+        "lossDb": 11.54901959985743
+      },
+      {
+        "name": "concrete",
+        "muffle": 0.6607570416569979,
+        "lossDb": 18
+      },
+      {
+        "name": "glass",
+        "muffle": 0.5514401336483097,
+        "lossDb": 12.218487496163563
+      },
+      {
+        "name": "metal",
+        "muffle": 0.6648955719245102,
+        "lossDb": 6.9897000433601875
+      },
+      {
+        "name": "brick",
+        "muffle": 0.5315514604066737,
+        "lossDb": 18
+      },
+      {
+        "name": "generic",
+        "muffle": 0.5759994975792859,
+        "lossDb": 10
+      }
+    ]
+  }
+}
