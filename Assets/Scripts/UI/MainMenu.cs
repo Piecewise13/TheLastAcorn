@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 public class MainMenu : MonoBehaviour
 {
     [SerializeField] private float waitTime = 2f;
-    [SerializeField] private AudioPlayer ambience;
+    [SerializeField] private SatiePlayer ambience;
     
     [SerializeField] private GameObject loadGameButton;
 

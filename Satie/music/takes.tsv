@@ -1,0 +1,68 @@
+# sound	take id or URL	level: dB on top of the file, or peak:<dBFS> / mean:<dBFS> to aim the file there	pitch (optional)	ffmpeg filter applied to the file first (optional)
+# A sound listed more than once has that many variants; Satie picks one each time.
+# The drone is four loops. c_drone is the bass and always plays; the other three come in with what happens (SatieLevelMusic).
+c_drone	594c6b5e-dffd-4466-b3a2-c41ea715e6bb	mean:-15		loop:24
+drone_warm	5fdae234-b554-48b5-a879-15b696539f6e	mean:-37		loop:20
+drone_air	aa396b4a-990a-476f-bf4d-4ade99c1e063	mean:-39		loop:24
+drone_bloom	ffa34c86-a755-4486-87bd-cebac00b0441	mean:-37
+acorn_melody_1	8876c70e-01a4-4d3b-806c-bd3aad684c45	peak:-10
+acorn_melody_2	288f21b5-abb0-4aa3-9162-eec10f7b5c92	peak:-10
+acorn_melody_3	abd52923-accc-4d74-8e36-ccf6ceaed2c3	peak:-10
+acorn_melody_4	1eb7855b-af53-477d-ad63-39adababad32	peak:-10
+acorn_melody_5	bd014028-359b-4e84-861f-aca320400d86	peak:-10
+acorn_melody_6	04af38c6-69c8-4105-a20e-1568a8470c31	peak:-10
+acorn_melody_7	69dc1333-f45f-4731-87a6-ce1880cd4770	peak:-10
+acorn_melody_8	02f83249-b80a-4ea3-9b89-01e1775a998e	peak:-10
+acorn_melody_9	c44f9e7f-933e-4748-9f74-5add00a30461	peak:-10
+upgrade_bar_gold	fc032c9a-2139-46c4-be2b-fe019fb37486	3
+upgrade_orb	a1eeef9e-b74a-4979-a134-3f1487a46f47	4
+upgrade_glow	9deeed67-7e1e-4ad2-8b73-b8c6a29c7994	6
+upgrade_chosen	abaade62-545d-4a5b-9933-691af8dbb968	8
+ability_reveal	09b46583-6198-4a2e-9440-6561ca971fce	peak:-10
+ability_unlocked	ab452874-f06e-48d6-b656-f24d28501bf5	peak:-8
+skill_absorb	56e7611a-7468-45e8-86fa-55308f5f2759	peak:-9
+climb_grab	223d2955-5746-41c8-b9cb-9492bf372a8a	peak:-14
+# Level 2, the cave: the same four layers in A aeolian, darker.
+cave_drone	be7229b6-d09d-4881-ad84-6552a22cceec	mean:-15
+cave_warm	6a0f5673-e4f7-4dde-ae57-aaac1859d837	mean:-37
+cave_air	5f2a379e-3780-49e6-9058-794a611a5ee2	mean:-39
+cave_bloom	96ec8e88-6334-482b-b25a-410f2ed1335f	mean:-37
+# Gate charges (the cave): one soft piano note, eight pitches up A aeolian, and a falling run when they are lost.
+charge_1	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_2	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.1225	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_3	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.1892	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_4	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.3348	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_5	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.4983	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_6	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.5874	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_7	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	1.7818	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_8	6848e2c6-2e8f-4f89-b157-784564693999	peak:-12	2	atrim=0:2,afade=t=out:st=1.3:d=0.7
+charge_reset	941c6f2f-1486-429b-b9b9-eb8655093e83	peak:-13
+# Grass steps: soft, low-heavy library steps (the Lakehouse boot steps were too bright). Two pitches of the same eight, so sixteen different steps. The recordings as they are, only the long tail faded out so steps end soon after the feet stop.
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a1dec1bc-7437-4889-abb7-8e6dbbb33683_proc.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ffcb2768-7a1f-4eae-b925-e9d327c8db23_proc.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/f7238fb8-2c66-4c17-9a9b-9bda63b1f12a_proc.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/814356b0-ca76-42b7-949f-da63b11c720e_proc.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a0e024db-efb2-498c-8ea9-3d64d9eac7d6_proc.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/e22ee811-870d-44ad-98a0-8fb31f3a1c91_gen.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/dbbaf7fb-4bd5-46fc-a047-b63d817e376d_gen.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_a	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/c9551eb9-929f-4297-b765-a3f1c7af5a9c_gen.mp3	peak:-18	0.8	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a1dec1bc-7437-4889-abb7-8e6dbbb33683_proc.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/ffcb2768-7a1f-4eae-b925-e9d327c8db23_proc.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/f7238fb8-2c66-4c17-9a9b-9bda63b1f12a_proc.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/814356b0-ca76-42b7-949f-da63b11c720e_proc.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/a0e024db-efb2-498c-8ea9-3d64d9eac7d6_proc.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/e22ee811-870d-44ad-98a0-8fb31f3a1c91_gen.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/dbbaf7fb-4bd5-46fc-a047-b63d817e376d_gen.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+step_grass_b	https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/c9551eb9-929f-4297-b765-a3f1c7af5a9c_gen.mp3	peak:-18	0.95	afade=t=out:st=0.45:d=0.45
+# From the Lakehouse scene (Satie library recordings). Steps are pitched up: a squirrel, not boots.
+land_grass	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-52.flac	peak:-11	1.1
+land_grass	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-39.flac	peak:-11	1.1
+land_grass	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/trim-lib-footsteps-grass-step-boots-37.flac	peak:-11	1.1
+bump_wood_soft	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/21c55dd4aecc229d.mp3	peak:-13	1.2
+bump_wood_soft	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/9d7b65156bf5e38f.mp3	peak:-13	1.2
+bump_wood_soft	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/accf7c5ecefc22a8.mp3	peak:-13	1.2
+bump_wood_soft	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/cf5095c2e0326217.mp3	peak:-13	1.2
+bump_wood_hard	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/fe3e0142ecde56a2.mp3	peak:-8	1.1
+bump_wood_hard	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/ccedccb625702e44.mp3	peak:-8	1.1
+bump_wood_hard	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/ea06c9d3ec68d8b0.mp3	peak:-8	1.1
+bump_wood_hard	https://www.attractor.world/evals/lakehouse/v/satie/satie/audio/4bb9beb36d3bcaac.mp3	peak:-8	1.1

@@ -15,16 +15,16 @@ public class Totem : MonoBehaviour
     [Header("Success Feedback")]
     [SerializeField] private ParticleSystem confetti;
     [SerializeField] private GrowAndShrink growAndShrink;
-    [SerializeField] private AudioPlayer sfxPlayer;
+    [SerializeField] private SatiePlayer sfxPlayer;
 
     [Header("Not-Ready Feedback")]
-    [SerializeField] private AudioPlayer notReadySfx;
+    [SerializeField] private SatiePlayer notReadySfx;
     [SerializeField] private GameObject notReadyMessage;
 
     [SerializeField] private TMP_Text count;
 
     [Header("Fade-Out Sources")]
-    [SerializeField] private AudioSceneManager audioManager;
+    [SerializeField] private SatieLevelMusic audioManager;
 
     const float DELAY_BEFORE_LOAD = 3f;
 

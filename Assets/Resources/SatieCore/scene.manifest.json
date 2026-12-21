@@ -1,0 +1,6316 @@
+{
+  "schema": "satie.portable.bundle/2",
+  "profile": "satie.portable.scene/2",
+  "abi": 2,
+  "name": "satie-scene",
+  "bundleSha256": "19f505acd033ab53d9853e0fe5b09feebb91defcaf3776ca28265c762db83676",
+  "sampleRate": 48000,
+  "seed": 7,
+  "normalizedLufs": -23,
+  "levels": {
+    "topLufs": -18,
+    "eventHeadroomDb": 12,
+    "windowDb": 55,
+    "limiter": true
+  },
+  "sources": [
+    {
+      "index": 0,
+      "id": "ability_reveal",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "ability_reveal",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "id": "cave_ability_reveal",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_ability_reveal",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 2,
+      "id": "ability_unlocked",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "ability_unlocked",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 3,
+      "id": "cave_ability_unlocked",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_ability_unlocked",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 4,
+      "id": "acorn_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 5,
+      "id": "cave_acorn_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 6,
+      "id": "acorn_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 7,
+      "id": "cave_acorn_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 8,
+      "id": "acorn_melody_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 9,
+      "id": "cave_acorn_melody_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 10,
+      "id": "acorn_melody_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 11,
+      "id": "cave_acorn_melody_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 12,
+      "id": "acorn_melody_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 13,
+      "id": "cave_acorn_melody_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 14,
+      "id": "acorn_melody_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 15,
+      "id": "cave_acorn_melody_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 16,
+      "id": "acorn_melody_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 17,
+      "id": "cave_acorn_melody_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 18,
+      "id": "acorn_melody_6",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_6",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 19,
+      "id": "cave_acorn_melody_6",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_6",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 20,
+      "id": "acorn_melody_7",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_7",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 21,
+      "id": "cave_acorn_melody_7",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_7",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 22,
+      "id": "acorn_melody_8",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_8",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 23,
+      "id": "cave_acorn_melody_8",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_8",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 24,
+      "id": "acorn_melody_9",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "acorn_melody_9",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 25,
+      "id": "cave_acorn_melody_9",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_acorn_melody_9",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 26,
+      "id": "boing_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "boing_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 27,
+      "id": "cave_boing_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_boing_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 28,
+      "id": "boing_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "boing_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 29,
+      "id": "cave_boing_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_boing_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 30,
+      "id": "boing_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "boing_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 31,
+      "id": "cave_boing_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_boing_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 32,
+      "id": "bump_wood_hard",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "bump_wood_hard",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 33,
+      "id": "cave_bump_wood_hard",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_bump_wood_hard",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 34,
+      "id": "bump_wood_soft",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "bump_wood_soft",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 35,
+      "id": "cave_bump_wood_soft",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_bump_wood_soft",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 36,
+      "id": "c_drone_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 37,
+      "id": "cave_air_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 38,
+      "id": "cave_bloom_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 39,
+      "id": "cave_drone_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 40,
+      "id": "cave_forrest_ambient_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 41,
+      "id": "cave_warm_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 42,
+      "id": "charge_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 43,
+      "id": "cave_charge_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 44,
+      "id": "charge_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 45,
+      "id": "cave_charge_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 46,
+      "id": "charge_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 47,
+      "id": "cave_charge_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 48,
+      "id": "charge_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 49,
+      "id": "cave_charge_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 50,
+      "id": "charge_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 51,
+      "id": "cave_charge_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 52,
+      "id": "charge_6",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_6",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 53,
+      "id": "cave_charge_6",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_6",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 54,
+      "id": "charge_7",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_7",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 55,
+      "id": "cave_charge_7",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_7",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 56,
+      "id": "charge_8",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_8",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 57,
+      "id": "cave_charge_8",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_8",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 58,
+      "id": "charge_reset",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "charge_reset",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 59,
+      "id": "cave_charge_reset",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_charge_reset",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 60,
+      "id": "climb_grab",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "climb_grab",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 61,
+      "id": "cave_climb_grab",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_climb_grab",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 62,
+      "id": "climbing",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "climbing",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 63,
+      "id": "climbing_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 64,
+      "id": "cave_climbing",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_climbing",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 65,
+      "id": "cave_climbing_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 66,
+      "id": "drone_air_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 67,
+      "id": "drone_bloom_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 68,
+      "id": "drone_warm_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 69,
+      "id": "footsteps",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "footsteps",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 70,
+      "id": "footsteps_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 71,
+      "id": "cave_footsteps",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_footsteps",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 72,
+      "id": "cave_footsteps_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 73,
+      "id": "forrest_ambient_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 74,
+      "id": "glide",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "glide",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 75,
+      "id": "glide_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 76,
+      "id": "cave_glide",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_glide",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 77,
+      "id": "cave_glide_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 78,
+      "id": "hurt_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "hurt_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 79,
+      "id": "cave_hurt_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_hurt_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 80,
+      "id": "hurt_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "hurt_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 81,
+      "id": "cave_hurt_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_hurt_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 82,
+      "id": "hurt_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "hurt_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 83,
+      "id": "cave_hurt_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_hurt_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 84,
+      "id": "hurt_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "hurt_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 85,
+      "id": "cave_hurt_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_hurt_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 86,
+      "id": "hurt_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "hurt_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 87,
+      "id": "cave_hurt_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_hurt_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 88,
+      "id": "in",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "in",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 89,
+      "id": "cave_in",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_in",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 90,
+      "id": "jump_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "jump_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 91,
+      "id": "cave_jump_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_jump_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 92,
+      "id": "jump_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "jump_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 93,
+      "id": "cave_jump_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_jump_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 94,
+      "id": "jump_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "jump_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 95,
+      "id": "cave_jump_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_jump_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 96,
+      "id": "jump_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "jump_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 97,
+      "id": "cave_jump_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_jump_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 98,
+      "id": "jump_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "jump_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 99,
+      "id": "cave_jump_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_jump_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 100,
+      "id": "land_grass",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "land_grass",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 101,
+      "id": "cave_land_grass",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_land_grass",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 102,
+      "id": "letgo_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "letgo_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 103,
+      "id": "cave_letgo_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_letgo_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 104,
+      "id": "letgo_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "letgo_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 105,
+      "id": "cave_letgo_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_letgo_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 106,
+      "id": "letgo_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "letgo_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 107,
+      "id": "cave_letgo_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_letgo_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 108,
+      "id": "letgo_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "letgo_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 109,
+      "id": "cave_letgo_4",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_letgo_4",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 110,
+      "id": "letgo_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "letgo_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 111,
+      "id": "cave_letgo_5",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_letgo_5",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 112,
+      "id": "note",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "note",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 113,
+      "id": "cave_note",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_note",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 114,
+      "id": "notready",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "notready",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 115,
+      "id": "cave_notready",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_notready",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 116,
+      "id": "out",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "out",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 117,
+      "id": "cave_out",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_out",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 118,
+      "id": "play_button",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "play_button",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 119,
+      "id": "cave_play_button",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_play_button",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 120,
+      "id": "sfx_bubble_01",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "sfx_bubble_01",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 121,
+      "id": "cave_sfx_bubble_01",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_sfx_bubble_01",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 122,
+      "id": "sfx_bubble_02",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "sfx_bubble_02",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 123,
+      "id": "cave_sfx_bubble_02",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_sfx_bubble_02",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 124,
+      "id": "sfx_bubble_03",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "sfx_bubble_03",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 125,
+      "id": "cave_sfx_bubble_03",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_sfx_bubble_03",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 126,
+      "id": "sfx_whoosh_14",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "sfx_whoosh_14",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 127,
+      "id": "cave_sfx_whoosh_14",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_sfx_whoosh_14",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 128,
+      "id": "skill_absorb",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "skill_absorb",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 129,
+      "id": "cave_skill_absorb",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_skill_absorb",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 130,
+      "id": "snake_attack",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "snake_attack",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 131,
+      "id": "cave_snake_attack",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_snake_attack",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 132,
+      "id": "snake_movement",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "snake_movement",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 133,
+      "id": "snake_movement_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 134,
+      "id": "cave_snake_movement",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_snake_movement",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 135,
+      "id": "cave_snake_movement_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 136,
+      "id": "step_grass_a",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "step_grass_a",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 137,
+      "id": "cave_step_grass_a",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_step_grass_a",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 138,
+      "id": "step_grass_b",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "step_grass_b",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 139,
+      "id": "cave_step_grass_b",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_step_grass_b",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 140,
+      "id": "upgrade_bar_gold",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "upgrade_bar_gold",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 141,
+      "id": "cave_upgrade_bar_gold",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_upgrade_bar_gold",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 142,
+      "id": "upgrade_chosen",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "upgrade_chosen",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 143,
+      "id": "cave_upgrade_chosen",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_upgrade_chosen",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 144,
+      "id": "upgrade_glow",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "upgrade_glow",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 145,
+      "id": "cave_upgrade_glow",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_upgrade_glow",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 146,
+      "id": "upgrade_orb",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "upgrade_orb",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 147,
+      "id": "cave_upgrade_orb",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_upgrade_orb",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 148,
+      "id": "win_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "win_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 149,
+      "id": "cave_win_1",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_win_1",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 150,
+      "id": "win_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "win_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 151,
+      "id": "cave_win_2",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_win_2",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 152,
+      "id": "win_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "win_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 153,
+      "id": "cave_win_3",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_win_3",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "events": {
+    "ability_reveal": [
+      {
+        "source": 0,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_ability_reveal": [
+      {
+        "source": 1,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "ability_unlocked": [
+      {
+        "source": 2,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_ability_unlocked": [
+      {
+        "source": 3,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_1": [
+      {
+        "source": 4,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_1": [
+      {
+        "source": 5,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_2": [
+      {
+        "source": 6,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_2": [
+      {
+        "source": 7,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_1": [
+      {
+        "source": 8,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_1": [
+      {
+        "source": 9,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_2": [
+      {
+        "source": 10,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_2": [
+      {
+        "source": 11,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_3": [
+      {
+        "source": 12,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_3": [
+      {
+        "source": 13,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_4": [
+      {
+        "source": 14,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_4": [
+      {
+        "source": 15,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_5": [
+      {
+        "source": 16,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_5": [
+      {
+        "source": 17,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_6": [
+      {
+        "source": 18,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_6": [
+      {
+        "source": 19,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_7": [
+      {
+        "source": 20,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_7": [
+      {
+        "source": 21,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_8": [
+      {
+        "source": 22,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_8": [
+      {
+        "source": 23,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "acorn_melody_9": [
+      {
+        "source": 24,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_acorn_melody_9": [
+      {
+        "source": 25,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "boing_1": [
+      {
+        "source": 26,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_boing_1": [
+      {
+        "source": 27,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "boing_2": [
+      {
+        "source": 28,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_boing_2": [
+      {
+        "source": 29,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "boing_3": [
+      {
+        "source": 30,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_boing_3": [
+      {
+        "source": 31,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "bump_wood_hard": [
+      {
+        "source": 32,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_bump_wood_hard": [
+      {
+        "source": 33,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "bump_wood_soft": [
+      {
+        "source": 34,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_bump_wood_soft": [
+      {
+        "source": 35,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_1": [
+      {
+        "source": 42,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_1": [
+      {
+        "source": 43,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_2": [
+      {
+        "source": 44,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_2": [
+      {
+        "source": 45,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_3": [
+      {
+        "source": 46,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_3": [
+      {
+        "source": 47,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_4": [
+      {
+        "source": 48,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_4": [
+      {
+        "source": 49,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_5": [
+      {
+        "source": 50,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_5": [
+      {
+        "source": 51,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_6": [
+      {
+        "source": 52,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_6": [
+      {
+        "source": 53,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_7": [
+      {
+        "source": 54,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_7": [
+      {
+        "source": 55,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_8": [
+      {
+        "source": 56,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_8": [
+      {
+        "source": 57,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "charge_reset": [
+      {
+        "source": 58,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_charge_reset": [
+      {
+        "source": 59,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "climb_grab": [
+      {
+        "source": 60,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_climb_grab": [
+      {
+        "source": 61,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "climbing": [
+      {
+        "source": 62,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_climbing": [
+      {
+        "source": 64,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "footsteps": [
+      {
+        "source": 69,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_footsteps": [
+      {
+        "source": 71,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "glide": [
+      {
+        "source": 74,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_glide": [
+      {
+        "source": 76,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "hurt_1": [
+      {
+        "source": 78,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_hurt_1": [
+      {
+        "source": 79,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "hurt_2": [
+      {
+        "source": 80,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_hurt_2": [
+      {
+        "source": 81,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "hurt_3": [
+      {
+        "source": 82,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_hurt_3": [
+      {
+        "source": 83,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "hurt_4": [
+      {
+        "source": 84,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_hurt_4": [
+      {
+        "source": 85,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "hurt_5": [
+      {
+        "source": 86,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_hurt_5": [
+      {
+        "source": 87,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "in": [
+      {
+        "source": 88,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_in": [
+      {
+        "source": 89,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "jump_1": [
+      {
+        "source": 90,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_jump_1": [
+      {
+        "source": 91,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "jump_2": [
+      {
+        "source": 92,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_jump_2": [
+      {
+        "source": 93,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "jump_3": [
+      {
+        "source": 94,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_jump_3": [
+      {
+        "source": 95,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "jump_4": [
+      {
+        "source": 96,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_jump_4": [
+      {
+        "source": 97,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "jump_5": [
+      {
+        "source": 98,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_jump_5": [
+      {
+        "source": 99,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "land_grass": [
+      {
+        "source": 100,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_land_grass": [
+      {
+        "source": 101,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "letgo_1": [
+      {
+        "source": 102,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_letgo_1": [
+      {
+        "source": 103,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "letgo_2": [
+      {
+        "source": 104,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_letgo_2": [
+      {
+        "source": 105,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "letgo_3": [
+      {
+        "source": 106,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_letgo_3": [
+      {
+        "source": 107,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "letgo_4": [
+      {
+        "source": 108,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_letgo_4": [
+      {
+        "source": 109,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "letgo_5": [
+      {
+        "source": 110,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_letgo_5": [
+      {
+        "source": 111,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "note": [
+      {
+        "source": 112,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_note": [
+      {
+        "source": 113,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "notready": [
+      {
+        "source": 114,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_notready": [
+      {
+        "source": 115,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "out": [
+      {
+        "source": 116,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_out": [
+      {
+        "source": 117,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "play_button": [
+      {
+        "source": 118,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_play_button": [
+      {
+        "source": 119,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "sfx_bubble_01": [
+      {
+        "source": 120,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_sfx_bubble_01": [
+      {
+        "source": 121,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "sfx_bubble_02": [
+      {
+        "source": 122,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_sfx_bubble_02": [
+      {
+        "source": 123,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "sfx_bubble_03": [
+      {
+        "source": 124,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_sfx_bubble_03": [
+      {
+        "source": 125,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "sfx_whoosh_14": [
+      {
+        "source": 126,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_sfx_whoosh_14": [
+      {
+        "source": 127,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "skill_absorb": [
+      {
+        "source": 128,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_skill_absorb": [
+      {
+        "source": 129,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "snake_attack": [
+      {
+        "source": 130,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_snake_attack": [
+      {
+        "source": 131,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "snake_movement": [
+      {
+        "source": 132,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_snake_movement": [
+      {
+        "source": 134,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "step_grass_a": [
+      {
+        "source": 136,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_step_grass_a": [
+      {
+        "source": 137,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "step_grass_b": [
+      {
+        "source": 138,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_step_grass_b": [
+      {
+        "source": 139,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "upgrade_bar_gold": [
+      {
+        "source": 140,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_upgrade_bar_gold": [
+      {
+        "source": 141,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "upgrade_chosen": [
+      {
+        "source": 142,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_upgrade_chosen": [
+      {
+        "source": 143,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "upgrade_glow": [
+      {
+        "source": 144,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_upgrade_glow": [
+      {
+        "source": 145,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "upgrade_orb": [
+      {
+        "source": 146,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_upgrade_orb": [
+      {
+        "source": 147,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "win_1": [
+      {
+        "source": 148,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_win_1": [
+      {
+        "source": 149,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "win_2": [
+      {
+        "source": 150,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_win_2": [
+      {
+        "source": 151,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "win_3": [
+      {
+        "source": 152,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_win_3": [
+      {
+        "source": 153,
+        "host": "",
+        "surfaces": []
+      }
+    ]
+  },
+  "signals": {
+    "c_drone_level": [
+      {
+        "source": 36,
+        "slot": 0
+      }
+    ],
+    "c_drone_pitch": [
+      {
+        "source": 36,
+        "slot": 1
+      }
+    ],
+    "cave_air_level": [
+      {
+        "source": 37,
+        "slot": 0
+      }
+    ],
+    "cave_air_pitch": [
+      {
+        "source": 37,
+        "slot": 1
+      }
+    ],
+    "cave_bloom_level": [
+      {
+        "source": 38,
+        "slot": 0
+      }
+    ],
+    "cave_bloom_pitch": [
+      {
+        "source": 38,
+        "slot": 1
+      }
+    ],
+    "cave_drone_level": [
+      {
+        "source": 39,
+        "slot": 0
+      }
+    ],
+    "cave_drone_pitch": [
+      {
+        "source": 39,
+        "slot": 1
+      }
+    ],
+    "cave_forrest_ambient_level": [
+      {
+        "source": 40,
+        "slot": 0
+      }
+    ],
+    "cave_forrest_ambient_pitch": [
+      {
+        "source": 40,
+        "slot": 1
+      }
+    ],
+    "cave_warm_level": [
+      {
+        "source": 41,
+        "slot": 0
+      }
+    ],
+    "cave_warm_pitch": [
+      {
+        "source": 41,
+        "slot": 1
+      }
+    ],
+    "climbing_level": [
+      {
+        "source": 63,
+        "slot": 0
+      }
+    ],
+    "climbing_pitch": [
+      {
+        "source": 63,
+        "slot": 1
+      }
+    ],
+    "cave_climbing_level": [
+      {
+        "source": 65,
+        "slot": 0
+      }
+    ],
+    "cave_climbing_pitch": [
+      {
+        "source": 65,
+        "slot": 1
+      }
+    ],
+    "drone_air_level": [
+      {
+        "source": 66,
+        "slot": 0
+      }
+    ],
+    "drone_air_pitch": [
+      {
+        "source": 66,
+        "slot": 1
+      }
+    ],
+    "drone_bloom_level": [
+      {
+        "source": 67,
+        "slot": 0
+      }
+    ],
+    "drone_bloom_pitch": [
+      {
+        "source": 67,
+        "slot": 1
+      }
+    ],
+    "drone_warm_level": [
+      {
+        "source": 68,
+        "slot": 0
+      }
+    ],
+    "drone_warm_pitch": [
+      {
+        "source": 68,
+        "slot": 1
+      }
+    ],
+    "footsteps_level": [
+      {
+        "source": 70,
+        "slot": 0
+      }
+    ],
+    "footsteps_pitch": [
+      {
+        "source": 70,
+        "slot": 1
+      }
+    ],
+    "cave_footsteps_level": [
+      {
+        "source": 72,
+        "slot": 0
+      }
+    ],
+    "cave_footsteps_pitch": [
+      {
+        "source": 72,
+        "slot": 1
+      }
+    ],
+    "forrest_ambient_level": [
+      {
+        "source": 73,
+        "slot": 0
+      }
+    ],
+    "forrest_ambient_pitch": [
+      {
+        "source": 73,
+        "slot": 1
+      }
+    ],
+    "glide_level": [
+      {
+        "source": 75,
+        "slot": 0
+      }
+    ],
+    "glide_pitch": [
+      {
+        "source": 75,
+        "slot": 1
+      }
+    ],
+    "cave_glide_level": [
+      {
+        "source": 77,
+        "slot": 0
+      }
+    ],
+    "cave_glide_pitch": [
+      {
+        "source": 77,
+        "slot": 1
+      }
+    ],
+    "snake_movement_level": [
+      {
+        "source": 133,
+        "slot": 0
+      }
+    ],
+    "snake_movement_pitch": [
+      {
+        "source": 133,
+        "slot": 1
+      }
+    ],
+    "cave_snake_movement_level": [
+      {
+        "source": 135,
+        "slot": 0
+      }
+    ],
+    "cave_snake_movement_pitch": [
+      {
+        "source": 135,
+        "slot": 1
+      }
+    ]
+  },
+  "signalRest": {
+    "c_drone_level": 0,
+    "c_drone_pitch": 1,
+    "cave_air_level": 0,
+    "cave_air_pitch": 1,
+    "cave_bloom_level": 0,
+    "cave_bloom_pitch": 1,
+    "cave_drone_level": 0,
+    "cave_drone_pitch": 1,
+    "cave_forrest_ambient_level": 0,
+    "cave_forrest_ambient_pitch": 1,
+    "cave_warm_level": 0,
+    "cave_warm_pitch": 1,
+    "climbing_level": 0,
+    "climbing_pitch": 1,
+    "cave_climbing_level": 0,
+    "cave_climbing_pitch": 1,
+    "drone_air_level": 0,
+    "drone_air_pitch": 1,
+    "drone_bloom_level": 0,
+    "drone_bloom_pitch": 1,
+    "drone_warm_level": 0,
+    "drone_warm_pitch": 1,
+    "footsteps_level": 0,
+    "footsteps_pitch": 1,
+    "cave_footsteps_level": 0,
+    "cave_footsteps_pitch": 1,
+    "forrest_ambient_level": 0,
+    "forrest_ambient_pitch": 1,
+    "glide_level": 0,
+    "glide_pitch": 1,
+    "cave_glide_level": 0,
+    "cave_glide_pitch": 1,
+    "snake_movement_level": 0,
+    "snake_movement_pitch": 1,
+    "cave_snake_movement_level": 0,
+    "cave_snake_movement_pitch": 1
+  },
+  "rooms": [
+    {
+      "name": "cave",
+      "rt60S": 3.378,
+      "damping": 0
+    }
+  ],
+  "states": [],
+  "hosts": {},
+  "synthList": [],
+  "eventList": [
+    {
+      "name": "ability_reveal",
+      "answers": [
+        {
+          "source": 0,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_ability_reveal",
+      "answers": [
+        {
+          "source": 1,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "ability_unlocked",
+      "answers": [
+        {
+          "source": 2,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_ability_unlocked",
+      "answers": [
+        {
+          "source": 3,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_1",
+      "answers": [
+        {
+          "source": 4,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_1",
+      "answers": [
+        {
+          "source": 5,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_2",
+      "answers": [
+        {
+          "source": 6,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_2",
+      "answers": [
+        {
+          "source": 7,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_1",
+      "answers": [
+        {
+          "source": 8,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_1",
+      "answers": [
+        {
+          "source": 9,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_2",
+      "answers": [
+        {
+          "source": 10,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_2",
+      "answers": [
+        {
+          "source": 11,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_3",
+      "answers": [
+        {
+          "source": 12,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_3",
+      "answers": [
+        {
+          "source": 13,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_4",
+      "answers": [
+        {
+          "source": 14,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_4",
+      "answers": [
+        {
+          "source": 15,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_5",
+      "answers": [
+        {
+          "source": 16,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_5",
+      "answers": [
+        {
+          "source": 17,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_6",
+      "answers": [
+        {
+          "source": 18,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_6",
+      "answers": [
+        {
+          "source": 19,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_7",
+      "answers": [
+        {
+          "source": 20,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_7",
+      "answers": [
+        {
+          "source": 21,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_8",
+      "answers": [
+        {
+          "source": 22,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_8",
+      "answers": [
+        {
+          "source": 23,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "acorn_melody_9",
+      "answers": [
+        {
+          "source": 24,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_acorn_melody_9",
+      "answers": [
+        {
+          "source": 25,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "boing_1",
+      "answers": [
+        {
+          "source": 26,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_boing_1",
+      "answers": [
+        {
+          "source": 27,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "boing_2",
+      "answers": [
+        {
+          "source": 28,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_boing_2",
+      "answers": [
+        {
+          "source": 29,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "boing_3",
+      "answers": [
+        {
+          "source": 30,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_boing_3",
+      "answers": [
+        {
+          "source": 31,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "bump_wood_hard",
+      "answers": [
+        {
+          "source": 32,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_bump_wood_hard",
+      "answers": [
+        {
+          "source": 33,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "bump_wood_soft",
+      "answers": [
+        {
+          "source": 34,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_bump_wood_soft",
+      "answers": [
+        {
+          "source": 35,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_1",
+      "answers": [
+        {
+          "source": 42,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_1",
+      "answers": [
+        {
+          "source": 43,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_2",
+      "answers": [
+        {
+          "source": 44,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_2",
+      "answers": [
+        {
+          "source": 45,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_3",
+      "answers": [
+        {
+          "source": 46,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_3",
+      "answers": [
+        {
+          "source": 47,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_4",
+      "answers": [
+        {
+          "source": 48,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_4",
+      "answers": [
+        {
+          "source": 49,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_5",
+      "answers": [
+        {
+          "source": 50,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_5",
+      "answers": [
+        {
+          "source": 51,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_6",
+      "answers": [
+        {
+          "source": 52,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_6",
+      "answers": [
+        {
+          "source": 53,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_7",
+      "answers": [
+        {
+          "source": 54,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_7",
+      "answers": [
+        {
+          "source": 55,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_8",
+      "answers": [
+        {
+          "source": 56,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_8",
+      "answers": [
+        {
+          "source": 57,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "charge_reset",
+      "answers": [
+        {
+          "source": 58,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_charge_reset",
+      "answers": [
+        {
+          "source": 59,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "climb_grab",
+      "answers": [
+        {
+          "source": 60,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_climb_grab",
+      "answers": [
+        {
+          "source": 61,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "climbing",
+      "answers": [
+        {
+          "source": 62,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_climbing",
+      "answers": [
+        {
+          "source": 64,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "footsteps",
+      "answers": [
+        {
+          "source": 69,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_footsteps",
+      "answers": [
+        {
+          "source": 71,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "glide",
+      "answers": [
+        {
+          "source": 74,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_glide",
+      "answers": [
+        {
+          "source": 76,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "hurt_1",
+      "answers": [
+        {
+          "source": 78,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_hurt_1",
+      "answers": [
+        {
+          "source": 79,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "hurt_2",
+      "answers": [
+        {
+          "source": 80,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_hurt_2",
+      "answers": [
+        {
+          "source": 81,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "hurt_3",
+      "answers": [
+        {
+          "source": 82,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_hurt_3",
+      "answers": [
+        {
+          "source": 83,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "hurt_4",
+      "answers": [
+        {
+          "source": 84,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_hurt_4",
+      "answers": [
+        {
+          "source": 85,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "hurt_5",
+      "answers": [
+        {
+          "source": 86,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_hurt_5",
+      "answers": [
+        {
+          "source": 87,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "in",
+      "answers": [
+        {
+          "source": 88,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_in",
+      "answers": [
+        {
+          "source": 89,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "jump_1",
+      "answers": [
+        {
+          "source": 90,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_jump_1",
+      "answers": [
+        {
+          "source": 91,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "jump_2",
+      "answers": [
+        {
+          "source": 92,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_jump_2",
+      "answers": [
+        {
+          "source": 93,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "jump_3",
+      "answers": [
+        {
+          "source": 94,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_jump_3",
+      "answers": [
+        {
+          "source": 95,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "jump_4",
+      "answers": [
+        {
+          "source": 96,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_jump_4",
+      "answers": [
+        {
+          "source": 97,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "jump_5",
+      "answers": [
+        {
+          "source": 98,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_jump_5",
+      "answers": [
+        {
+          "source": 99,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "land_grass",
+      "answers": [
+        {
+          "source": 100,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_land_grass",
+      "answers": [
+        {
+          "source": 101,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "letgo_1",
+      "answers": [
+        {
+          "source": 102,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_letgo_1",
+      "answers": [
+        {
+          "source": 103,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "letgo_2",
+      "answers": [
+        {
+          "source": 104,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_letgo_2",
+      "answers": [
+        {
+          "source": 105,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "letgo_3",
+      "answers": [
+        {
+          "source": 106,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_letgo_3",
+      "answers": [
+        {
+          "source": 107,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "letgo_4",
+      "answers": [
+        {
+          "source": 108,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_letgo_4",
+      "answers": [
+        {
+          "source": 109,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "letgo_5",
+      "answers": [
+        {
+          "source": 110,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_letgo_5",
+      "answers": [
+        {
+          "source": 111,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "note",
+      "answers": [
+        {
+          "source": 112,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_note",
+      "answers": [
+        {
+          "source": 113,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "notready",
+      "answers": [
+        {
+          "source": 114,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_notready",
+      "answers": [
+        {
+          "source": 115,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "out",
+      "answers": [
+        {
+          "source": 116,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_out",
+      "answers": [
+        {
+          "source": 117,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "play_button",
+      "answers": [
+        {
+          "source": 118,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_play_button",
+      "answers": [
+        {
+          "source": 119,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "sfx_bubble_01",
+      "answers": [
+        {
+          "source": 120,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_sfx_bubble_01",
+      "answers": [
+        {
+          "source": 121,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "sfx_bubble_02",
+      "answers": [
+        {
+          "source": 122,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_sfx_bubble_02",
+      "answers": [
+        {
+          "source": 123,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "sfx_bubble_03",
+      "answers": [
+        {
+          "source": 124,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_sfx_bubble_03",
+      "answers": [
+        {
+          "source": 125,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "sfx_whoosh_14",
+      "answers": [
+        {
+          "source": 126,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_sfx_whoosh_14",
+      "answers": [
+        {
+          "source": 127,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "skill_absorb",
+      "answers": [
+        {
+          "source": 128,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_skill_absorb",
+      "answers": [
+        {
+          "source": 129,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "snake_attack",
+      "answers": [
+        {
+          "source": 130,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_snake_attack",
+      "answers": [
+        {
+          "source": 131,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "snake_movement",
+      "answers": [
+        {
+          "source": 132,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_snake_movement",
+      "answers": [
+        {
+          "source": 134,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "step_grass_a",
+      "answers": [
+        {
+          "source": 136,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_step_grass_a",
+      "answers": [
+        {
+          "source": 137,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "step_grass_b",
+      "answers": [
+        {
+          "source": 138,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_step_grass_b",
+      "answers": [
+        {
+          "source": 139,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "upgrade_bar_gold",
+      "answers": [
+        {
+          "source": 140,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_upgrade_bar_gold",
+      "answers": [
+        {
+          "source": 141,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "upgrade_chosen",
+      "answers": [
+        {
+          "source": 142,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_upgrade_chosen",
+      "answers": [
+        {
+          "source": 143,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "upgrade_glow",
+      "answers": [
+        {
+          "source": 144,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_upgrade_glow",
+      "answers": [
+        {
+          "source": 145,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "upgrade_orb",
+      "answers": [
+        {
+          "source": 146,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_upgrade_orb",
+      "answers": [
+        {
+          "source": 147,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "win_1",
+      "answers": [
+        {
+          "source": 148,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_win_1",
+      "answers": [
+        {
+          "source": 149,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "win_2",
+      "answers": [
+        {
+          "source": 150,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_win_2",
+      "answers": [
+        {
+          "source": 151,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "win_3",
+      "answers": [
+        {
+          "source": 152,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_win_3",
+      "answers": [
+        {
+          "source": 153,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    }
+  ],
+  "signalList": [
+    {
+      "name": "c_drone_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 36,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "c_drone_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 36,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_air_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 37,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_air_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 37,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_bloom_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 38,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_bloom_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 38,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_drone_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 39,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_drone_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 39,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_forrest_ambient_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 40,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_forrest_ambient_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 40,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_warm_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 41,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_warm_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 41,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "climbing_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 63,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "climbing_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 63,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_climbing_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 65,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_climbing_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 65,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "drone_air_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 66,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "drone_air_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 66,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "drone_bloom_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 67,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "drone_bloom_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 67,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "drone_warm_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 68,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "drone_warm_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 68,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "footsteps_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 70,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "footsteps_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 70,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_footsteps_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 72,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_footsteps_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 72,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "forrest_ambient_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 73,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "forrest_ambient_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 73,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "glide_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 75,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "glide_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 75,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_glide_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 77,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_glide_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 77,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "snake_movement_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 133,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "snake_movement_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 133,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_snake_movement_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 135,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_snake_movement_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 135,
+          "slot": 1
+        }
+      ]
+    }
+  ],
+  "hostList": [],
+  "assets": [
+    {
+      "file": "ability_reveal_7e64606b_73a01a.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 18.94,
+      "sha256": "8c004307c4fc2654408451c35d6cfc39cefc15be73dc6bd74fe246c94696a36f"
+    },
+    {
+      "file": "ability_unlocked_3836e4a9_aac42f.mp3",
+      "channels": 1,
+      "frames": 240000,
+      "gainDb": 13.04,
+      "sha256": "79fc9717d642a97657c33b9f5c259c15e8938af2969fb74238bf8277c297dc89"
+    },
+    {
+      "file": "acorn_1_8eb615.wav",
+      "channels": 1,
+      "frames": 38828,
+      "gainDb": -1.29,
+      "sha256": "3f68f525b9c18820744c0f96d7a81ab76ab47424d01b63e123aa2077f4aee23b"
+    },
+    {
+      "file": "acorn_2_a6e462.wav",
+      "channels": 1,
+      "frames": 31066,
+      "gainDb": -0.07,
+      "sha256": "0245b3a3cd6df8073a40f16a12a7375a4bb2a843e67f2aba5a289d63efb02bfd"
+    },
+    {
+      "file": "acorn_melody_1_ac275eb4_aa2399.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.55,
+      "sha256": "249635497872a3eed0e2482a056374afd2ce44d205af3a5be139333303d0464b"
+    },
+    {
+      "file": "acorn_melody_2_59a69382_99eee9.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.22,
+      "sha256": "1367cec7786ff45104d85066542aa2a8f0bd1a40ad247f239eb8f55ae76531b3"
+    },
+    {
+      "file": "acorn_melody_3_8d50df4d_26bcb1.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 7.64,
+      "sha256": "87879a1ae78b6421305aba4757c19367b449676e23ce03610618de4926239fb9"
+    },
+    {
+      "file": "acorn_melody_4_d9ab523c_1db8a6.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.39,
+      "sha256": "22b3f7541f897eeeee1dd4423882cd80dde4d0a088ed604daad2a66c9c3b3903"
+    },
+    {
+      "file": "acorn_melody_5_ce224a0a_400046.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.41,
+      "sha256": "15e485901a222a938df2bc4f0adda2586bc8d4a5bb72b6ce590d4ad3fb935536"
+    },
+    {
+      "file": "acorn_melody_6_7c012748_3c31ff.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 7.59,
+      "sha256": "0aec1daa60e9bef3693f046a1b9970ef5ec80d7eb16ba3bbc5e956340486bba6"
+    },
+    {
+      "file": "acorn_melody_7_bf3047d2_2258a1.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.04,
+      "sha256": "15758a40e7520513d9fe9046093cea6f403720f1b00307c0932eb30c367bab9e"
+    },
+    {
+      "file": "acorn_melody_8_43b28e87_299c7d.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.43,
+      "sha256": "07820ca67201b0349d843f4391dc820a16fdda33f06380fef0dd5fae1f7b2605"
+    },
+    {
+      "file": "acorn_melody_9_966eea39_1b652d.mp3",
+      "channels": 1,
+      "frames": 288000,
+      "gainDb": 8.43,
+      "sha256": "d895f750ccd378348b1eb46e302ad3a5603497a10542cdca31663f667970a8b1"
+    },
+    {
+      "file": "boing_1_a3b1b7.wav",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 2.01,
+      "sha256": "f7ac6a4acdd8240289f8d06a9ec81c4103feb7d8a434279a56e440315e19bbe4"
+    },
+    {
+      "file": "boing_2_11f930.wav",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 0.47,
+      "sha256": "bca85f91abf27d2517d56c8e879c07917346400b4a5e3ef0bb042c4ddff93caa"
+    },
+    {
+      "file": "boing_3_57f3c3.wav",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": -0.19,
+      "sha256": "d174bfc38bbecab83f2400f231fdcff7a36923500aa8077f1f50167d037f5102"
+    },
+    {
+      "file": "bump_wood_hard_09b4a071_638843.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 4.26,
+      "sha256": "85f946932a0b46e626135b6aa930b8f07c219489ee026ba122e3bbfb48296ad8"
+    },
+    {
+      "file": "bump_wood_hard_09b4a071_v2_dc6d89.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 1.89,
+      "sha256": "bb2b94c1d2cbb7c3274428af2b813efc210f5049fdb7f48d45a1e2f4d6268eb0"
+    },
+    {
+      "file": "bump_wood_hard_09b4a071_v3_c81e20.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 2.36,
+      "sha256": "a834ac9e584546a82c6826969badf9825626422af95f922fca741efb7f28a80f"
+    },
+    {
+      "file": "bump_wood_hard_09b4a071_v4_1761f4.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 4.43,
+      "sha256": "a4cfd77f4fc86c19668b067b0158f3f7f9101643a1e15b50edacdbbdc2c67b34"
+    },
+    {
+      "file": "bump_wood_soft_5189e355_92b190.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 0.3,
+      "sha256": "8470995fc5f18fcf25291dd2f92d30e0bcf7f6ff93d2c19365b05f0842f5ad6e"
+    },
+    {
+      "file": "bump_wood_soft_5189e355_v2_79bc1e.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 2.56,
+      "sha256": "bb36aa51f86b7c356b77d375fad1a53962f03b4a324a85ebb7ac3018b10a363c"
+    },
+    {
+      "file": "bump_wood_soft_5189e355_v3_0d5113.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 1.7,
+      "sha256": "55dd66e48ca556927bbe623cd5a33fd5476578a8f579b2a9e775bdf09e910673"
+    },
+    {
+      "file": "bump_wood_soft_5189e355_v4_4de8cb.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 1.75,
+      "sha256": "abb5b0b2704c7d63419381e638e4c455cb5c3defc6c3d9e6fe5997b302bf2b44"
+    },
+    {
+      "file": "c_drone_3c6df515_5ed609.mp3",
+      "channels": 2,
+      "frames": 1152000,
+      "gainDb": 8.56,
+      "sha256": "f86bd097bf23a12ad3c4b12c403d1a576af6d728ea0952d97e888a3aa1ed0d2c"
+    },
+    {
+      "file": "cave_air_b902cc32_d11e79.mp3",
+      "channels": 2,
+      "frames": 960000,
+      "gainDb": 16.72,
+      "sha256": "987d4354073b3ada432fa2189f21031bba3f6bbc84aafb2cfb5b65cd212662c5"
+    },
+    {
+      "file": "cave_bloom_84131d6e_35c8be.mp3",
+      "channels": 2,
+      "frames": 1152000,
+      "gainDb": 17.67,
+      "sha256": "95691b112fb2d22c6208b96af612cfe5ff19b86c229ea55ef2a0c3b5837bac80"
+    },
+    {
+      "file": "cave_drone_85c0a8a6_87c04f.mp3",
+      "channels": 2,
+      "frames": 960000,
+      "gainDb": 9.34,
+      "sha256": "1ec3bd25a83ef7b94fab8c270abff7d6fce4e98afef85cfc912f97394db07811"
+    },
+    {
+      "file": "cave_forrest_ambient_2742cdba_5401f0.wav",
+      "channels": 1,
+      "frames": 672000,
+      "gainDb": -3.82,
+      "sha256": "0e57569298968946eba0240e2e923088f4cbd549e76024c0416da920ecb003bc"
+    },
+    {
+      "file": "cave_warm_0c032503_b55d84.mp3",
+      "channels": 2,
+      "frames": 768000,
+      "gainDb": 12.11,
+      "sha256": "bbe30a5d6710d8973dac64c26bf95549f44c4d2a0e88c58aa393a557d9590821"
+    },
+    {
+      "file": "charge_1_654feda2_e58eed.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_2_654feda2_e1295b.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_3_654feda2_2a7057.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_4_654feda2_65a99b.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_5_654feda2_24ee4c.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_6_654feda2_303cbe.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_7_654feda2_3e14b4.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_8_654feda2_327d90.mp3",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 8.66,
+      "sha256": "a8e4ae4722981733a7e8093a371f3bdaa7f070e5b10cd7f91c30d27c2f707b0a"
+    },
+    {
+      "file": "charge_reset_8c00a72d_c91e13.mp3",
+      "channels": 1,
+      "frames": 120000,
+      "gainDb": 4.99,
+      "sha256": "cfbdd311a9d9047c6c21477f8e8d5c2d62c4ab801ffe63f3e0d7eeec1ca0d2c1"
+    },
+    {
+      "file": "climb_grab_8473dffe_4fd935.mp3",
+      "channels": 1,
+      "frames": 32652,
+      "gainDb": 5.94,
+      "sha256": "7a4fcb0c9ec3ceb9370f3639ce4576c77f93574422d594311995cc997c7e8200"
+    },
+    {
+      "file": "climbing_fc2d82.wav",
+      "channels": 1,
+      "frames": 138653,
+      "gainDb": 2.01,
+      "sha256": "792205be80458dbdc0e92dadc8c766e55c0deae61d5df3d1ec5447547b7acd94"
+    },
+    {
+      "file": "climbing_fc2d82.wav",
+      "channels": 2,
+      "frames": 138653,
+      "gainDb": 0.09,
+      "sha256": "c9733c05f3ff590bac46199ed2f379f39fa4538957891772431f8e53d23faed3"
+    },
+    {
+      "file": "drone_air_b38ddca3_0655e1.mp3",
+      "channels": 2,
+      "frames": 1152000,
+      "gainDb": 12.86,
+      "sha256": "49002c3b092b023a59cd5ed4cea66b888adac3ce5cf8267c56bdbfe0dbbb304d"
+    },
+    {
+      "file": "drone_bloom_5fbaf26d_81e90f.mp3",
+      "channels": 2,
+      "frames": 1152000,
+      "gainDb": 17.4,
+      "sha256": "385d3f9c371ae1c2afeecb57f712048634bae7f0837768f93a95853188b6a50a"
+    },
+    {
+      "file": "drone_warm_24c46e4f_9bbdd4.mp3",
+      "channels": 2,
+      "frames": 960000,
+      "gainDb": 10.56,
+      "sha256": "c6bfc1fb38279241a0af20590038699243d8337d16394683c31cd60879d0ecef"
+    },
+    {
+      "file": "footsteps_e9b64e.wav",
+      "channels": 1,
+      "frames": 186009,
+      "gainDb": 2.01,
+      "sha256": "16987f7ae810cdbcea1ecc8bdb1e966f10daf0ae21f0b45558e667a552cdb0dd"
+    },
+    {
+      "file": "footsteps_e9b64e.wav",
+      "channels": 2,
+      "frames": 186009,
+      "gainDb": 2.01,
+      "sha256": "79182054ed478cf5774aba4f4f05db9292c82c588ab5f15628f1a5e4c992aa46"
+    },
+    {
+      "file": "forrest_ambient_30e427.wav",
+      "channels": 2,
+      "frames": 1644986,
+      "gainDb": -9.68,
+      "sha256": "4fc86661b8c5fd47aa0eb3163f88c949c9586fab739c5d62eb400cdf06c6936b"
+    },
+    {
+      "file": "glide_d9ed1c.wav",
+      "channels": 1,
+      "frames": 475889,
+      "gainDb": -1.93,
+      "sha256": "466d8ee532737d233580e58c8a60c96d748543c90db44e8f557ac48b3646d325"
+    },
+    {
+      "file": "glide_d9ed1c.wav",
+      "channels": 2,
+      "frames": 475889,
+      "gainDb": -4.94,
+      "sha256": "2fe3fa3a72236558e59217a5039f155293c96830aeeb5711dc38adbeb2c0c941"
+    },
+    {
+      "file": "hurt_1_644c86.wav",
+      "channels": 1,
+      "frames": 73982,
+      "gainDb": -0.19,
+      "sha256": "5ededaca2b23b70e0b3024320d9b8022ea115d2144c5d60bf560e59f34c256a1"
+    },
+    {
+      "file": "hurt_2_bb68f0.wav",
+      "channels": 1,
+      "frames": 47804,
+      "gainDb": -1.66,
+      "sha256": "ef3f2591dfe40cb0c93f330a1ad6d13e9292123c0ed03de3c94ebbe0aaca80da"
+    },
+    {
+      "file": "hurt_3_679c88.wav",
+      "channels": 1,
+      "frames": 69996,
+      "gainDb": -2.18,
+      "sha256": "8bcac0ebf4a1e9a52c7103a80d05195281e4a427be706e37dc50a9014759eac8"
+    },
+    {
+      "file": "hurt_4_af9d56.wav",
+      "channels": 1,
+      "frames": 66005,
+      "gainDb": -2.92,
+      "sha256": "54f02c4738d0a8d1faf95f371c044357b23f87f020bd27a6d45d7fe0c7e43773"
+    },
+    {
+      "file": "hurt_5_4cf08b.wav",
+      "channels": 1,
+      "frames": 91664,
+      "gainDb": 2.75,
+      "sha256": "95865e08febc634aa62d813129a33d0ca5559c86bb9f4768731352ecdff6e3e0"
+    },
+    {
+      "file": "in_a28706.wav",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 0.29,
+      "sha256": "0c205f1dfb9623ea72b6876227350a78fee65a080e791c1805a6f43145dfa0aa"
+    },
+    {
+      "file": "jump_1_c490d7.wav",
+      "channels": 1,
+      "frames": 27168,
+      "gainDb": -4.8,
+      "sha256": "d261f1d1d1862a8591dc4d4e4dbc40df3ba14b0346dc2ea50490f41ffe7a44c6"
+    },
+    {
+      "file": "jump_2_566e41.wav",
+      "channels": 1,
+      "frames": 25695,
+      "gainDb": -5.65,
+      "sha256": "1af328e92bb5b23bad76f043ae2621d03714300ccbfa8854e2ddddba7880a7c9"
+    },
+    {
+      "file": "jump_3_f4454f.wav",
+      "channels": 1,
+      "frames": 17532,
+      "gainDb": -6.59,
+      "sha256": "71396f560f29407109895fccfe811a22577cda67ea2fadc4b8f25f558ec3afce"
+    },
+    {
+      "file": "jump_4_82ee2f.wav",
+      "channels": 1,
+      "frames": 24474,
+      "gainDb": -10.44,
+      "sha256": "67a36a1fe19472b8ff1529dc3863b6e4e79e3d1f849233347a8cf81f6afecf44"
+    },
+    {
+      "file": "jump_5_05eb5e.wav",
+      "channels": 1,
+      "frames": 29961,
+      "gainDb": -5.58,
+      "sha256": "1c0dc7f201ad0b161d08b0db26e32286a22c35bbebb0b9812963cb600b764941"
+    },
+    {
+      "file": "land_grass_89e0668b_8e9335.mp3",
+      "channels": 1,
+      "frames": 29376,
+      "gainDb": 4.66,
+      "sha256": "a2eea8f868b49c27575635dd3f0293e01e784ca690e7d9785ed62d40aa3ec1e5"
+    },
+    {
+      "file": "land_grass_89e0668b_v2_796635.mp3",
+      "channels": 1,
+      "frames": 28176,
+      "gainDb": 2.91,
+      "sha256": "a5036c9a0c5672933accd4acf8e0af5630badd153de1aa869bfc3cad13d7f4bc"
+    },
+    {
+      "file": "land_grass_89e0668b_v3_e209fa.mp3",
+      "channels": 1,
+      "frames": 47808,
+      "gainDb": 4.82,
+      "sha256": "ae628a35aba4e4e9e9202e39b13663808558aa4c1b19d40dfbe8be91ad7d1259"
+    },
+    {
+      "file": "letgo_1_8c18a6.wav",
+      "channels": 1,
+      "frames": 10220,
+      "gainDb": 5.63,
+      "sha256": "7aacd25e091fc49a5dcc994efc12610853e185ebd9f393c20d5ff154290ad43c"
+    },
+    {
+      "file": "letgo_2_7088fd.wav",
+      "channels": 1,
+      "frames": 3997,
+      "gainDb": -3.56,
+      "sha256": "554fd6bdae29c1d77cb8a722d3ab7ab6d3fefcc527c2c8ca64b74c1f6679e452"
+    },
+    {
+      "file": "letgo_3_24c02c.wav",
+      "channels": 1,
+      "frames": 4380,
+      "gainDb": 0.62,
+      "sha256": "c19e03d695ad26f423a090342d36e261e141de23e866e7ac46a45676a2fb4407"
+    },
+    {
+      "file": "letgo_4_ccc246.wav",
+      "channels": 1,
+      "frames": 8207,
+      "gainDb": -1.82,
+      "sha256": "a3bbf047546741ef08789198c945ff52d6efd81944d4354220ed53dd36301f05"
+    },
+    {
+      "file": "letgo_5_66e1da.wav",
+      "channels": 1,
+      "frames": 5618,
+      "gainDb": -1.81,
+      "sha256": "5e985b8de78a68132197d28d0401cab4addf7a6b0f1971ffe65b925865fafbf0"
+    },
+    {
+      "file": "note_2f0e14.mp3",
+      "channels": 1,
+      "frames": 71879,
+      "gainDb": 0.44,
+      "sha256": "b903f22057b2066fce35b1743f75f79615b3106a1e6e7e111f806299ec58ff45"
+    },
+    {
+      "file": "notready_34af3f.mp3",
+      "channels": 1,
+      "frames": 48902,
+      "gainDb": -1.19,
+      "sha256": "25a15e5245070b31844fe0e5157a9c4d9cdeb5d18f3b2f04b8c6ff2bfbae173b"
+    },
+    {
+      "file": "out_c40aa1.wav",
+      "channels": 1,
+      "frames": 96000,
+      "gainDb": 1.04,
+      "sha256": "3955816f0aa965b2a9eeb57139daf58a90a0a0a406cc9a5c22d07b2ccad6f34b"
+    },
+    {
+      "file": "play_button_a6466e.wav",
+      "channels": 1,
+      "frames": 105740,
+      "gainDb": -2.02,
+      "sha256": "d7beea4908ccd19c1d493bc3bb182c1d5d77875da9774cc2a112fe3e1f715331"
+    },
+    {
+      "file": "sfx_bubble_01_39ce6d.wav",
+      "channels": 1,
+      "frames": 19643,
+      "gainDb": 15.38,
+      "sha256": "4ed9b7d7749b14f51fde62b49d6667273766dcf251450733afc8416946c32789"
+    },
+    {
+      "file": "sfx_bubble_02_2716d8.wav",
+      "channels": 1,
+      "frames": 18866,
+      "gainDb": 10.5,
+      "sha256": "e5bcec154a718606579163e2f1645e3f024082f13bd8f1e87abbd14e48b31ce2"
+    },
+    {
+      "file": "sfx_bubble_03_efb061.wav",
+      "channels": 1,
+      "frames": 17993,
+      "gainDb": 17.28,
+      "sha256": "4cff3a153542573008ab8ef86724f3498bf93fda05f8593557804b7b35f7d828"
+    },
+    {
+      "file": "sfx_whoosh_14_905e73.wav",
+      "channels": 1,
+      "frames": 28306,
+      "gainDb": -2.44,
+      "sha256": "02f393dc13515a9e0adf1d08492269fb08629fc0a2e9e4e09b439a340918db79"
+    },
+    {
+      "file": "skill_absorb_24c16587_a8c121.mp3",
+      "channels": 1,
+      "frames": 192000,
+      "gainDb": 12.47,
+      "sha256": "e2e56cc0222f49dbc19866d8f47a72d50e7fb80f18cca50a4e601ed5c9587c29"
+    },
+    {
+      "file": "snake_attack_18f7c1.wav",
+      "channels": 1,
+      "frames": 57693,
+      "gainDb": 0.48,
+      "sha256": "e8dd0f0d793e7a7b616b6c83c3266f224afa6912e300910bb8bac6d2a6de945d"
+    },
+    {
+      "file": "snake_movement_9da288.wav",
+      "channels": 1,
+      "frames": 153630,
+      "gainDb": -6.04,
+      "sha256": "7b97dc83c6ddab68122ee6efd7ca472750d7afcd387edb0a0b19b926fe0ddb62"
+    },
+    {
+      "file": "snake_movement_9da288.wav",
+      "channels": 2,
+      "frames": 153630,
+      "gainDb": -9.05,
+      "sha256": "f5ef4f93b6ec36469cdde921b6e15da46f1d28cd70768176a20f899547e7aaee"
+    },
+    {
+      "file": "step_grass_a_458edd9f_bc132f.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 5.44,
+      "sha256": "32a5788114f891864da53874f0c8e603ac7ba9db63ae412d0c2fbb5c37c56dd0"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v2_3cc51e.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 8.15,
+      "sha256": "17e3bc82ce4b5aecf1bf27cd0e31ea4b2109420b9012fd3e619614b79268178a"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v3_1ceb09.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 15.03,
+      "sha256": "e927bb319f99d771a281e9231e783fa8f94e3340e89bb78bb9c3ec2adb746553"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v4_c623a3.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 10.94,
+      "sha256": "cc0c52b1122021b3b3ec671553cdead1847bba94fccb6a9f8bb4cbf8ca00c873"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v5_be0af8.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 9.23,
+      "sha256": "b7c2ff0eb20ec4ee94bf3cc83294d2091da5380ceeccf7139d8f5125abc8f46b"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v6_51132f.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "b1d9c6c2012dffb73ae0e96e0e4a0c868e3fe1141b07ac41fc9b8079ac6a4d48"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v7_a45366.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "a249557b874896cfea3163638ecc5d4d0a5e0877b81de8d77e664e9bc4b82563"
+    },
+    {
+      "file": "step_grass_a_458edd9f_v8_ac65af.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "ab1de5a1bdfd7c70d8883db04820661b156431efea8080bfb6b868f34322481f"
+    },
+    {
+      "file": "step_grass_b_458edd9f_392af0.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 5.44,
+      "sha256": "32a5788114f891864da53874f0c8e603ac7ba9db63ae412d0c2fbb5c37c56dd0"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v2_5726f8.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 8.15,
+      "sha256": "17e3bc82ce4b5aecf1bf27cd0e31ea4b2109420b9012fd3e619614b79268178a"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v3_ca57d8.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 15.03,
+      "sha256": "e927bb319f99d771a281e9231e783fa8f94e3340e89bb78bb9c3ec2adb746553"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v4_39bb53.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 10.94,
+      "sha256": "cc0c52b1122021b3b3ec671553cdead1847bba94fccb6a9f8bb4cbf8ca00c873"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v5_f1cd87.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 9.23,
+      "sha256": "b7c2ff0eb20ec4ee94bf3cc83294d2091da5380ceeccf7139d8f5125abc8f46b"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v6_f0befc.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "b1d9c6c2012dffb73ae0e96e0e4a0c868e3fe1141b07ac41fc9b8079ac6a4d48"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v7_45f35d.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "a249557b874896cfea3163638ecc5d4d0a5e0877b81de8d77e664e9bc4b82563"
+    },
+    {
+      "file": "step_grass_b_458edd9f_v8_3713d7.mp3",
+      "channels": 1,
+      "frames": 71040,
+      "gainDb": 24,
+      "sha256": "ab1de5a1bdfd7c70d8883db04820661b156431efea8080bfb6b868f34322481f"
+    },
+    {
+      "file": "upgrade_bar_gold_1a760008_8ede4a.mp3",
+      "channels": 1,
+      "frames": 144000,
+      "gainDb": 9.13,
+      "sha256": "d06c8c6a6ec1f5d5aaea59f4f24421a7e71aa370ad8765eb1c01428ce78fc2cd"
+    },
+    {
+      "file": "upgrade_chosen_e812e2c0_2d7a6e.mp3",
+      "channels": 1,
+      "frames": 168000,
+      "gainDb": 9.55,
+      "sha256": "6f9f215c6debb724787acd8d8cac21dd5cd2ad3a6768f3044b6d76bf778cac2c"
+    },
+    {
+      "file": "upgrade_glow_e2851383_028ee4.mp3",
+      "channels": 1,
+      "frames": 240000,
+      "gainDb": 16.75,
+      "sha256": "a1abd67825fa2e2342bfdd8095a027e8ecc42e2f5ec2f633abcdd0aa97d380bf"
+    },
+    {
+      "file": "upgrade_orb_5703815d_cd231d.mp3",
+      "channels": 1,
+      "frames": 168000,
+      "gainDb": 13.71,
+      "sha256": "05d606d6c309171aecb5a3964caf7c31afddb071bec45d0b431be5700b1cf229"
+    },
+    {
+      "file": "win_1_2c2bba.wav",
+      "channels": 1,
+      "frames": 281582,
+      "gainDb": -0.53,
+      "sha256": "524e2ced5cb5d5076e94401d44ee6f8e5a7100d92840250c6fcd750752a1aeed"
+    },
+    {
+      "file": "win_2_2d0362.wav",
+      "channels": 1,
+      "frames": 382947,
+      "gainDb": 2.37,
+      "sha256": "64fdb8c17a6f6f5da29e7f2063e34c3bc86b19bb03c5ab86484d4c31eca9162b"
+    },
+    {
+      "file": "win_3_012d19.wav",
+      "channels": 1,
+      "frames": 313397,
+      "gainDb": 1.28,
+      "sha256": "e4d04fbd1211883da7ea0e99e3a1f0b6ede6835f24905081dc2e0669dc002f2a"
+    }
+  ],
+  "notRendered": [
+    "Per-voice DSP (reverb, delay, filter, distortion, EQ): add the engine's own effects where they matter.",
+    "Walls worked out from room geometry (a voice in another room heard through its wall): only the occlusion a voice states or binds to a signal is rendered, and every room's reverb is heard wherever the listener stands.",
+    "Event voices overlap: a new fire does not cut the previous one."
+  ]
+}

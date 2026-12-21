@@ -1,7 +1,13 @@
+using System.Threading;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
-using System.Collections;
 
-public class AudioPlayer : MonoBehaviour
+/// <summary>
+/// Plays one clip, or one of a random set, through Satie. A looping clip is a loop that
+/// is always running in Satie; this turns its volume up, down and off.
+/// </summary>
+
+public class SatiePlayer : MonoBehaviour
 {
     [Header("Audio Settings")]
     public AudioClip audioClip;
@@ -40,7 +46,11 @@ public class AudioPlayer : MonoBehaviour
 
     public bool playOnEnable = false;
 
-    AudioSource currentSource;
+    // The loop this player has running in Satie, and the volume and pitch it is at.
+    AudioClip loopClip;
+    float loopVolume;
+    float loopPitch = 1f;
+    CancellationTokenSource running;
     float nextPlayableTime = 0f;
 
     public enum FadeCurve { Linear, Smooth, Smoother, Exponential, Logarithmic }
@@ -50,18 +60,13 @@ public class AudioPlayer : MonoBehaviour
         float now = ignoreTimeScale ? Time.unscaledTime : Time.time;
         if (cooldown && now < nextPlayableTime) return;
         nextPlayableTime = now + cooldownSeconds;
-        StartCoroutine(PlayAudio());
+        PlayAudio(destroyCancellationToken).Forget();
     }
 
     public void FadeOut(float seconds = 1f)
     {
-        if (currentSource == null) return;
-        StopAllCoroutines();
-        StartCoroutine(FadeRoutine(currentSource, currentSource.volume, 0f, seconds, fadeOutCurve, () =>
-        {
-            currentSource.Stop();
-            currentSource.volume = 0f;
-        }));
+        if (loopClip == null) return;
+        FadeTo(0f, seconds, fadeOutCurve, Restart()).Forget();
     }
 
     void OnEnable()
@@ -69,19 +74,23 @@ public class AudioPlayer : MonoBehaviour
         if (playOnEnable) Play();
     }
 
-    IEnumerator PlayAudio()
+    void OnDisable()
+    {
+        running?.Cancel();
+        SetLoopVolume(0f);
+        loopClip = null;
+    }
+
+    async UniTaskVoid PlayAudio(CancellationToken destroyed)
     {
         if (audioClip == null && (randomClips == null || randomClips.Length == 0))
         {
-            Debug.LogError("AudioPlayer: No audio clip assigned.");
-            yield break;
+            Debug.LogError("SatiePlayer: No audio clip assigned.");
+            return;
         }
 
         if (playWithDelay && delaySeconds > 0f)
-        {
-            if (ignoreTimeScale) yield return new WaitForSecondsRealtime(delaySeconds);
-            else yield return new WaitForSeconds(delaySeconds);
-        }
+            await UniTask.Delay(System.TimeSpan.FromSeconds(delaySeconds), ignoreTimeScale, PlayerLoopTiming.Update, destroyed);
 
         float chosenVol = randomise ? Random.Range(volumeRange.x, volumeRange.y) : volume;
         float chosenPitch = randomise ? Random.Range(pitchRange.x, pitchRange.y) : pitch;
@@ -90,43 +99,54 @@ public class AudioPlayer : MonoBehaviour
             ? randomClips[Random.Range(0, randomClips.Length)]
             : audioClip;
 
-        if (currentSource == null) currentSource = gameObject.AddComponent<AudioSource>();
+        // A one-shot is fired and left to finish. Satie has no pitch or fade for a single fire.
+        if (!loop)
+        {
+            SatieAudio.PlayOnce(clip, chosenVol);
+            return;
+        }
 
-        currentSource.clip = clip;
-        currentSource.playOnAwake = false;
-        currentSource.spatialBlend = spatialBlend ? 1f : 0f;
-        currentSource.loop = loop;
-        currentSource.pitch = chosenPitch;
-        currentSource.volume = (fadeIn && fadeInSeconds > 0f) ? 0f : chosenVol;
+        CancellationToken ct = Restart();
+        if (loopClip != clip) SetLoopVolume(0f);
+        loopClip = clip;
+        loopPitch = chosenPitch;
 
-        currentSource.Play();
-
-        if (fadeIn && fadeInSeconds > 0f) yield return FadeRoutine(currentSource, 0f, chosenVol, fadeInSeconds, fadeInCurve);
-
-        if (!loop && clip != null) StartCoroutine(StopAfterPlay(clip.length));
+        if (fadeIn && fadeInSeconds > 0f)
+        {
+            SetLoopVolume(0f);
+            await FadeTo(chosenVol, fadeInSeconds, fadeInCurve, ct);
+        }
+        else SetLoopVolume(chosenVol);
     }
 
-    IEnumerator FadeRoutine(AudioSource src, float from, float to, float seconds, FadeCurve curve, System.Action onDone = null)
+    async UniTask FadeTo(float to, float seconds, FadeCurve curve, CancellationToken ct)
     {
+        float from = loopVolume;
         float elapsed = 0f;
         while (elapsed < seconds)
         {
             elapsed += ignoreTimeScale ? Time.unscaledDeltaTime : Time.deltaTime;
             float t = Mathf.Clamp01(elapsed / seconds);
-            src.volume = Mathf.Lerp(from, to, ApplyCurve(t, curve));
-            yield return null;
+            SetLoopVolume(Mathf.Lerp(from, to, ApplyCurve(t, curve)));
+            await UniTask.Yield(PlayerLoopTiming.Update, ct);
         }
 
-        if (src != null) src.volume = to;
-        onDone?.Invoke();
+        SetLoopVolume(to);
     }
 
-    IEnumerator StopAfterPlay(float clipLen)
+    void SetLoopVolume(float value)
     {
-        if (ignoreTimeScale) yield return new WaitForSecondsRealtime(clipLen + 0.1f);
-        else yield return new WaitForSeconds(clipLen + 0.1f);
+        loopVolume = value;
+        if (loopClip != null) SatieAudio.SetLoop(loopClip, value, loopPitch);
+    }
 
-        if (currentSource != null) currentSource.Stop();
+    // Cancels whatever fade is in flight and hands back a token for the next one.
+    CancellationToken Restart()
+    {
+        running?.Cancel();
+        running?.Dispose();
+        running = CancellationTokenSource.CreateLinkedTokenSource(destroyCancellationToken);
+        return running.Token;
     }
 
     static float ApplyCurve(float x, FadeCurve curve)

@@ -1,0 +1,809 @@
+{
+ "version": "satie.scene/v1",
+ "scene": {
+  "engine": "unity",
+  "listener": "third_person",
+  "events": [
+   {
+    "name": "ability_reveal",
+    "description": "Satie/music/ability_reveal__7e64606b_1.mp3"
+   },
+   {
+    "name": "cave_ability_reveal",
+    "description": "Satie/music/ability_reveal__7e64606b_1.mp3"
+   },
+   {
+    "name": "ability_unlocked",
+    "description": "Satie/music/ability_unlocked__3836e4a9_1.mp3"
+   },
+   {
+    "name": "cave_ability_unlocked",
+    "description": "Satie/music/ability_unlocked__3836e4a9_1.mp3"
+   },
+   {
+    "name": "acorn_1",
+    "description": "Assets/Sounds/SFX/Acorn/Acorn 1.wav"
+   },
+   {
+    "name": "cave_acorn_1",
+    "description": "Assets/Sounds/SFX/Acorn/Acorn 1.wav"
+   },
+   {
+    "name": "acorn_2",
+    "description": "Assets/Sounds/SFX/Acorn/Acorn 2.wav"
+   },
+   {
+    "name": "cave_acorn_2",
+    "description": "Assets/Sounds/SFX/Acorn/Acorn 2.wav"
+   },
+   {
+    "name": "acorn_melody_1",
+    "description": "Satie/music/acorn_melody_1__ac275eb4_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_1",
+    "description": "Satie/music/acorn_melody_1__ac275eb4_1.mp3"
+   },
+   {
+    "name": "acorn_melody_2",
+    "description": "Satie/music/acorn_melody_2__59a69382_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_2",
+    "description": "Satie/music/acorn_melody_2__59a69382_1.mp3"
+   },
+   {
+    "name": "acorn_melody_3",
+    "description": "Satie/music/acorn_melody_3__8d50df4d_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_3",
+    "description": "Satie/music/acorn_melody_3__8d50df4d_1.mp3"
+   },
+   {
+    "name": "acorn_melody_4",
+    "description": "Satie/music/acorn_melody_4__d9ab523c_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_4",
+    "description": "Satie/music/acorn_melody_4__d9ab523c_1.mp3"
+   },
+   {
+    "name": "acorn_melody_5",
+    "description": "Satie/music/acorn_melody_5__ce224a0a_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_5",
+    "description": "Satie/music/acorn_melody_5__ce224a0a_1.mp3"
+   },
+   {
+    "name": "acorn_melody_6",
+    "description": "Satie/music/acorn_melody_6__7c012748_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_6",
+    "description": "Satie/music/acorn_melody_6__7c012748_1.mp3"
+   },
+   {
+    "name": "acorn_melody_7",
+    "description": "Satie/music/acorn_melody_7__bf3047d2_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_7",
+    "description": "Satie/music/acorn_melody_7__bf3047d2_1.mp3"
+   },
+   {
+    "name": "acorn_melody_8",
+    "description": "Satie/music/acorn_melody_8__43b28e87_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_8",
+    "description": "Satie/music/acorn_melody_8__43b28e87_1.mp3"
+   },
+   {
+    "name": "acorn_melody_9",
+    "description": "Satie/music/acorn_melody_9__966eea39_1.mp3"
+   },
+   {
+    "name": "cave_acorn_melody_9",
+    "description": "Satie/music/acorn_melody_9__966eea39_1.mp3"
+   },
+   {
+    "name": "boing_1",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_1.wav"
+   },
+   {
+    "name": "cave_boing_1",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_1.wav"
+   },
+   {
+    "name": "boing_2",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_2.wav"
+   },
+   {
+    "name": "cave_boing_2",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_2.wav"
+   },
+   {
+    "name": "boing_3",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_3.wav"
+   },
+   {
+    "name": "cave_boing_3",
+    "description": "Assets/Sounds/SFX/Mushroom/Boing_3.wav"
+   },
+   {
+    "name": "bump_wood_hard",
+    "description": "Satie/music/bump_wood_hard__09b4a071_1.mp3"
+   },
+   {
+    "name": "cave_bump_wood_hard",
+    "description": "Satie/music/bump_wood_hard__09b4a071_1.mp3"
+   },
+   {
+    "name": "bump_wood_soft",
+    "description": "Satie/music/bump_wood_soft__5189e355_1.mp3"
+   },
+   {
+    "name": "cave_bump_wood_soft",
+    "description": "Satie/music/bump_wood_soft__5189e355_1.mp3"
+   },
+   {
+    "name": "charge_1",
+    "description": "Satie/music/charge_1__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_1",
+    "description": "Satie/music/charge_1__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_2",
+    "description": "Satie/music/charge_2__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_2",
+    "description": "Satie/music/charge_2__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_3",
+    "description": "Satie/music/charge_3__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_3",
+    "description": "Satie/music/charge_3__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_4",
+    "description": "Satie/music/charge_4__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_4",
+    "description": "Satie/music/charge_4__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_5",
+    "description": "Satie/music/charge_5__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_5",
+    "description": "Satie/music/charge_5__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_6",
+    "description": "Satie/music/charge_6__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_6",
+    "description": "Satie/music/charge_6__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_7",
+    "description": "Satie/music/charge_7__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_7",
+    "description": "Satie/music/charge_7__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_8",
+    "description": "Satie/music/charge_8__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "cave_charge_8",
+    "description": "Satie/music/charge_8__654feda2_1.fx.mp3"
+   },
+   {
+    "name": "charge_reset",
+    "description": "Satie/music/charge_reset__8c00a72d_1.mp3"
+   },
+   {
+    "name": "cave_charge_reset",
+    "description": "Satie/music/charge_reset__8c00a72d_1.mp3"
+   },
+   {
+    "name": "climb_grab",
+    "description": "Satie/music/climb_grab__8473dffe_1.mp3"
+   },
+   {
+    "name": "cave_climb_grab",
+    "description": "Satie/music/climb_grab__8473dffe_1.mp3"
+   },
+   {
+    "name": "climbing",
+    "description": "Assets/Sounds/SFX/Character/Climbing.wav"
+   },
+   {
+    "name": "cave_climbing",
+    "description": "Assets/Sounds/SFX/Character/Climbing.wav"
+   },
+   {
+    "name": "footsteps",
+    "description": "Assets/Sounds/SFX/Character/footsteps.wav"
+   },
+   {
+    "name": "cave_footsteps",
+    "description": "Assets/Sounds/SFX/Character/footsteps.wav"
+   },
+   {
+    "name": "glide",
+    "description": "Assets/Sounds/SFX/Character/Glide.wav"
+   },
+   {
+    "name": "cave_glide",
+    "description": "Assets/Sounds/SFX/Character/Glide.wav"
+   },
+   {
+    "name": "hurt_1",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_1.wav"
+   },
+   {
+    "name": "cave_hurt_1",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_1.wav"
+   },
+   {
+    "name": "hurt_2",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_2.wav"
+   },
+   {
+    "name": "cave_hurt_2",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_2.wav"
+   },
+   {
+    "name": "hurt_3",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_3.wav"
+   },
+   {
+    "name": "cave_hurt_3",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_3.wav"
+   },
+   {
+    "name": "hurt_4",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_4.wav"
+   },
+   {
+    "name": "cave_hurt_4",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_4.wav"
+   },
+   {
+    "name": "hurt_5",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_5.wav"
+   },
+   {
+    "name": "cave_hurt_5",
+    "description": "Assets/Sounds/SFX/Character/Hurt/Hurt_5.wav"
+   },
+   {
+    "name": "in",
+    "description": "Assets/Sounds/SFX/UI/In.wav"
+   },
+   {
+    "name": "cave_in",
+    "description": "Assets/Sounds/SFX/UI/In.wav"
+   },
+   {
+    "name": "jump_1",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_1.wav"
+   },
+   {
+    "name": "cave_jump_1",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_1.wav"
+   },
+   {
+    "name": "jump_2",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_2.wav"
+   },
+   {
+    "name": "cave_jump_2",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_2.wav"
+   },
+   {
+    "name": "jump_3",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_3.wav"
+   },
+   {
+    "name": "cave_jump_3",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_3.wav"
+   },
+   {
+    "name": "jump_4",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_4.wav"
+   },
+   {
+    "name": "cave_jump_4",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_4.wav"
+   },
+   {
+    "name": "jump_5",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_5.wav"
+   },
+   {
+    "name": "cave_jump_5",
+    "description": "Assets/Sounds/SFX/Character/Jump/Jump_5.wav"
+   },
+   {
+    "name": "land_grass",
+    "description": "Satie/music/land_grass__89e0668b_1.flac"
+   },
+   {
+    "name": "cave_land_grass",
+    "description": "Satie/music/land_grass__89e0668b_1.flac"
+   },
+   {
+    "name": "letgo_1",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_1.wav"
+   },
+   {
+    "name": "cave_letgo_1",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_1.wav"
+   },
+   {
+    "name": "letgo_2",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_2.wav"
+   },
+   {
+    "name": "cave_letgo_2",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_2.wav"
+   },
+   {
+    "name": "letgo_3",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_3.wav"
+   },
+   {
+    "name": "cave_letgo_3",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_3.wav"
+   },
+   {
+    "name": "letgo_4",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_4.wav"
+   },
+   {
+    "name": "cave_letgo_4",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_4.wav"
+   },
+   {
+    "name": "letgo_5",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_5.wav"
+   },
+   {
+    "name": "cave_letgo_5",
+    "description": "Assets/Sounds/SFX/Character/LetGo/LetGo_5.wav"
+   },
+   {
+    "name": "note",
+    "description": "Assets/Sounds/SFX/Totem/Note.mp3"
+   },
+   {
+    "name": "cave_note",
+    "description": "Assets/Sounds/SFX/Totem/Note.mp3"
+   },
+   {
+    "name": "notready",
+    "description": "Assets/Sounds/SFX/Totem/NotReady.mp3"
+   },
+   {
+    "name": "cave_notready",
+    "description": "Assets/Sounds/SFX/Totem/NotReady.mp3"
+   },
+   {
+    "name": "out",
+    "description": "Assets/Sounds/SFX/UI/Out.wav"
+   },
+   {
+    "name": "cave_out",
+    "description": "Assets/Sounds/SFX/UI/Out.wav"
+   },
+   {
+    "name": "play_button",
+    "description": "Assets/Sounds/SFX/UI/Play_Button.wav"
+   },
+   {
+    "name": "cave_play_button",
+    "description": "Assets/Sounds/SFX/UI/Play_Button.wav"
+   },
+   {
+    "name": "sfx_bubble_01",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_01.wav"
+   },
+   {
+    "name": "cave_sfx_bubble_01",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_01.wav"
+   },
+   {
+    "name": "sfx_bubble_02",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_02.wav"
+   },
+   {
+    "name": "cave_sfx_bubble_02",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_02.wav"
+   },
+   {
+    "name": "sfx_bubble_03",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_03.wav"
+   },
+   {
+    "name": "cave_sfx_bubble_03",
+    "description": "Assets/Sounds/SFX/UI/SFX_Bubble_03.wav"
+   },
+   {
+    "name": "sfx_whoosh_14",
+    "description": "Assets/Sounds/SFX/UI/SFX_Whoosh_14.wav"
+   },
+   {
+    "name": "cave_sfx_whoosh_14",
+    "description": "Assets/Sounds/SFX/UI/SFX_Whoosh_14.wav"
+   },
+   {
+    "name": "skill_absorb",
+    "description": "Satie/music/skill_absorb__24c16587_1.mp3"
+   },
+   {
+    "name": "cave_skill_absorb",
+    "description": "Satie/music/skill_absorb__24c16587_1.mp3"
+   },
+   {
+    "name": "snake_attack",
+    "description": "Assets/Sounds/SFX/Snake/Snake_Attack.wav"
+   },
+   {
+    "name": "cave_snake_attack",
+    "description": "Assets/Sounds/SFX/Snake/Snake_Attack.wav"
+   },
+   {
+    "name": "snake_movement",
+    "description": "Assets/Sounds/SFX/Snake/Snake_Movement.wav"
+   },
+   {
+    "name": "cave_snake_movement",
+    "description": "Assets/Sounds/SFX/Snake/Snake_Movement.wav"
+   },
+   {
+    "name": "step_grass_a",
+    "description": "Satie/music/step_grass_a__458edd9f_1.fx.mp3"
+   },
+   {
+    "name": "cave_step_grass_a",
+    "description": "Satie/music/step_grass_a__458edd9f_1.fx.mp3"
+   },
+   {
+    "name": "step_grass_b",
+    "description": "Satie/music/step_grass_b__458edd9f_1.fx.mp3"
+   },
+   {
+    "name": "cave_step_grass_b",
+    "description": "Satie/music/step_grass_b__458edd9f_1.fx.mp3"
+   },
+   {
+    "name": "upgrade_bar_gold",
+    "description": "Satie/music/upgrade_bar_gold__1a760008_1.mp3"
+   },
+   {
+    "name": "cave_upgrade_bar_gold",
+    "description": "Satie/music/upgrade_bar_gold__1a760008_1.mp3"
+   },
+   {
+    "name": "upgrade_chosen",
+    "description": "Satie/music/upgrade_chosen__e812e2c0_1.mp3"
+   },
+   {
+    "name": "cave_upgrade_chosen",
+    "description": "Satie/music/upgrade_chosen__e812e2c0_1.mp3"
+   },
+   {
+    "name": "upgrade_glow",
+    "description": "Satie/music/upgrade_glow__e2851383_1.mp3"
+   },
+   {
+    "name": "cave_upgrade_glow",
+    "description": "Satie/music/upgrade_glow__e2851383_1.mp3"
+   },
+   {
+    "name": "upgrade_orb",
+    "description": "Satie/music/upgrade_orb__5703815d_1.mp3"
+   },
+   {
+    "name": "cave_upgrade_orb",
+    "description": "Satie/music/upgrade_orb__5703815d_1.mp3"
+   },
+   {
+    "name": "win_1",
+    "description": "Assets/Sounds/SFX/Totem/Win_1.wav"
+   },
+   {
+    "name": "cave_win_1",
+    "description": "Assets/Sounds/SFX/Totem/Win_1.wav"
+   },
+   {
+    "name": "win_2",
+    "description": "Assets/Sounds/SFX/Totem/Win_2.wav"
+   },
+   {
+    "name": "cave_win_2",
+    "description": "Assets/Sounds/SFX/Totem/Win_2.wav"
+   },
+   {
+    "name": "win_3",
+    "description": "Assets/Sounds/SFX/Totem/Win_3.wav"
+   },
+   {
+    "name": "cave_win_3",
+    "description": "Assets/Sounds/SFX/Totem/Win_3.wav"
+   }
+  ],
+  "signals": [
+   {
+    "name": "c_drone_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "c_drone_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_air_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_air_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_bloom_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_bloom_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_drone_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_drone_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_forrest_ambient_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_forrest_ambient_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_warm_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_warm_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "climbing_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "climbing_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_climbing_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_climbing_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "drone_air_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "drone_air_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "drone_bloom_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "drone_bloom_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "drone_warm_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "drone_warm_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "footsteps_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "footsteps_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_footsteps_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_footsteps_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "forrest_ambient_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "forrest_ambient_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "glide_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "glide_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_glide_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_glide_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "snake_movement_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "snake_movement_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_snake_movement_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_snake_movement_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   }
+  ],
+  "states": [],
+  "objects": []
+ }
+}

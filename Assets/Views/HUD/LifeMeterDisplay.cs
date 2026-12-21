@@ -16,7 +16,7 @@ public class LifeMeterDisplay : MonoBehaviour
     [Tooltip("Indexed by lives remaining: element 0 is the empty meter, the last is full.")]
     [SerializeField] private Sprite[] lifeIcons;
 
-    [SerializeField] private AudioPlayer lifeLostSfx;
+    [SerializeField] private SatiePlayer lifeLostSfx;
 
     private int displayedLives = -1;
     private bool subscribed;

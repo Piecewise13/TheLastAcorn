@@ -9,7 +9,7 @@ public sealed class ButtonHover : MonoBehaviour,
                                       IPointerEnterHandler,
                                       IPointerExitHandler
 {
-    [SerializeField] private AudioPlayer hoverSFX;
+    [SerializeField] private SatiePlayer hoverSFX;
 
     GrowAndShrink gs;
     Button btn;

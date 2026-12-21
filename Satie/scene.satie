@@ -1,0 +1,993 @@
+# The Last Acorn. Written by Satie/tools/make_scene.py: change that, not this.
+# No spl lines on purpose: every sound plays at its file level times the volume the game asks for.
+
+room cave
+    size 45 14 70
+    floor stone
+    walls stone
+    ceiling stone
+    rt60 3.4
+
+on ability_reveal ability_reveal__7e64606b
+    source_id ability_reveal
+    volume 0.3266
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_ability_reveal ability_reveal__7e64606b
+    source_id cave_ability_reveal
+    volume 0.3266
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on ability_unlocked ability_unlocked__3836e4a9
+    source_id ability_unlocked
+    volume 0.3195
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_ability_unlocked ability_unlocked__3836e4a9
+    source_id cave_ability_unlocked
+    volume 0.3195
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_1 acorn_1
+    source_id acorn_1
+    volume 0.4937
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_1 acorn_1
+    source_id cave_acorn_1
+    volume 0.4937
+    in cave
+    visual none
+
+on acorn_2 acorn_2
+    source_id acorn_2
+    volume 0.4281
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_2 acorn_2
+    source_id cave_acorn_2
+    volume 0.4281
+    in cave
+    visual none
+
+on acorn_melody_1 acorn_melody_1__ac275eb4
+    source_id acorn_melody_1
+    volume 0.2934
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_1 acorn_melody_1__ac275eb4
+    source_id cave_acorn_melody_1
+    volume 0.2934
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_2 acorn_melody_2__59a69382
+    source_id acorn_melody_2
+    volume 0.2985
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_2 acorn_melody_2__59a69382
+    source_id cave_acorn_melody_2
+    volume 0.2985
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_3 acorn_melody_3__8d50df4d
+    source_id acorn_melody_3
+    volume 0.3311
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_3 acorn_melody_3__8d50df4d
+    source_id cave_acorn_melody_3
+    volume 0.3311
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_4 acorn_melody_4__d9ab523c
+    source_id acorn_melody_4
+    volume 0.3273
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_4 acorn_melody_4__d9ab523c
+    source_id cave_acorn_melody_4
+    volume 0.3273
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_5 acorn_melody_5__ce224a0a
+    source_id acorn_melody_5
+    volume 0.3373
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_5 acorn_melody_5__ce224a0a
+    source_id cave_acorn_melody_5
+    volume 0.3373
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_6 acorn_melody_6__7c012748
+    source_id acorn_melody_6
+    volume 0.3463
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_6 acorn_melody_6__7c012748
+    source_id cave_acorn_melody_6
+    volume 0.3463
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_7 acorn_melody_7__bf3047d2
+    source_id acorn_melody_7
+    volume 0.3247
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_7 acorn_melody_3__8d50df4d
+    source_id cave_acorn_melody_7
+    volume 0.3311
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_8 acorn_melody_8__43b28e87
+    source_id acorn_melody_8
+    volume 0.321
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_8 acorn_melody_8__43b28e87
+    source_id cave_acorn_melody_8
+    volume 0.321
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on acorn_melody_9 acorn_melody_9__966eea39
+    source_id acorn_melody_9
+    volume 0.3115
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_acorn_melody_9 acorn_melody_9__966eea39
+    source_id cave_acorn_melody_9
+    volume 0.3115
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on boing_1 boing_1
+    source_id boing_1
+    volume 0.3377
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_boing_1 boing_1
+    source_id cave_boing_1
+    volume 0.3377
+    in cave
+    visual none
+
+on boing_2 boing_2
+    source_id boing_2
+    volume 0.4013
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_boing_2 boing_2
+    source_id cave_boing_2
+    volume 0.4013
+    in cave
+    visual none
+
+on boing_3 boing_3
+    source_id boing_3
+    volume 0.4335
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_boing_3 boing_3
+    source_id cave_boing_3
+    volume 0.4335
+    in cave
+    visual none
+
+on bump_wood_hard bump_wood_hard__09b4a071
+    source_id bump_wood_hard
+    volume 0.1614
+    variants 4
+    pitch 1.1
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_bump_wood_hard bump_wood_hard__09b4a071
+    source_id cave_bump_wood_hard
+    volume 0.1614
+    variants 4
+    pitch 1.1
+    in cave
+    visual none
+
+on bump_wood_soft bump_wood_soft__5189e355
+    source_id bump_wood_soft
+    volume 0.092
+    variants 4
+    pitch 1.2
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_bump_wood_soft bump_wood_soft__5189e355
+    source_id cave_bump_wood_soft
+    volume 0.092
+    variants 4
+    pitch 1.2
+    in cave
+    visual none
+
+loop c_drone__3c6df515
+    source_id c_drone_loop
+    volume follow c_drone_level 0to1 0to0.5748
+    pitch follow c_drone_pitch 0.25to4 0.25to4
+    visual none
+
+loop cave_air__b902cc32
+    source_id cave_air_loop
+    volume follow cave_air_level 0to1 0to0.0463
+    pitch follow cave_air_pitch 0.25to4 0.25to4
+    visual none
+
+loop cave_bloom__84131d6e
+    source_id cave_bloom_loop
+    volume follow cave_bloom_level 0to1 0to0.0566
+    pitch follow cave_bloom_pitch 0.25to4 0.25to4
+    visual none
+
+loop cave_drone__85c0a8a6
+    source_id cave_drone_loop
+    volume follow cave_drone_level 0to1 0to0.5821
+    pitch follow cave_drone_pitch 0.25to4 0.25to4
+    visual none
+
+loop cave_forrest_ambient__2742cdba
+    source_id cave_forrest_ambient_loop
+    volume follow cave_forrest_ambient_level 0to1 0to0.3802
+    pitch follow cave_forrest_ambient_pitch 0.25to4 0.25to4
+    reverb wet 0 size 0 damping 0
+    place 0 0 0
+    visual none
+
+loop cave_warm__0c032503
+    source_id cave_warm_loop
+    volume follow cave_warm_level 0to1 0to0.0518
+    pitch follow cave_warm_pitch 0.25to4 0.25to4
+    visual none
+
+on charge_1 charge_1__654feda2
+    source_id charge_1
+    volume 0.3565
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_1 charge_1__654feda2
+    source_id cave_charge_1
+    volume 0.3565
+    in cave
+    visual none
+
+on charge_2 charge_2__654feda2
+    source_id charge_2
+    volume 0.3565
+    pitch 1.1225
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_2 charge_2__654feda2
+    source_id cave_charge_2
+    volume 0.3565
+    pitch 1.1225
+    in cave
+    visual none
+
+on charge_3 charge_3__654feda2
+    source_id charge_3
+    volume 0.3565
+    pitch 1.1892
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_3 charge_3__654feda2
+    source_id cave_charge_3
+    volume 0.3565
+    pitch 1.1892
+    in cave
+    visual none
+
+on charge_4 charge_4__654feda2
+    source_id charge_4
+    volume 0.3565
+    pitch 1.3348
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_4 charge_4__654feda2
+    source_id cave_charge_4
+    volume 0.3565
+    pitch 1.3348
+    in cave
+    visual none
+
+on charge_5 charge_5__654feda2
+    source_id charge_5
+    volume 0.3565
+    pitch 1.4983
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_5 charge_5__654feda2
+    source_id cave_charge_5
+    volume 0.3565
+    pitch 1.4983
+    in cave
+    visual none
+
+on charge_6 charge_6__654feda2
+    source_id charge_6
+    volume 0.3565
+    pitch 1.5874
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_6 charge_6__654feda2
+    source_id cave_charge_6
+    volume 0.3565
+    pitch 1.5874
+    in cave
+    visual none
+
+on charge_7 charge_7__654feda2
+    source_id charge_7
+    volume 0.3565
+    pitch 1.7818
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_7 charge_7__654feda2
+    source_id cave_charge_7
+    volume 0.3565
+    pitch 1.7818
+    in cave
+    visual none
+
+on charge_8 charge_8__654feda2
+    source_id charge_8
+    volume 0.3565
+    pitch 2.0
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_8 charge_8__654feda2
+    source_id cave_charge_8
+    volume 0.3565
+    pitch 2.0
+    in cave
+    visual none
+
+on charge_reset charge_reset__8c00a72d
+    source_id charge_reset
+    volume 0.2035
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_charge_reset charge_reset__8c00a72d
+    source_id cave_charge_reset
+    volume 0.2035
+    in cave
+    visual none
+
+on climb_grab climb_grab__8473dffe
+    source_id climb_grab
+    volume 0.0597
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_climb_grab climb_grab__8473dffe
+    source_id cave_climb_grab
+    volume 0.0597
+    in cave
+    visual none
+
+on climbing climbing
+    source_id climbing
+    volume 0.3354
+    reverb wet 0 size 0 damping 0
+    visual none
+
+loop climbing
+    source_id climbing_loop
+    volume follow climbing_level 0to1 0to0.2958
+    pitch follow climbing_pitch 0.25to4 0.25to4
+    visual none
+
+on cave_climbing climbing
+    source_id cave_climbing
+    volume 0.3354
+    in cave
+    visual none
+
+loop climbing
+    source_id cave_climbing_loop
+    volume follow cave_climbing_level 0to1 0to0.3354
+    pitch follow cave_climbing_pitch 0.25to4 0.25to4
+    in cave
+    place 0 0 0
+    visual none
+
+loop drone_air__b38ddca3
+    source_id drone_air_loop
+    volume follow drone_air_level 0to1 0to0.0511
+    pitch follow drone_air_pitch 0.25to4 0.25to4
+    visual none
+
+loop drone_bloom__5fbaf26d
+    source_id drone_bloom_loop
+    volume follow drone_bloom_level 0to1 0to0.0566
+    pitch follow drone_bloom_pitch 0.25to4 0.25to4
+    visual none
+
+loop drone_warm__24c46e4f
+    source_id drone_warm_loop
+    volume follow drone_warm_level 0to1 0to0.0532
+    pitch follow drone_warm_pitch 0.25to4 0.25to4
+    visual none
+
+on footsteps footsteps
+    source_id footsteps
+    volume 0.3373
+    reverb wet 0 size 0 damping 0
+    visual none
+
+loop footsteps
+    source_id footsteps_loop
+    volume follow footsteps_level 0to1 0to0.2385
+    pitch follow footsteps_pitch 0.25to4 0.25to4
+    visual none
+
+on cave_footsteps footsteps
+    source_id cave_footsteps
+    volume 0.3373
+    in cave
+    visual none
+
+loop footsteps
+    source_id cave_footsteps_loop
+    volume follow cave_footsteps_level 0to1 0to0.3373
+    pitch follow cave_footsteps_pitch 0.25to4 0.25to4
+    in cave
+    place 0 0 0
+    visual none
+
+loop forrest_ambient
+    source_id forrest_ambient_loop
+    volume follow forrest_ambient_level 0to1 0to0.399
+    pitch follow forrest_ambient_pitch 0.25to4 0.25to4
+    visual none
+
+on glide glide
+    source_id glide
+    volume 0.5272
+    reverb wet 0 size 0 damping 0
+    visual none
+
+loop glide
+    source_id glide_loop
+    volume follow glide_level 0to1 0to0.5272
+    pitch follow glide_pitch 0.25to4 0.25to4
+    visual none
+
+on cave_glide glide
+    source_id cave_glide
+    volume 0.5272
+    in cave
+    visual none
+
+loop glide
+    source_id cave_glide_loop
+    volume follow cave_glide_level 0to1 0to0.5272
+    pitch follow cave_glide_pitch 0.25to4 0.25to4
+    in cave
+    place 0 0 0
+    visual none
+
+on hurt_1 hurt_1
+    source_id hurt_1
+    volume 0.433
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_hurt_1 hurt_1
+    source_id cave_hurt_1
+    volume 0.433
+    in cave
+    visual none
+
+on hurt_2 hurt_2
+    source_id hurt_2
+    volume 0.5164
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_hurt_2 hurt_2
+    source_id cave_hurt_2
+    volume 0.5164
+    in cave
+    visual none
+
+on hurt_3 hurt_3
+    source_id hurt_3
+    volume 0.5458
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_hurt_3 hurt_3
+    source_id cave_hurt_3
+    volume 0.5458
+    in cave
+    visual none
+
+on hurt_4 hurt_4
+    source_id hurt_4
+    volume 0.5922
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_hurt_4 hurt_4
+    source_id cave_hurt_4
+    volume 0.5922
+    in cave
+    visual none
+
+on hurt_5 hurt_5
+    source_id hurt_5
+    volume 0.3101
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_hurt_5 hurt_5
+    source_id cave_hurt_5
+    volume 0.3101
+    in cave
+    visual none
+
+on in in
+    source_id in
+    volume 0.4164
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_in in
+    source_id cave_in
+    volume 0.4164
+    in cave
+    visual none
+
+on jump_1 jump_1
+    source_id jump_1
+    volume 0.5236
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_jump_1 jump_1
+    source_id cave_jump_1
+    volume 0.5236
+    in cave
+    visual none
+
+on jump_2 jump_2
+    source_id jump_2
+    volume 0.5781
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_jump_2 jump_2
+    source_id cave_jump_2
+    volume 0.5781
+    in cave
+    visual none
+
+on jump_3 jump_3
+    source_id jump_3
+    volume 0.6442
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_jump_3 jump_3
+    source_id cave_jump_3
+    volume 0.6442
+    in cave
+    visual none
+
+on jump_4 jump_4
+    source_id jump_4
+    volume 1.0
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_jump_4 jump_4
+    source_id cave_jump_4
+    volume 1.0
+    in cave
+    visual none
+
+on jump_5 jump_5
+    source_id jump_5
+    volume 0.5695
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_jump_5 jump_5
+    source_id cave_jump_5
+    volume 0.5695
+    in cave
+    visual none
+
+on land_grass land_grass__89e0668b
+    source_id land_grass
+    volume 0.1762
+    variants 3
+    pitch 1.1
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_land_grass land_grass__89e0668b
+    source_id cave_land_grass
+    volume 0.1762
+    variants 3
+    pitch 1.1
+    in cave
+    visual none
+
+on letgo_1 letgo_1
+    source_id letgo_1
+    volume 0.156
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_letgo_1 letgo_1
+    source_id cave_letgo_1
+    volume 0.156
+    in cave
+    visual none
+
+on letgo_2 letgo_2
+    source_id letgo_2
+    volume 0.4446
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_letgo_2 letgo_2
+    source_id cave_letgo_2
+    volume 0.4446
+    in cave
+    visual none
+
+on letgo_3 letgo_3
+    source_id letgo_3
+    volume 0.2789
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_letgo_3 letgo_3
+    source_id cave_letgo_3
+    volume 0.2789
+    in cave
+    visual none
+
+on letgo_4 letgo_4
+    source_id letgo_4
+    volume 0.369
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_letgo_4 letgo_4
+    source_id cave_letgo_4
+    volume 0.369
+    in cave
+    visual none
+
+on letgo_5 letgo_5
+    source_id letgo_5
+    volume 0.3758
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_letgo_5 letgo_5
+    source_id cave_letgo_5
+    volume 0.3758
+    in cave
+    visual none
+
+on note note
+    source_id note
+    volume 0.4069
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_note note
+    source_id cave_note
+    volume 0.4069
+    in cave
+    visual none
+
+on notready notready
+    source_id notready
+    volume 0.4202
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_notready notready
+    source_id cave_notready
+    volume 0.4202
+    in cave
+    visual none
+
+on out out
+    source_id out
+    volume 0.3819
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_out out
+    source_id cave_out
+    volume 0.3819
+    in cave
+    visual none
+
+on play_button play_button
+    source_id play_button
+    volume 0.4078
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_play_button play_button
+    source_id cave_play_button
+    volume 0.4078
+    in cave
+    visual none
+
+on sfx_bubble_01 sfx_bubble_01
+    source_id sfx_bubble_01
+    volume 0.0514
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_sfx_bubble_01 sfx_bubble_01
+    source_id cave_sfx_bubble_01
+    volume 0.0514
+    in cave
+    visual none
+
+on sfx_bubble_02 sfx_bubble_02
+    source_id sfx_bubble_02
+    volume 0.0895
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_sfx_bubble_02 sfx_bubble_02
+    source_id cave_sfx_bubble_02
+    volume 0.0895
+    in cave
+    visual none
+
+on sfx_bubble_03 sfx_bubble_03
+    source_id sfx_bubble_03
+    volume 0.0414
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_sfx_bubble_03 sfx_bubble_03
+    source_id cave_sfx_bubble_03
+    volume 0.0414
+    in cave
+    visual none
+
+on sfx_whoosh_14 sfx_whoosh_14
+    source_id sfx_whoosh_14
+    volume 0.561
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_sfx_whoosh_14 sfx_whoosh_14
+    source_id cave_sfx_whoosh_14
+    volume 0.561
+    in cave
+    visual none
+
+on skill_absorb skill_absorb__24c16587
+    source_id skill_absorb
+    volume 0.2458
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_skill_absorb skill_absorb__24c16587
+    source_id cave_skill_absorb
+    volume 0.2458
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on snake_attack snake_attack
+    source_id snake_attack
+    volume 0.4013
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_snake_attack snake_attack
+    source_id cave_snake_attack
+    volume 0.4013
+    in cave
+    visual none
+
+on snake_movement snake_movement
+    source_id snake_movement
+    volume 0.8531
+    reverb wet 0 size 0 damping 0
+    visual none
+
+loop snake_movement
+    source_id snake_movement_loop
+    volume follow snake_movement_level 0to1 0to0.8531
+    pitch follow snake_movement_pitch 0.25to4 0.25to4
+    visual none
+
+on cave_snake_movement snake_movement
+    source_id cave_snake_movement
+    volume 0.8531
+    in cave
+    visual none
+
+loop snake_movement
+    source_id cave_snake_movement_loop
+    volume follow cave_snake_movement_level 0to1 0to0.8531
+    pitch follow cave_snake_movement_pitch 0.25to4 0.25to4
+    in cave
+    place 0 0 0
+    visual none
+
+on step_grass_a step_grass_a__458edd9f
+    source_id step_grass_a
+    volume 0.0475
+    variants 8
+    pitch 0.8
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_step_grass_a step_grass_a__458edd9f
+    source_id cave_step_grass_a
+    volume 0.0475
+    variants 8
+    pitch 0.8
+    in cave
+    visual none
+
+on step_grass_b step_grass_b__458edd9f
+    source_id step_grass_b
+    volume 0.0475
+    variants 8
+    pitch 0.95
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_step_grass_b step_grass_b__458edd9f
+    source_id cave_step_grass_b
+    volume 0.0475
+    variants 8
+    pitch 0.95
+    in cave
+    visual none
+
+on upgrade_bar_gold upgrade_bar_gold__1a760008
+    source_id upgrade_bar_gold
+    volume 0.1529
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_upgrade_bar_gold upgrade_bar_gold__1a760008
+    source_id cave_upgrade_bar_gold
+    volume 0.1529
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on upgrade_chosen upgrade_chosen__e812e2c0
+    source_id upgrade_chosen
+    volume 0.2541
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_upgrade_chosen upgrade_chosen__e812e2c0
+    source_id cave_upgrade_chosen
+    volume 0.2541
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on upgrade_glow upgrade_glow__e2851383
+    source_id upgrade_glow
+    volume 0.0898
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_upgrade_glow upgrade_glow__e2851383
+    source_id cave_upgrade_glow
+    volume 0.0898
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on upgrade_orb upgrade_orb__5703815d
+    source_id upgrade_orb
+    volume 0.1019
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_upgrade_orb upgrade_orb__5703815d
+    source_id cave_upgrade_orb
+    volume 0.1019
+    pitch 0.7492
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on win_1 win_1
+    source_id win_1
+    volume 0.3221
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_win_1 win_1
+    source_id cave_win_1
+    volume 0.3221
+    in cave
+    visual none
+
+on win_2 win_2
+    source_id win_2
+    volume 0.2315
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_win_2 win_2
+    source_id cave_win_2
+    volume 0.2315
+    in cave
+    visual none
+
+on win_3 win_3
+    source_id win_3
+    volume 0.2609
+    reverb wet 0 size 0 damping 0
+    visual none
+
+on cave_win_3 win_3
+    source_id cave_win_3
+    volume 0.2609
+    in cave
+    visual none

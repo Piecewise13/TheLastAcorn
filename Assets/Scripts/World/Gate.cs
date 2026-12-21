@@ -107,6 +107,7 @@ public class Gate : MonoBehaviour
         {
            print("Player grounded, resetting gate charges." + ResetCharges.GetInvocationList().Length);
             numChargeCollected = 0;
+            SatieAudio.PlayOnce("charge_reset", 1f);
             ResetCharges?.Invoke();
         }
     }
@@ -120,6 +121,8 @@ public class Gate : MonoBehaviour
         if (isActivated) return;
 
         numChargeCollected++;
+        // One step up the scale for each charge in a row, so a run of them plays a rising line.
+        SatieAudio.PlayOnce("charge_" + Mathf.Min(numChargeCollected, 8), 1f);
 
         if (numChargeCollected >= gateCharges.Count)
         {
@@ -155,6 +158,8 @@ public class Gate : MonoBehaviour
         {
             await UniTask.WaitUntil(AllChargesFinishedMovement, cancellationToken: cancellationToken);
         }
+
+        SatieAudio.PlayOnce("ability_reveal", 1f);
 
         // Move all charges towards the gate top
         List<UniTask> moveTasks = new List<UniTask>();

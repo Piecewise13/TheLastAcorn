@@ -76,3 +76,9 @@ crashlytics-build.properties
 
 # Graphify generated knowledge graph and artifacts
 /graphify-out/
+.satie/
+
+# Satie: local copies of takes, fetched again by Satie/tools/make_scene.py
+/Satie/music/*.mp3
+/Satie/music/*.wav
+/Satie/music/*.flac

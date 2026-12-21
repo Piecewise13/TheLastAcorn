@@ -4,7 +4,7 @@ using Player;
 public class Collector : MonoBehaviour
 {
     [SerializeField] private Collider2D triggerCollider;
-    [SerializeField] private AudioPlayer sfxPlayer;
+    [SerializeField] private SatiePlayer sfxPlayer;
 
     private void Awake()
     {

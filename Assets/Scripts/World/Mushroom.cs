@@ -31,7 +31,7 @@ public class Mushroom : MonoBehaviour
     [SerializeField] private MMF_Player onBounceFeedback = null!;
     [SerializeField] private MMF_Player enterGlowFeedback = null!;
     [SerializeField] private MMF_Player onExitGlow;
-    [SerializeField] private AudioPlayer mushroomSFX;
+    [SerializeField] private SatiePlayer mushroomSFX;
     
     void Start()
     {
@@ -42,7 +42,9 @@ public class Mushroom : MonoBehaviour
     void OnTriggerEnter2D(Collider2D collision)
     {
         if (!collision.gameObject.CompareTag("Player")) return;
-       // mushroomSFX?.Play();
+        // The boing: the mushroom's own player where one is wired, else one of the three boings by name.
+        if (mushroomSFX != null) mushroomSFX.Play();
+        else SatieAudio.PlayOnce("boing_" + UnityEngine.Random.Range(1, 4), 1f);
        
        onBounceFeedback.PlayFeedbacks();
 

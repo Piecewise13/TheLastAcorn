@@ -128,6 +128,7 @@ public class AcornCollectionBar : ViewBase
         goldRect.offsetMax = Vector2.zero;
         goldFill.color = startColor;
         goldFill.gameObject.SetActive(true);
+        SatieAudio.PlayOnce("upgrade_bar_gold", 1f);
 
         float elapsed = 0f;
         while (elapsed < goldShiftDuration)
@@ -147,6 +148,7 @@ public class AcornCollectionBar : ViewBase
         Transform player = PlayerStateManager.Instance.playerGameObject.transform;
 
         UpgradeEnergyOrb orb = Instantiate(energyOrbPrefab, BarExitWorldPoint(cam, player.position.z), Quaternion.identity);
+        SatieAudio.PlayOnce("upgrade_orb", 1f);
 
         // The orb runs on its own token: the bar is destroyed as soon as the upgrade view opens, and
         // the orb still has to finish fading. Draining over the trail's lifetime makes the trail's tail

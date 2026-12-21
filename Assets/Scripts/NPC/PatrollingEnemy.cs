@@ -12,7 +12,7 @@ public class PatrollingEnemy : MonoBehaviour
     [SerializeField] private float speed = 2f;
 
     [Header("Feedback")] 
-    [SerializeField] private AudioPlayer snakeAttack;
+    [SerializeField] private SatiePlayer snakeAttack;
 
     [SerializeField] private float damageLaunchForce = 20f;
 

@@ -249,6 +249,7 @@ public class PlayerUpgradeManager : PersistentSingleton<PlayerUpgradeManager>
         // The energy orb has just landed: the squirrel lights up as the world dims a little around it. Then
         // the upgrade view grows its lines out of the glow and waits for the choice; it calls back into
         // CompleteUpgradeSelection, so this returns once the upgrade is over.
+        SatieAudio.PlayOnce("upgrade_glow", 1f);
         await UniTask.WhenAll(
             OverlayCameraController.Current.RequestPlayerDim(),
             BeginGlow());
@@ -424,6 +425,7 @@ public class PlayerUpgradeManager : PersistentSingleton<PlayerUpgradeManager>
         Save();
         ApplyToPlayer();
 
+        SatieAudio.PlayOnce("upgrade_chosen", 1f);
         OnStatUpgraded?.Invoke(stat, statLevels[(int)stat]);
     }
 

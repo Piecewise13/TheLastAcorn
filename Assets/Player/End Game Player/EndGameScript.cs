@@ -15,8 +15,8 @@ public class EndGameScript : MonoBehaviour
 
     public GameObject playerCanvas;
 
-    [SerializeField] private AudioPlayer ambience;
-    [SerializeField] private AudioPlayer music;
+    [SerializeField] private SatiePlayer ambience;
+    [SerializeField] private SatiePlayer music;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
