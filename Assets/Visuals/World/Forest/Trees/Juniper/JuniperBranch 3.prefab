@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8779330991362153289}
   - component: {fileID: 5735834580233825914}
   - component: {fileID: 5607389456753028989}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: JuniperBranch 3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -258,10 +258,12 @@ MonoBehaviour:
   fillJitter: 0.7
   alignToNormal: 1
   rotationJitter: 45
+  keepUpright: 0
   mirrorVariety: 0
   ignoreParentScale: 1
   sortingOrder: 0
   offsetDepthSorting: 0
+  collisionEnabled: 1
   seed: 854340337
   verticalInfluence: 0
   autoRegenerate: 1

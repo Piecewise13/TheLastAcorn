@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5732841858458363477}
   - component: {fileID: 4390355412291254750}
   - component: {fileID: 1053234914806580391}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: JuniperBranch 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -168,7 +168,7 @@ PlatformEffector2D:
   m_ColliderMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_RotationalOffset: -3.2402694
+  m_RotationalOffset: -3.2399676
   m_UseOneWay: 1
   m_UseOneWayGrouping: 0
   m_SurfaceArc: 160
@@ -252,10 +252,12 @@ MonoBehaviour:
   fillJitter: 0.7
   alignToNormal: 1
   rotationJitter: 45
+  keepUpright: 0
   mirrorVariety: 0
   ignoreParentScale: 1
   sortingOrder: 0
   offsetDepthSorting: 0
+  collisionEnabled: 1
   seed: 1122995983
   verticalInfluence: 0
   autoRegenerate: 1

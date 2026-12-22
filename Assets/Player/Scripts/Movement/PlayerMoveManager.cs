@@ -276,6 +276,9 @@ public partial class PlayerMoveManager : MonoBehaviour
             return;
         }
 
+        // Lift a player overlapping a one-way branch onto its top before the effector lets them fall through.
+        SnapOntoOverlappedPlatform();
+
         // Check if player is grounded
         GroundCheck();
 
