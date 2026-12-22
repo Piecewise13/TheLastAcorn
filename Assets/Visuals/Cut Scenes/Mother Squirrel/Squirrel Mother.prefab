@@ -143,16 +143,16 @@ MonoBehaviour:
     airTurnAcceleration: 45
     airReleaseDeceleration: 10
     airOverspeedDeceleration: 2
-    climbSpeed: 8
+    climbSpeed: 11.571429
     climbReach: 1.7
     sideClimbAngle: 54.5
     leapHorizontalMultiplier: 2
     leapVelocity: 8
     canGlide: 1
     glideAngle: 105
-    maxGlideSpeed: 45
+    maxGlideSpeed: 49.285713
     glideGravityScale: 2.8
-    energyShiftSpeed: 2
+    energyShiftSpeed: 1.2428572
     glideMigrationMinRate: 0.6
   navigation:
     groundLayers:

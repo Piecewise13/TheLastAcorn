@@ -42,7 +42,8 @@ public class MotherMoveProfile
     public float airOverspeedDeceleration = 2f;
 
     [Header("Climb")]
-    public float climbSpeed = 8f;
+    [Tooltip("Player climb speed at upgrade level 5 (PlayerUpgradeManager: 8 to 15 over 7 levels).")]
+    public float climbSpeed = 11.571429f;
     [Tooltip("How far from her pivot a trunk can be for her to grab it from the ground.")]
     public float climbReach = 1.7f;
     [Tooltip("Angle from straight up of a full sideways climb. At 45 or more she can climb diagonally.")]
@@ -56,10 +57,12 @@ public class MotherMoveProfile
     public bool canGlide = true;
     [Tooltip("Direction the glide pulls toward, in degrees from straight down (90 is level).")]
     public float glideAngle = 105f;
-    public float maxGlideSpeed = 45f;
+    [Tooltip("Player max glide speed at upgrade level 5 (PlayerUpgradeManager: 35 to 55 over 7 levels).")]
+    public float maxGlideSpeed = 49.285713f;
     public float glideGravityScale = 2.8f;
-    [Tooltip("How fast her velocity turns onto the glide line at full speed.")]
-    public float energyShiftSpeed = 2f;
+    [Tooltip("How fast her velocity turns onto the glide line at full speed. Player value at upgrade " +
+             "level 5 (PlayerUpgradeManager: 1.1 to 1.3 over 7 levels).")]
+    public float energyShiftSpeed = 1.2428572f;
     [Tooltip("How fast her velocity turns onto the glide line from a standstill.")]
     public float glideMigrationMinRate = 0.6f;
 

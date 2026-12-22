@@ -68,6 +68,10 @@ public class MotherSquirrelMover : MonoBehaviour
     private int preparedStart = -1;
     private Vector2 preparedTarget;
     private readonly List<Segment> segments = new List<Segment>();
+
+    // Set by Redirect while she is moving: she switches to the new destination at the next node.
+    private Vector2 destination;
+    private bool redirectRequested;
     private readonly List<Vector2> routePreview = new List<Vector2>();
 
     public MotherNavGraph Graph { get; private set; }
@@ -230,6 +234,8 @@ public class MotherSquirrelMover : MonoBehaviour
         int move = ++moveId;
 
         IsMoving = true;
+        destination = target;
+        redirectRequested = false;
         try
         {
             await Localize(token);
@@ -240,29 +246,39 @@ public class MotherSquirrelMover : MonoBehaviour
                 return false;
             }
 
-            Graph.GoalNodesNear(target, arriveRadius, goalNodes);
-            if (goalNodes.Count == 0)
+            // Each pass plans from the node she is at. A Redirect ends the pass at the next node.
+            while (true)
             {
-                Debug.LogWarning($"[{nameof(MotherSquirrelMover)}] Nowhere to stand near {target}.", this);
-                return false;
-            }
+                redirectRequested = false;
+                target = destination;
 
-            if (goalNodes.Contains(currentNode))
-            {
-                Settle();
-                return true;
-            }
+                Graph.GoalNodesNear(target, arriveRadius, goalNodes);
+                if (goalNodes.Count == 0)
+                {
+                    Debug.LogWarning($"[{nameof(MotherSquirrelMover)}] Nowhere to stand near {target}.", this);
+                    Settle();
+                    return false;
+                }
 
-            MotherRoute route = await TakeOrPlanRoute(target, token);
-            LastRoute = route;
-            if (!route.reachedGoal)
-            {
-                Debug.LogWarning($"[{nameof(MotherSquirrelMover)}] No way to reach {target}; going as close as " +
-                                 $"she can ({route.expanded} spots searched).", this);
-            }
+                if (goalNodes.Contains(currentNode))
+                {
+                    Settle();
+                    return true;
+                }
 
-            await Follow(route, token);
-            return route.reachedGoal;
+                MotherRoute route = await TakeOrPlanRoute(target, token);
+                if (redirectRequested) continue;
+
+                LastRoute = route;
+                if (!route.reachedGoal)
+                {
+                    Debug.LogWarning($"[{nameof(MotherSquirrelMover)}] No way to reach {target}; going as close as " +
+                                     $"she can ({route.expanded} spots searched).", this);
+                }
+
+                if (await Follow(route, token, stopForRedirect: true)) continue;
+                return route.reachedGoal;
+            }
         }
         finally
         {
@@ -273,6 +289,21 @@ public class MotherSquirrelMover : MonoBehaviour
                 CurrentMove = null;
             }
         }
+    }
+
+    /// <summary>
+    /// Sends her to <paramref name="target"/>. Already moving, she finishes the move she is in (a
+    /// jump or glide always lands first) and heads for the new target from the next spot she reaches.
+    /// </summary>
+    public void Redirect(Vector2 target)
+    {
+        if (IsMoving)
+        {
+            destination = target;
+            redirectRequested = true;
+            return;
+        }
+        MoveTo(target, destroyCancellationToken).Forget();
     }
 
     /// <summary>
@@ -407,13 +438,17 @@ public class MotherSquirrelMover : MonoBehaviour
     }
 
     /// <summary>Plays a planned route to the end, frame by frame.</summary>
-    private async UniTask Follow(MotherRoute route, CancellationToken token)
+    /// <summary>
+    /// Plays a route. With <paramref name="stopForRedirect"/>, a <see cref="Redirect"/> stops her at
+    /// the next node she reaches (never in mid-air) and this returns true without settling.
+    /// </summary>
+    private async UniTask<bool> Follow(MotherRoute route, CancellationToken token, bool stopForRedirect = false)
     {
         BuildSegments(route);
         if (segments.Count == 0)
         {
             Settle();
-            return;
+            return false;
         }
 
         int index = 0;
@@ -433,6 +468,7 @@ public class MotherSquirrelMover : MonoBehaviour
                 Apply(finished, finished.duration);
                 if (finished.endNode >= 0) currentNode = finished.endNode;
                 index++;
+                if (stopForRedirect && redirectRequested && finished.endNode >= 0 && index < segments.Count) return true;
                 if (index < segments.Count) StartSegment(segments[index]);
             }
 
@@ -440,6 +476,7 @@ public class MotherSquirrelMover : MonoBehaviour
         }
 
         Settle();
+        return false;
     }
 
     /// <summary>Idle pose for wherever she has stopped.</summary>
