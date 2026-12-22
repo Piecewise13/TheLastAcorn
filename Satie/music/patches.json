@@ -971,5 +971,96 @@
     "tone": 0.35
    }
   }
+ },
+ "sense": {
+  "durationS": 5,
+  "loop": true,
+  "patch": {
+   "title": "sense mode",
+   "root": 48,
+   "layers": [
+    {
+     "name": "veil",
+     "instrument": {
+      "id": "satie-drift",
+      "version": 1,
+      "params": {
+       "drift": 7,
+       "colour": 2,
+       "motion": 1.2,
+       "rate": 0.2
+      }
+     },
+     "level": -5,
+     "pan": 0,
+     "attack": 2,
+     "release": 3,
+     "cutoff": 2200,
+     "play": {
+      "kind": "hold",
+      "notes": [
+       12,
+       19,
+       26
+      ]
+     }
+    },
+    {
+     "name": "halo",
+     "instrument": {
+      "id": "drc-chorus",
+      "version": 1,
+      "params": {
+       "rate": 0.2,
+       "detune": 10
+      }
+     },
+     "level": -9,
+     "pan": 0,
+     "attack": 2,
+     "release": 3,
+     "cutoff": 1700,
+     "play": {
+      "kind": "hold",
+      "notes": [
+       24,
+       31
+      ]
+     },
+     "levelMotion": {
+      "period": 2.5,
+      "depth": 0.5
+     }
+    },
+    {
+     "name": "breath",
+     "instrument": {
+      "id": "satie-wind",
+      "version": 1,
+      "params": {
+       "gust": 1,
+       "rate": 0.4,
+       "whistle": 1
+      }
+     },
+     "level": -16,
+     "pan": 0,
+     "attack": 2,
+     "release": 3,
+     "cutoff": 2500,
+     "play": {
+      "kind": "hold",
+      "notes": [
+       24
+      ]
+     }
+    }
+   ],
+   "reverb": {
+    "seconds": 6,
+    "mix": 0.5,
+    "tone": 0.35
+   }
+  }
  }
 }

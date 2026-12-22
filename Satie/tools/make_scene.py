@@ -10,7 +10,7 @@ SOUNDS = 'Assets/Sounds'
 INCLUDE = ['SFX', 'Background']
 # Sounds the game plays as loops (AudioPlayer.loop or SquirrelMovementAudio).
 MUSIC = {'forrest_ambient', 'cave_forrest_ambient', 'c_drone', 'drone_warm', 'drone_air', 'drone_bloom', 'cave_drone', 'cave_warm', 'cave_air', 'cave_bloom'}
-LOOPS = MUSIC | {'footsteps', 'climbing', 'glide', 'snake_movement'}
+LOOPS = MUSIC | {'footsteps', 'climbing', 'glide', 'snake_movement', 'sense'}
 # The cave's acoustics. Every sound that is not music has a twin, cave_<name>, that rings in this room;
 # SatieAudio plays the twin while a cave scene is open.
 # Synth sounds that carry their own long reverb stay out of the cave's.

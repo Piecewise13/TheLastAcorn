@@ -421,6 +421,14 @@
     "description": "Assets/Sounds/SFX/UI/Play_Button.wav"
    },
    {
+    "name": "sense",
+    "description": "Satie/music/sense__e1a15064_1.mp3"
+   },
+   {
+    "name": "cave_sense",
+    "description": "Satie/music/sense__e1a15064_1.mp3"
+   },
+   {
     "name": "sfx_bubble_01",
     "description": "Assets/Sounds/SFX/UI/SFX_Bubble_01.wav"
    },
@@ -769,6 +777,34 @@
    },
    {
     "name": "cave_glide_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "sense_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "sense_pitch",
+    "unit": "ratio",
+    "min": 0.25,
+    "max": 4,
+    "initial": 1
+   },
+   {
+    "name": "cave_sense_level",
+    "unit": "normalized",
+    "min": 0,
+    "max": 1,
+    "initial": 0
+   },
+   {
+    "name": "cave_sense_pitch",
     "unit": "ratio",
     "min": 0.25,
     "max": 4,

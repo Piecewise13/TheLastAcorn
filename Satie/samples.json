@@ -12,13 +12,13 @@
   "license": "The Last Acorn"
  },
  "Audio/acorn_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Acorn/Acorn%201.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Acorn/Acorn%201.wav",
   "name": "acorn_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/acorn_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Acorn/Acorn%202.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Acorn/Acorn%202.wav",
   "name": "acorn_2",
   "source": "provided",
   "license": "The Last Acorn"
@@ -78,19 +78,19 @@
   "license": "The Last Acorn"
  },
  "Audio/boing_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_1.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Mushroom/Boing_1.wav",
   "name": "boing_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/boing_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_2.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Mushroom/Boing_2.wav",
   "name": "boing_2",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/boing_3": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Mushroom/Boing_3.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Mushroom/Boing_3.wav",
   "name": "boing_3",
   "source": "provided",
   "license": "The Last Acorn"
@@ -168,7 +168,7 @@
   "license": "The Last Acorn"
  },
  "Audio/cave_forrest_ambient__2742cdba": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/Background/Forrest_Ambient.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/Background/Forrest_Ambient.wav",
   "name": "cave_forrest_ambient__2742cdba",
   "source": "provided",
   "license": "The Last Acorn"
@@ -240,7 +240,7 @@
   "license": "The Last Acorn"
  },
  "Audio/climbing": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Climbing.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Climbing.wav",
   "name": "climbing",
   "source": "provided",
   "license": "The Last Acorn"
@@ -264,85 +264,85 @@
   "license": "The Last Acorn"
  },
  "Audio/footsteps": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/footsteps.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/footsteps.wav",
   "name": "footsteps",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/forrest_ambient": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/Background/Forrest_Ambient.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/Background/Forrest_Ambient.wav",
   "name": "forrest_ambient",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/glide": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Glide.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Glide.wav",
   "name": "glide",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/hurt_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_1.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Hurt/Hurt_1.wav",
   "name": "hurt_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/hurt_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_2.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Hurt/Hurt_2.wav",
   "name": "hurt_2",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/hurt_3": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_3.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Hurt/Hurt_3.wav",
   "name": "hurt_3",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/hurt_4": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_4.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Hurt/Hurt_4.wav",
   "name": "hurt_4",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/hurt_5": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Hurt/Hurt_5.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Hurt/Hurt_5.wav",
   "name": "hurt_5",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/in": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/In.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/In.wav",
   "name": "in",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/jump_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_1.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Jump/Jump_1.wav",
   "name": "jump_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/jump_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_2.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Jump/Jump_2.wav",
   "name": "jump_2",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/jump_3": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_3.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Jump/Jump_3.wav",
   "name": "jump_3",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/jump_4": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_4.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Jump/Jump_4.wav",
   "name": "jump_4",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/jump_5": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/Jump/Jump_5.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/Jump/Jump_5.wav",
   "name": "jump_5",
   "source": "provided",
   "license": "The Last Acorn"
@@ -366,79 +366,85 @@
   "license": "The Last Acorn"
  },
  "Audio/letgo_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_1.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/LetGo/LetGo_1.wav",
   "name": "letgo_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/letgo_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_2.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/LetGo/LetGo_2.wav",
   "name": "letgo_2",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/letgo_3": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_3.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/LetGo/LetGo_3.wav",
   "name": "letgo_3",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/letgo_4": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_4.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/LetGo/LetGo_4.wav",
   "name": "letgo_4",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/letgo_5": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Character/LetGo/LetGo_5.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Character/LetGo/LetGo_5.wav",
   "name": "letgo_5",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/note": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Note.mp3",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Totem/Note.mp3",
   "name": "note",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/notready": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/NotReady.mp3",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Totem/NotReady.mp3",
   "name": "notready",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/out": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/Out.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/Out.wav",
   "name": "out",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/play_button": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/Play_Button.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/Play_Button.wav",
   "name": "play_button",
   "source": "provided",
   "license": "The Last Acorn"
  },
+ "Audio/sense__e1a15064": {
+  "url": "https://nfcuwfkfctfpdrwkgvtm.supabase.co/storage/v1/object/public/community-samples/45060458-4fd2-4dc1-b352-01cf22268731/6d6b6cf7-0f1a-4b65-a03e-38b0f9294a0e_gen.mp3",
+  "name": "sense__e1a15064",
+  "source": "provided",
+  "license": "The Last Acorn"
+ },
  "Audio/sfx_bubble_01": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_01.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/SFX_Bubble_01.wav",
   "name": "sfx_bubble_01",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/sfx_bubble_02": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_02.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/SFX_Bubble_02.wav",
   "name": "sfx_bubble_02",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/sfx_bubble_03": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Bubble_03.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/SFX_Bubble_03.wav",
   "name": "sfx_bubble_03",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/sfx_whoosh_14": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/UI/SFX_Whoosh_14.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/UI/SFX_Whoosh_14.wav",
   "name": "sfx_whoosh_14",
   "source": "provided",
   "license": "The Last Acorn"
@@ -450,13 +456,13 @@
   "license": "The Last Acorn"
  },
  "Audio/snake_attack": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Snake/Snake_Attack.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Snake/Snake_Attack.wav",
   "name": "snake_attack",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/snake_movement": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Snake/Snake_Movement.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Snake/Snake_Movement.wav",
   "name": "snake_movement",
   "source": "provided",
   "license": "The Last Acorn"
@@ -582,19 +588,19 @@
   "license": "The Last Acorn"
  },
  "Audio/win_1": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_1.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Totem/Win_1.wav",
   "name": "win_1",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/win_2": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_2.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Totem/Win_2.wav",
   "name": "win_2",
   "source": "provided",
   "license": "The Last Acorn"
  },
  "Audio/win_3": {
-  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/d325463806fefcbed6a43d0b05f948fa15712700/Assets/Sounds/SFX/Totem/Win_3.wav",
+  "url": "https://raw.githubusercontent.com/Piecewise13/TheLastAcorn/c4d48d062e4ee23d803d4bebe52f66c976d0c9b7/Assets/Sounds/SFX/Totem/Win_3.wav",
   "name": "win_3",
   "source": "provided",
   "license": "The Last Acorn"

@@ -773,6 +773,32 @@ on cave_play_button play_button
     in cave
     visual none
 
+on sense sense__e1a15064
+    source_id sense
+    volume 0.1404
+    reverb wet 0 size 0 damping 0
+    visual none
+
+loop sense__e1a15064
+    source_id sense_loop
+    volume follow sense_level 0to1 0to0.1396
+    pitch follow sense_pitch 0.25to4 0.25to4
+    visual none
+
+on cave_sense sense__e1a15064
+    source_id cave_sense
+    volume 0.1404
+    in cave
+    visual none
+
+loop sense__e1a15064
+    source_id cave_sense_loop
+    volume follow cave_sense_level 0to1 0to0.1404
+    pitch follow cave_sense_pitch 0.25to4 0.25to4
+    in cave
+    place 0 0 0
+    visual none
+
 on sfx_bubble_01 sfx_bubble_01
     source_id sfx_bubble_01
     volume 0.0514

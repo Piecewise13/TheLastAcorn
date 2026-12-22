@@ -30,8 +30,15 @@ public class PlayerSenses : MonoBehaviour
     [Tooltip("Seconds between rescans for acorns entering or leaving range.")]
     [SerializeField] private float refreshInterval = 0.25f;
 
+    [Tooltip("How loud the sense sound gets while the zoom-out is held (0 to 1).")]
+    [SerializeField, Range(0f, 1f)] private float senseVolume = 1f;
+
+    [Tooltip("Seconds the sense sound takes to fade in, and to fade out.")]
+    [SerializeField] private Vector2 senseFade = new Vector2(0.6f, 1.2f);
+
     private PlayerCameraManager playerCamera;
     private bool sensing;
+    private float senseLevel;
     private float nextRefreshTime;
     private bool warnedMissingManager;
 
@@ -70,12 +77,27 @@ public class PlayerSenses : MonoBehaviour
         }
 
         HideTrails();
+        SatieAudio.SetLoop("sense", 0f, 1f);
     }
 
     private void Update()
     {
+        FadeSenseSound();
         if (Time.time < nextRefreshTime) return;
         RefreshTrails();
+    }
+
+    // The sense sound swells in while the zoom-out is held and fades away on release.
+    private void FadeSenseSound()
+    {
+        PlayerAbilityManager abilities = PlayerAbilityManager.Instance;
+        bool heard = sensing && abilities != null && abilities.IsAbilityUnlocked(PlayerAbilityManager.Abilities.Zoom);
+        float target = heard ? senseVolume : 0f;
+        if (Mathf.Approximately(senseLevel, target)) return;
+
+        float seconds = Mathf.Max(0.01f, heard ? senseFade.x : senseFade.y);
+        senseLevel = Mathf.MoveTowards(senseLevel, target, Time.deltaTime / seconds);
+        SatieAudio.SetLoop("sense", senseLevel, 1f);
     }
 
     private void HandleZoomStarted()

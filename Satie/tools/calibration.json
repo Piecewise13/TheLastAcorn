@@ -72,6 +72,8 @@
  "notready": -4.75,
  "out": -6.15,
  "play_button": -3.66,
+ "sense": -3.7,
+ "sense_loop": -3.65,
  "sfx_bubble_01": -3.07,
  "sfx_bubble_02": -3.01,
  "sfx_bubble_03": -3.08,
