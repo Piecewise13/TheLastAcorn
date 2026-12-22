@@ -127,6 +127,14 @@ public partial class PlayerCameraManager : MonoBehaviour
 
     private void OnDestroy()
     {
+        // The controls are a plain object, not a component, so they outlive this player body. Left
+        // enabled, a destroyed player keeps answering the zoom key in the next scene: its zoom claim
+        // makes the live player's OwnedByHigherPriority check bail, and sense mode never starts.
+        zoomAction.performed -= HandleZoomInput;
+        zoomAction.canceled -= HandleZoomInput;
+        playerMovementMap.Disable();
+        playerMovementMap.Dispose();
+
         foreach (KeyValuePair<ZoomEffect, CameraClaim> entry in claims)
         {
             entry.Value?.Release();
