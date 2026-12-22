@@ -199,10 +199,16 @@ namespace Satie.Core
             double now = SatieWebAudio_Time();
             if (now < 0)
             {
-                // The page may not sound yet (no input so far). The core's clock keeps running and the
-                // sound is thrown away, so what was fired meanwhile does not all start at the first click.
-                int idle = Math.Min(4096, Math.Max(1, (int)(Time.unscaledDeltaTime * webRate)));
-                session.Render(webBlock, idle);
+                // The page cannot sound (no input so far, or it is hidden). The core's clock keeps
+                // running and the sound is thrown away, so what was fired meanwhile does not all
+                // start at the first click or when the page is seen again.
+                int idle = Math.Min(2 * webRate, Math.Max(1, (int)(Time.unscaledDeltaTime * webRate)));
+                while (idle > 0)
+                {
+                    int frames = Math.Min(4096, idle);
+                    if (!session.Render(webBlock, frames)) break;
+                    idle -= frames;
+                }
                 webRunning = false;
                 return;
             }
