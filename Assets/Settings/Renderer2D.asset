@@ -20,6 +20,28 @@ MonoBehaviour:
   passIndex: 0
   bindDepthStencilAttachment: 0
   m_Version: 1
+--- !u!114 &-6654848190574440523
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef64945e738f243bb9f5ad324b774d0d, type: 3}
+  m_Name: SenseHighlight
+  m_EditorClassIdentifier: Assembly-CSharp::Player.SenseHighlightFeature
+  m_Active: 1
+  settings:
+    edgeColor: {r: 0.833279, g: 1, b: 0.68235296, a: 1}
+    mossColor: {r: 1.5, g: 0.08, b: 0.04, a: 1}
+    edgeWidth: 1.5
+    edgeAlpha: 0.676
+    fillOpacity: 0.01
+    mossFillOpacity: 0
+  maskShader: {fileID: 4800000, guid: 08b1a872df979474db1eda18d415e1f1, type: 3}
+  compositeShader: {fileID: 4800000, guid: 1a86be0ed38ea423797736892c26684c, type: 3}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46,7 +68,8 @@ MonoBehaviour:
     probeVolumeBlendStatesCS: {fileID: 0}
   m_RendererFeatures:
   - {fileID: -8888107987348168046}
-  m_RendererFeatureMap: 92e2cc70e018a784l
+  - {fileID: -6654848190574440523}
+  m_RendererFeatureMap: 92e2cc70e018a784b5cfa85ed43aa5a3l
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295

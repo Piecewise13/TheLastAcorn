@@ -17,8 +17,24 @@ public class SenseVisuals : MonoBehaviour
     [Tooltip("Seconds to fade fully in or out.")]
     [SerializeField] private float fadeSeconds = 0.35f;
 
+    [Header("Highlight (SenseHighlightFeature)")]
+    [Tooltip("Layers whose sprites get a glowing outline while sensing, drawn through leaves.")]
+    [SerializeField] private LayerMask highlightLayers = (1 << 6) | (1 << 11) | (1 << 13); // Climbable, Platform, Slippery
+
+    [Tooltip("Of those, the layers that are slippery all over and glow red.")]
+    [SerializeField] private LayerMask slipperyLayers = 1 << 13; // Slippery
+
+    [Tooltip("Painted moss glows red from this coverage up. Keep it equal to Moss Threshold on " +
+             "PlayerMoveManager so the glow matches where you slip.")]
+    [SerializeField, Range(0f, 1f)] private float mossThreshold = 0.267f;
+
+    [Tooltip("Sprite alpha below this doesn't count as part of the trunk's shape.")]
+    [SerializeField, Range(0f, 1f)] private float alphaCutoff = 0.5f;
+
     private static readonly int SenseAmountId = Shader.PropertyToID("_SenseAmount");
     private static readonly int SenseCenterId = Shader.PropertyToID("_SenseCenter");
+    private static readonly int SenseMossThresholdId = Shader.PropertyToID("_SenseMossThreshold");
+    private static readonly int SenseAlphaCutoffId = Shader.PropertyToID("_SenseAlphaCutoff");
 
     private PlayerCameraManager playerCamera;
     private Transform waveOrigin;
@@ -59,6 +75,7 @@ public class SenseVisuals : MonoBehaviour
 
         // Shader globals outlive this player body too; don't leave the world grayed.
         Shader.SetGlobalFloat(SenseAmountId, 0f);
+        SenseHighlightTargets.Clear();
 
         // The trail manager outlives this player body; don't leave its trails glowing.
         if (ScentTrailManager.Instance != null)
@@ -67,7 +84,25 @@ public class SenseVisuals : MonoBehaviour
         }
     }
 
-    private void HandleZoomStarted() => sensing = true;
+    private void HandleZoomStarted()
+    {
+        sensing = true;
+        CollectHighlightTargets();
+    }
+
+    // Once per zoom, not per frame: trees don't move, and this picks up anything spawned since.
+    // The list stays filled after the zoom ends so the highlight can fade out with the overlay.
+    private void CollectHighlightTargets()
+    {
+        SenseHighlightTargets.Clear();
+        SenseHighlightTargets.Layers = highlightLayers.value | slipperyLayers.value;
+        foreach (SpriteRenderer sprite in FindObjectsByType<SpriteRenderer>())
+        {
+            int bit = 1 << sprite.gameObject.layer;
+            if ((slipperyLayers.value & bit) != 0) SenseHighlightTargets.Slippery.Add(sprite);
+            else if ((highlightLayers.value & bit) != 0) SenseHighlightTargets.Climbable.Add(sprite);
+        }
+    }
 
     private void HandleZoomEnded() => sensing = false;
 
@@ -95,6 +130,8 @@ public class SenseVisuals : MonoBehaviour
         float eased = Mathf.SmoothStep(0f, 1f, amount);
 
         Shader.SetGlobalFloat(SenseAmountId, eased);
+        Shader.SetGlobalFloat(SenseMossThresholdId, mossThreshold);
+        Shader.SetGlobalFloat(SenseAlphaCutoffId, alphaCutoff);
 
         if (ScentTrailManager.Instance != null)
         {
