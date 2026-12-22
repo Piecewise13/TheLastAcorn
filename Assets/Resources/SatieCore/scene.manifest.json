@@ -3,7 +3,7 @@
   "profile": "satie.portable.scene/2",
   "abi": 2,
   "name": "satie-scene",
-  "bundleSha256": "19f505acd033ab53d9853e0fe5b09feebb91defcaf3776ca28265c762db83676",
+  "bundleSha256": "678ca3a703a5c4fd7394fa9ca87e60ad51daa3ed8efc7b4aec5a2d52778dddf8",
   "sampleRate": 48000,
   "seed": 7,
   "normalizedLufs": -23,
@@ -2056,6 +2056,74 @@
     },
     {
       "index": 120,
+      "id": "sense",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "sense",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 121,
+      "id": "sense_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": false,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 122,
+      "id": "cave_sense",
+      "kind": "event",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "cave_sense",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": false,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 123,
+      "id": "cave_sense_loop",
+      "kind": "loop",
+      "host": "",
+      "atListener": false,
+      "spatial": true,
+      "event": "",
+      "surfaces": [],
+      "radius": 0,
+      "hasPosition": true,
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 124,
       "id": "sfx_bubble_01",
       "kind": "event",
       "host": "",
@@ -2072,7 +2140,7 @@
       ]
     },
     {
-      "index": 121,
+      "index": 125,
       "id": "cave_sfx_bubble_01",
       "kind": "event",
       "host": "",
@@ -2089,7 +2157,7 @@
       ]
     },
     {
-      "index": 122,
+      "index": 126,
       "id": "sfx_bubble_02",
       "kind": "event",
       "host": "",
@@ -2106,7 +2174,7 @@
       ]
     },
     {
-      "index": 123,
+      "index": 127,
       "id": "cave_sfx_bubble_02",
       "kind": "event",
       "host": "",
@@ -2123,7 +2191,7 @@
       ]
     },
     {
-      "index": 124,
+      "index": 128,
       "id": "sfx_bubble_03",
       "kind": "event",
       "host": "",
@@ -2140,7 +2208,7 @@
       ]
     },
     {
-      "index": 125,
+      "index": 129,
       "id": "cave_sfx_bubble_03",
       "kind": "event",
       "host": "",
@@ -2157,7 +2225,7 @@
       ]
     },
     {
-      "index": 126,
+      "index": 130,
       "id": "sfx_whoosh_14",
       "kind": "event",
       "host": "",
@@ -2174,7 +2242,7 @@
       ]
     },
     {
-      "index": 127,
+      "index": 131,
       "id": "cave_sfx_whoosh_14",
       "kind": "event",
       "host": "",
@@ -2191,7 +2259,7 @@
       ]
     },
     {
-      "index": 128,
+      "index": 132,
       "id": "skill_absorb",
       "kind": "event",
       "host": "",
@@ -2208,7 +2276,7 @@
       ]
     },
     {
-      "index": 129,
+      "index": 133,
       "id": "cave_skill_absorb",
       "kind": "event",
       "host": "",
@@ -2225,7 +2293,7 @@
       ]
     },
     {
-      "index": 130,
+      "index": 134,
       "id": "snake_attack",
       "kind": "event",
       "host": "",
@@ -2242,7 +2310,7 @@
       ]
     },
     {
-      "index": 131,
+      "index": 135,
       "id": "cave_snake_attack",
       "kind": "event",
       "host": "",
@@ -2259,7 +2327,7 @@
       ]
     },
     {
-      "index": 132,
+      "index": 136,
       "id": "snake_movement",
       "kind": "event",
       "host": "",
@@ -2276,7 +2344,7 @@
       ]
     },
     {
-      "index": 133,
+      "index": 137,
       "id": "snake_movement_loop",
       "kind": "loop",
       "host": "",
@@ -2293,7 +2361,7 @@
       ]
     },
     {
-      "index": 134,
+      "index": 138,
       "id": "cave_snake_movement",
       "kind": "event",
       "host": "",
@@ -2310,7 +2378,7 @@
       ]
     },
     {
-      "index": 135,
+      "index": 139,
       "id": "cave_snake_movement_loop",
       "kind": "loop",
       "host": "",
@@ -2327,7 +2395,7 @@
       ]
     },
     {
-      "index": 136,
+      "index": 140,
       "id": "step_grass_a",
       "kind": "event",
       "host": "",
@@ -2344,7 +2412,7 @@
       ]
     },
     {
-      "index": 137,
+      "index": 141,
       "id": "cave_step_grass_a",
       "kind": "event",
       "host": "",
@@ -2361,7 +2429,7 @@
       ]
     },
     {
-      "index": 138,
+      "index": 142,
       "id": "step_grass_b",
       "kind": "event",
       "host": "",
@@ -2378,7 +2446,7 @@
       ]
     },
     {
-      "index": 139,
+      "index": 143,
       "id": "cave_step_grass_b",
       "kind": "event",
       "host": "",
@@ -2395,7 +2463,7 @@
       ]
     },
     {
-      "index": 140,
+      "index": 144,
       "id": "upgrade_bar_gold",
       "kind": "event",
       "host": "",
@@ -2412,7 +2480,7 @@
       ]
     },
     {
-      "index": 141,
+      "index": 145,
       "id": "cave_upgrade_bar_gold",
       "kind": "event",
       "host": "",
@@ -2429,7 +2497,7 @@
       ]
     },
     {
-      "index": 142,
+      "index": 146,
       "id": "upgrade_chosen",
       "kind": "event",
       "host": "",
@@ -2446,7 +2514,7 @@
       ]
     },
     {
-      "index": 143,
+      "index": 147,
       "id": "cave_upgrade_chosen",
       "kind": "event",
       "host": "",
@@ -2463,7 +2531,7 @@
       ]
     },
     {
-      "index": 144,
+      "index": 148,
       "id": "upgrade_glow",
       "kind": "event",
       "host": "",
@@ -2480,7 +2548,7 @@
       ]
     },
     {
-      "index": 145,
+      "index": 149,
       "id": "cave_upgrade_glow",
       "kind": "event",
       "host": "",
@@ -2497,7 +2565,7 @@
       ]
     },
     {
-      "index": 146,
+      "index": 150,
       "id": "upgrade_orb",
       "kind": "event",
       "host": "",
@@ -2514,7 +2582,7 @@
       ]
     },
     {
-      "index": 147,
+      "index": 151,
       "id": "cave_upgrade_orb",
       "kind": "event",
       "host": "",
@@ -2531,7 +2599,7 @@
       ]
     },
     {
-      "index": 148,
+      "index": 152,
       "id": "win_1",
       "kind": "event",
       "host": "",
@@ -2548,7 +2616,7 @@
       ]
     },
     {
-      "index": 149,
+      "index": 153,
       "id": "cave_win_1",
       "kind": "event",
       "host": "",
@@ -2565,7 +2633,7 @@
       ]
     },
     {
-      "index": 150,
+      "index": 154,
       "id": "win_2",
       "kind": "event",
       "host": "",
@@ -2582,7 +2650,7 @@
       ]
     },
     {
-      "index": 151,
+      "index": 155,
       "id": "cave_win_2",
       "kind": "event",
       "host": "",
@@ -2599,7 +2667,7 @@
       ]
     },
     {
-      "index": 152,
+      "index": 156,
       "id": "win_3",
       "kind": "event",
       "host": "",
@@ -2616,7 +2684,7 @@
       ]
     },
     {
-      "index": 153,
+      "index": 157,
       "id": "cave_win_3",
       "kind": "event",
       "host": "",
@@ -3362,226 +3430,240 @@
         "surfaces": []
       }
     ],
-    "sfx_bubble_01": [
+    "sense": [
       {
         "source": 120,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_sfx_bubble_01": [
-      {
-        "source": 121,
-        "host": "",
-        "surfaces": []
-      }
-    ],
-    "sfx_bubble_02": [
+    "cave_sense": [
       {
         "source": 122,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_sfx_bubble_02": [
-      {
-        "source": 123,
-        "host": "",
-        "surfaces": []
-      }
-    ],
-    "sfx_bubble_03": [
+    "sfx_bubble_01": [
       {
         "source": 124,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_sfx_bubble_03": [
+    "cave_sfx_bubble_01": [
       {
         "source": 125,
         "host": "",
         "surfaces": []
       }
     ],
-    "sfx_whoosh_14": [
+    "sfx_bubble_02": [
       {
         "source": 126,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_sfx_whoosh_14": [
+    "cave_sfx_bubble_02": [
       {
         "source": 127,
         "host": "",
         "surfaces": []
       }
     ],
-    "skill_absorb": [
+    "sfx_bubble_03": [
       {
         "source": 128,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_skill_absorb": [
+    "cave_sfx_bubble_03": [
       {
         "source": 129,
         "host": "",
         "surfaces": []
       }
     ],
-    "snake_attack": [
+    "sfx_whoosh_14": [
       {
         "source": 130,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_snake_attack": [
+    "cave_sfx_whoosh_14": [
       {
         "source": 131,
         "host": "",
         "surfaces": []
       }
     ],
-    "snake_movement": [
+    "skill_absorb": [
       {
         "source": 132,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_snake_movement": [
+    "cave_skill_absorb": [
+      {
+        "source": 133,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "snake_attack": [
       {
         "source": 134,
         "host": "",
         "surfaces": []
       }
     ],
-    "step_grass_a": [
+    "cave_snake_attack": [
+      {
+        "source": 135,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "snake_movement": [
       {
         "source": 136,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_step_grass_a": [
-      {
-        "source": 137,
-        "host": "",
-        "surfaces": []
-      }
-    ],
-    "step_grass_b": [
+    "cave_snake_movement": [
       {
         "source": 138,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_step_grass_b": [
-      {
-        "source": 139,
-        "host": "",
-        "surfaces": []
-      }
-    ],
-    "upgrade_bar_gold": [
+    "step_grass_a": [
       {
         "source": 140,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_upgrade_bar_gold": [
+    "cave_step_grass_a": [
       {
         "source": 141,
         "host": "",
         "surfaces": []
       }
     ],
-    "upgrade_chosen": [
+    "step_grass_b": [
       {
         "source": 142,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_upgrade_chosen": [
+    "cave_step_grass_b": [
       {
         "source": 143,
         "host": "",
         "surfaces": []
       }
     ],
-    "upgrade_glow": [
+    "upgrade_bar_gold": [
       {
         "source": 144,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_upgrade_glow": [
+    "cave_upgrade_bar_gold": [
       {
         "source": 145,
         "host": "",
         "surfaces": []
       }
     ],
-    "upgrade_orb": [
+    "upgrade_chosen": [
       {
         "source": 146,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_upgrade_orb": [
+    "cave_upgrade_chosen": [
       {
         "source": 147,
         "host": "",
         "surfaces": []
       }
     ],
-    "win_1": [
+    "upgrade_glow": [
       {
         "source": 148,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_win_1": [
+    "cave_upgrade_glow": [
       {
         "source": 149,
         "host": "",
         "surfaces": []
       }
     ],
-    "win_2": [
+    "upgrade_orb": [
       {
         "source": 150,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_win_2": [
+    "cave_upgrade_orb": [
       {
         "source": 151,
         "host": "",
         "surfaces": []
       }
     ],
-    "win_3": [
+    "win_1": [
       {
         "source": 152,
         "host": "",
         "surfaces": []
       }
     ],
-    "cave_win_3": [
+    "cave_win_1": [
       {
         "source": 153,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "win_2": [
+      {
+        "source": 154,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_win_2": [
+      {
+        "source": 155,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "win_3": [
+      {
+        "source": 156,
+        "host": "",
+        "surfaces": []
+      }
+    ],
+    "cave_win_3": [
+      {
+        "source": 157,
         "host": "",
         "surfaces": []
       }
@@ -3780,27 +3862,51 @@
         "slot": 1
       }
     ],
+    "sense_level": [
+      {
+        "source": 121,
+        "slot": 0
+      }
+    ],
+    "sense_pitch": [
+      {
+        "source": 121,
+        "slot": 1
+      }
+    ],
+    "cave_sense_level": [
+      {
+        "source": 123,
+        "slot": 0
+      }
+    ],
+    "cave_sense_pitch": [
+      {
+        "source": 123,
+        "slot": 1
+      }
+    ],
     "snake_movement_level": [
       {
-        "source": 133,
+        "source": 137,
         "slot": 0
       }
     ],
     "snake_movement_pitch": [
       {
-        "source": 133,
+        "source": 137,
         "slot": 1
       }
     ],
     "cave_snake_movement_level": [
       {
-        "source": 135,
+        "source": 139,
         "slot": 0
       }
     ],
     "cave_snake_movement_pitch": [
       {
-        "source": 135,
+        "source": 139,
         "slot": 1
       }
     ]
@@ -3838,6 +3944,10 @@
     "glide_pitch": 1,
     "cave_glide_level": 0,
     "cave_glide_pitch": 1,
+    "sense_level": 0,
+    "sense_pitch": 1,
+    "cave_sense_level": 0,
+    "cave_sense_pitch": 1,
     "snake_movement_level": 0,
     "snake_movement_pitch": 1,
     "cave_snake_movement_level": 0,
@@ -4895,7 +5005,7 @@
       ]
     },
     {
-      "name": "sfx_bubble_01",
+      "name": "sense",
       "answers": [
         {
           "source": 120,
@@ -4905,17 +5015,7 @@
       ]
     },
     {
-      "name": "cave_sfx_bubble_01",
-      "answers": [
-        {
-          "source": 121,
-          "host": "",
-          "surfaces": []
-        }
-      ]
-    },
-    {
-      "name": "sfx_bubble_02",
+      "name": "cave_sense",
       "answers": [
         {
           "source": 122,
@@ -4925,17 +5025,7 @@
       ]
     },
     {
-      "name": "cave_sfx_bubble_02",
-      "answers": [
-        {
-          "source": 123,
-          "host": "",
-          "surfaces": []
-        }
-      ]
-    },
-    {
-      "name": "sfx_bubble_03",
+      "name": "sfx_bubble_01",
       "answers": [
         {
           "source": 124,
@@ -4945,7 +5035,7 @@
       ]
     },
     {
-      "name": "cave_sfx_bubble_03",
+      "name": "cave_sfx_bubble_01",
       "answers": [
         {
           "source": 125,
@@ -4955,7 +5045,7 @@
       ]
     },
     {
-      "name": "sfx_whoosh_14",
+      "name": "sfx_bubble_02",
       "answers": [
         {
           "source": 126,
@@ -4965,7 +5055,7 @@
       ]
     },
     {
-      "name": "cave_sfx_whoosh_14",
+      "name": "cave_sfx_bubble_02",
       "answers": [
         {
           "source": 127,
@@ -4975,7 +5065,7 @@
       ]
     },
     {
-      "name": "skill_absorb",
+      "name": "sfx_bubble_03",
       "answers": [
         {
           "source": 128,
@@ -4985,7 +5075,7 @@
       ]
     },
     {
-      "name": "cave_skill_absorb",
+      "name": "cave_sfx_bubble_03",
       "answers": [
         {
           "source": 129,
@@ -4995,7 +5085,7 @@
       ]
     },
     {
-      "name": "snake_attack",
+      "name": "sfx_whoosh_14",
       "answers": [
         {
           "source": 130,
@@ -5005,7 +5095,7 @@
       ]
     },
     {
-      "name": "cave_snake_attack",
+      "name": "cave_sfx_whoosh_14",
       "answers": [
         {
           "source": 131,
@@ -5015,7 +5105,7 @@
       ]
     },
     {
-      "name": "snake_movement",
+      "name": "skill_absorb",
       "answers": [
         {
           "source": 132,
@@ -5025,7 +5115,17 @@
       ]
     },
     {
-      "name": "cave_snake_movement",
+      "name": "cave_skill_absorb",
+      "answers": [
+        {
+          "source": 133,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "snake_attack",
       "answers": [
         {
           "source": 134,
@@ -5035,7 +5135,17 @@
       ]
     },
     {
-      "name": "step_grass_a",
+      "name": "cave_snake_attack",
+      "answers": [
+        {
+          "source": 135,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "snake_movement",
       "answers": [
         {
           "source": 136,
@@ -5045,17 +5155,7 @@
       ]
     },
     {
-      "name": "cave_step_grass_a",
-      "answers": [
-        {
-          "source": 137,
-          "host": "",
-          "surfaces": []
-        }
-      ]
-    },
-    {
-      "name": "step_grass_b",
+      "name": "cave_snake_movement",
       "answers": [
         {
           "source": 138,
@@ -5065,17 +5165,7 @@
       ]
     },
     {
-      "name": "cave_step_grass_b",
-      "answers": [
-        {
-          "source": 139,
-          "host": "",
-          "surfaces": []
-        }
-      ]
-    },
-    {
-      "name": "upgrade_bar_gold",
+      "name": "step_grass_a",
       "answers": [
         {
           "source": 140,
@@ -5085,7 +5175,7 @@
       ]
     },
     {
-      "name": "cave_upgrade_bar_gold",
+      "name": "cave_step_grass_a",
       "answers": [
         {
           "source": 141,
@@ -5095,7 +5185,7 @@
       ]
     },
     {
-      "name": "upgrade_chosen",
+      "name": "step_grass_b",
       "answers": [
         {
           "source": 142,
@@ -5105,7 +5195,7 @@
       ]
     },
     {
-      "name": "cave_upgrade_chosen",
+      "name": "cave_step_grass_b",
       "answers": [
         {
           "source": 143,
@@ -5115,7 +5205,7 @@
       ]
     },
     {
-      "name": "upgrade_glow",
+      "name": "upgrade_bar_gold",
       "answers": [
         {
           "source": 144,
@@ -5125,7 +5215,7 @@
       ]
     },
     {
-      "name": "cave_upgrade_glow",
+      "name": "cave_upgrade_bar_gold",
       "answers": [
         {
           "source": 145,
@@ -5135,7 +5225,7 @@
       ]
     },
     {
-      "name": "upgrade_orb",
+      "name": "upgrade_chosen",
       "answers": [
         {
           "source": 146,
@@ -5145,7 +5235,7 @@
       ]
     },
     {
-      "name": "cave_upgrade_orb",
+      "name": "cave_upgrade_chosen",
       "answers": [
         {
           "source": 147,
@@ -5155,7 +5245,7 @@
       ]
     },
     {
-      "name": "win_1",
+      "name": "upgrade_glow",
       "answers": [
         {
           "source": 148,
@@ -5165,7 +5255,7 @@
       ]
     },
     {
-      "name": "cave_win_1",
+      "name": "cave_upgrade_glow",
       "answers": [
         {
           "source": 149,
@@ -5175,7 +5265,7 @@
       ]
     },
     {
-      "name": "win_2",
+      "name": "upgrade_orb",
       "answers": [
         {
           "source": 150,
@@ -5185,7 +5275,7 @@
       ]
     },
     {
-      "name": "cave_win_2",
+      "name": "cave_upgrade_orb",
       "answers": [
         {
           "source": 151,
@@ -5195,7 +5285,7 @@
       ]
     },
     {
-      "name": "win_3",
+      "name": "win_1",
       "answers": [
         {
           "source": 152,
@@ -5205,10 +5295,50 @@
       ]
     },
     {
-      "name": "cave_win_3",
+      "name": "cave_win_1",
       "answers": [
         {
           "source": 153,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "win_2",
+      "answers": [
+        {
+          "source": 154,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_win_2",
+      "answers": [
+        {
+          "source": 155,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "win_3",
+      "answers": [
+        {
+          "source": 156,
+          "host": "",
+          "surfaces": []
+        }
+      ]
+    },
+    {
+      "name": "cave_win_3",
+      "answers": [
+        {
+          "source": 157,
           "host": "",
           "surfaces": []
         }
@@ -5537,11 +5667,51 @@
       ]
     },
     {
+      "name": "sense_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 121,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "sense_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 121,
+          "slot": 1
+        }
+      ]
+    },
+    {
+      "name": "cave_sense_level",
+      "rest": 0,
+      "bindings": [
+        {
+          "source": 123,
+          "slot": 0
+        }
+      ]
+    },
+    {
+      "name": "cave_sense_pitch",
+      "rest": 1,
+      "bindings": [
+        {
+          "source": 123,
+          "slot": 1
+        }
+      ]
+    },
+    {
       "name": "snake_movement_level",
       "rest": 0,
       "bindings": [
         {
-          "source": 133,
+          "source": 137,
           "slot": 0
         }
       ]
@@ -5551,7 +5721,7 @@
       "rest": 1,
       "bindings": [
         {
-          "source": 133,
+          "source": 137,
           "slot": 1
         }
       ]
@@ -5561,7 +5731,7 @@
       "rest": 0,
       "bindings": [
         {
-          "source": 135,
+          "source": 139,
           "slot": 0
         }
       ]
@@ -5571,7 +5741,7 @@
       "rest": 1,
       "bindings": [
         {
-          "source": 135,
+          "source": 139,
           "slot": 1
         }
       ]
@@ -6089,6 +6259,20 @@
       "frames": 105740,
       "gainDb": -2.02,
       "sha256": "d7beea4908ccd19c1d493bc3bb182c1d5d77875da9774cc2a112fe3e1f715331"
+    },
+    {
+      "file": "sense_e1a15064_7b78ac.mp3",
+      "channels": 1,
+      "frames": 240000,
+      "gainDb": 14.68,
+      "sha256": "86a46384e58527f2968a64651771287d369ed8928401b80b7d8f8e605a106c43"
+    },
+    {
+      "file": "sense_e1a15064_7b78ac.mp3",
+      "channels": 2,
+      "frames": 240000,
+      "gainDb": 11.06,
+      "sha256": "254180748a934ee13401fedbc5dff7402ecc8c76df20a31962152ded2cdac4b3"
     },
     {
       "file": "sfx_bubble_01_39ce6d.wav",

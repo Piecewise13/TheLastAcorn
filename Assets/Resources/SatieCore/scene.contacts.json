@@ -524,6 +524,16 @@
       "keys": []
     },
     {
+      "name": "sense",
+      "surfaces": [],
+      "keys": []
+    },
+    {
+      "name": "cave_sense",
+      "surfaces": [],
+      "keys": []
+    },
+    {
       "name": "sfx_bubble_01",
       "surfaces": [],
       "keys": []
@@ -842,6 +852,26 @@
     },
     {
       "name": "cave_glide_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "sense_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "sense_pitch",
+      "hasInitial": true,
+      "initial": 1
+    },
+    {
+      "name": "cave_sense_level",
+      "hasInitial": true,
+      "initial": 0
+    },
+    {
+      "name": "cave_sense_pitch",
       "hasInitial": true,
       "initial": 1
     },
