@@ -13,8 +13,12 @@ Do not edit it: the command replaces it when a newer version exists.
 - `Runtime/`: `SatieCoreBehaviour` (the component), `SatieCore` (the calls a game makes) and
   `SatiePhysics` with `SatieBody` (Unity's physics behind the sound).
 - `Editor/`: the mixer, under Window > Satie > Mixer.
-- `Plugins/`: the native library for Windows x64, macOS, Linux x64 and Android arm64.
-  Other build targets (iOS, WebGL, consoles) have no library yet and stay silent.
+- `Plugins/`: the native library for Windows x64, macOS, Linux x64 and Android arm64, and
+  `Plugins/WebGL` (the core's source and a small audio bridge, compiled into a WebGL player).
+  Other build targets (iOS, consoles) have no library yet and stay silent.
+
+In a WebGL build the sound starts at the player's first click or key (a browser rule), and the
+core's stereo mix goes to the page's audio, not through Unity's AudioSources.
 
 ## How it starts
 

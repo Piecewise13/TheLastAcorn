@@ -60,7 +60,8 @@ namespace Satie.Core
 
     public static class SatieNative
     {
-#if UNITY_IOS && !UNITY_EDITOR
+// iOS and WebGL link the core into the player itself.
+#if (UNITY_IOS || UNITY_WEBGL) && !UNITY_EDITOR
         const string Library = "__Internal";
 #else
         const string Library = "satie_core";
@@ -73,6 +74,7 @@ namespace Satie.Core
 
         [DllImport(Library)] public static extern uint satie_abi_version();
         [DllImport(Library)] public static extern IntPtr satie_create(byte[] bundle, UIntPtr size, uint outputSampleRate, uint maxVoices, out int result);
+        [DllImport(Library)] public static extern IntPtr satie_create(IntPtr bundle, UIntPtr size, uint outputSampleRate, uint maxVoices, out int result);
         [DllImport(Library)] public static extern void satie_destroy(IntPtr runtime);
         [DllImport(Library)] public static extern uint satie_source_count(IntPtr runtime);
         [DllImport(Library)] public static extern uint satie_latency_frames(IntPtr runtime);
@@ -165,7 +167,7 @@ namespace Satie.Core
     public sealed class SatieSession : IDisposable
     {
         IntPtr runtime;
-        readonly SatieManifest manifest;
+        SatieManifest manifest;
         readonly Dictionary<string, SatieEventEntry> events = new Dictionary<string, SatieEventEntry>();
         readonly Dictionary<string, SatieSignalEntry> signals = new Dictionary<string, SatieSignalEntry>();
         readonly Dictionary<string, SatieHostEntry> hosts = new Dictionary<string, SatieHostEntry>();
@@ -199,6 +201,21 @@ namespace Satie.Core
         public SatieSession(byte[] bundle, SatieManifest manifest, int outputRate, int maxVoices = 64)
         {
             if (bundle == null || manifest == null) throw new ArgumentNullException();
+            GCHandle pin = GCHandle.Alloc(bundle, GCHandleType.Pinned);
+            try { Open(pin.AddrOfPinnedObject(), bundle.Length, manifest, outputRate, maxVoices); }
+            finally { pin.Free(); }
+        }
+
+        /// The same from memory the host already holds (Unity: TextAsset.GetData), so a large bundle is
+        /// not copied into a managed array first. The core copies what it keeps; the memory can go after.
+        public SatieSession(IntPtr bundle, int size, SatieManifest manifest, int outputRate, int maxVoices = 64)
+        {
+            if (bundle == IntPtr.Zero || size <= 0 || manifest == null) throw new ArgumentNullException();
+            Open(bundle, size, manifest, outputRate, maxVoices);
+        }
+
+        void Open(IntPtr bundle, int size, SatieManifest manifest, int outputRate, int maxVoices)
+        {
             if (manifest.schema != "satie.portable.bundle/2" || manifest.profile != "satie.portable.scene/2" || manifest.abi != 2)
                 throw new InvalidOperationException("Satie: not a scene-profile manifest (" + manifest.schema + ", " + manifest.profile + ")");
             uint abi = SatieNative.satie_abi_version();
@@ -206,10 +223,10 @@ namespace Satie.Core
             Abi = (int)abi;
             CanMonitor = abi >= 4;
             // The manifest's indices are only meaningful for the exact bundle it was written with.
-            if (!string.Equals(Sha256(bundle), manifest.bundleSha256, StringComparison.OrdinalIgnoreCase))
+            if (!string.Equals(Sha256(bundle, size), manifest.bundleSha256, StringComparison.OrdinalIgnoreCase))
                 throw new InvalidOperationException("Satie: the bundle does not match its manifest (hash differs)");
             int result;
-            runtime = SatieNative.satie_create(bundle, (UIntPtr)bundle.Length, (uint)outputRate, (uint)maxVoices, out result);
+            runtime = SatieNative.satie_create(bundle, (UIntPtr)(uint)size, (uint)outputRate, (uint)maxVoices, out result);
             if (runtime == IntPtr.Zero) throw new InvalidOperationException("Satie: the core refused the bundle (result " + result + ")");
             if (SatieNative.satie_source_count(runtime) != manifest.sources.Length)
             {
@@ -266,12 +283,20 @@ namespace Satie.Core
             list.Add(new SatieBinding { source = e.source, slot = slot });
         }
 
-        static string Sha256(byte[] bytes)
+        static string Sha256(IntPtr data, int size)
         {
             using (SHA256 sha = SHA256.Create())
             {
+                byte[] piece = new byte[65536];
+                for (int at = 0; at < size; at += piece.Length)
+                {
+                    int count = Math.Min(piece.Length, size - at);
+                    Marshal.Copy(IntPtr.Add(data, at), piece, 0, count);
+                    sha.TransformBlock(piece, 0, count, null, 0);
+                }
+                sha.TransformFinalBlock(piece, 0, 0);
                 StringBuilder hex = new StringBuilder(64);
-                foreach (byte b in sha.ComputeHash(bytes)) hex.Append(b.ToString("x2"));
+                foreach (byte b in sha.Hash) hex.Append(b.ToString("x2"));
                 return hex.ToString();
             }
         }
@@ -483,7 +508,7 @@ namespace Satie.Core
         public bool Render(float[] stereo, int frames)
         {
             if (runtime == IntPtr.Zero || stereo == null || frames <= 0 || stereo.Length < frames * 2) return false;
-            if (frames <= 4096 && stereo.Length == frames * 2)
+            if (frames <= 4096)
             {
                 if (SatieNative.satie_render(runtime, stereo, (uint)frames) != 0) return false;
                 Interlocked.Add(ref rendered, frames);

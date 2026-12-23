@@ -4,6 +4,7 @@
 // the core, and reports where things are. See README.md next to it.
 using System;
 using System.Collections.Generic;
+using System.Runtime.InteropServices;
 using UnityEngine;
 
 namespace Satie.Core
@@ -78,6 +79,8 @@ namespace Satie.Core
         public int maxVoices = 64;
         [Tooltip("Who gives each sound its direction. Set before the scene loads.")]
         public SatieOutput output = SatieOutput.EngineSpatializer;
+        [Tooltip("WebGL only: seconds of sound rendered ahead of the browser's audio clock. Less is a quicker response, more survives a slow frame.")]
+        [Range(0.04f, 0.3f)] public float webLead = 0.1f;
 
         public SatieSession Session { get; private set; }
         readonly Dictionary<string, Transform> bound = new Dictionary<string, Transform>();
@@ -134,14 +137,22 @@ namespace Satie.Core
             if (bytes == null || json == null) { Debug.LogError("Satie: no compiled scene (scene.satp.bytes and scene.manifest.json)"); return; }
             try
             {
-                Session = new SatieSession(bytes.bytes, JsonUtility.FromJson<SatieManifest>(json.text), AudioSettings.outputSampleRate, maxVoices);
+                Session = Open(bytes, JsonUtility.FromJson<SatieManifest>(json.text));
             }
             catch (Exception e) { Debug.LogError(e.Message); return; }
+            // The core keeps its own copy of the sounds, so the asset's can go. A bundle is large (tens
+            // of megabytes), and a browser tab never gives back memory it once grew to.
+            if (bundle == null) Resources.UnloadAsset(bytes);
             foreach (string line in Session.Manifest.notRendered) Debug.Log("Satie, not rendered in this profile: " + line);
             // A synth voice the core does not synthesize plays its rendered take; say which and why, once.
             foreach (string line in Session.SynthNotes) Debug.LogWarning("Satie: " + line);
             SizeMixer(null);
             BindByName();
+#if UNITY_WEBGL && !UNITY_EDITOR
+            // The browser: the core's stereo mix goes to the page's audio clock (PumpWeb). Unity runs no
+            // audio callback there, so there is no AudioSource to play and no engine spatializer.
+            if (webRate <= 0) { Debug.LogError("Satie: this browser has no Web Audio, so the scene is silent."); return; }
+#else
             if (output == SatieOutput.EngineSpatializer && Session.EnableObjects()) BuildVoiceSources();
             // OnAudioFilterRead runs only while the source plays: give it a silent loop to play.
             AudioSource source = GetComponent<AudioSource>();
@@ -149,9 +160,91 @@ namespace Satie.Core
             source.loop = true;
             source.spatialBlend = 0f;
             source.Play();
+#endif
             live = true;
             Loads++;
             if (Loaded != null) Loaded();
+        }
+
+        // The rate the core renders at: the engine's, or in a browser the page's audio context's.
+        int OutputRate()
+        {
+#if UNITY_WEBGL && !UNITY_EDITOR
+            if (webRate == 0) webRate = SatieWebAudio_Open();
+            return webRate > 0 ? webRate : 48000;
+#else
+            return AudioSettings.outputSampleRate;
+#endif
+        }
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+        [DllImport("__Internal")] static extern int SatieWebAudio_Open();
+        [DllImport("__Internal")] static extern double SatieWebAudio_Time();
+        [DllImport("__Internal")] static extern void SatieWebAudio_Push(float[] stereo, int frames, double when);
+        [DllImport("__Internal")] static extern void SatieWebAudio_Close();
+
+        int webRate;
+        double webStart;      // the audio clock time of the first frame scheduled since the last start
+        long webScheduled;    // frames scheduled since then
+        bool webRunning;
+        float webLeadNow;
+        readonly float[] webBlock = new float[4096 * 2];
+
+        // Once a frame, after the game has said what happened in it: render up to `webLead` seconds
+        // past the browser's audio clock and schedule each piece at the sample it starts on.
+        void LateUpdate()
+        {
+            SatieSession session = Session;
+            if (!live || session == null || webRate <= 0) return;
+            double now = SatieWebAudio_Time();
+            if (now < 0)
+            {
+                // The page cannot sound (no input so far, or it is hidden). The core's clock keeps
+                // running and the sound is thrown away, so what was fired meanwhile does not all
+                // start at the first click or when the page is seen again.
+                int idle = Math.Min(2 * webRate, Math.Max(1, (int)(Time.unscaledDeltaTime * webRate)));
+                while (idle > 0)
+                {
+                    int frames = Math.Min(4096, idle);
+                    if (!session.Render(webBlock, frames)) break;
+                    idle -= frames;
+                }
+                webRunning = false;
+                return;
+            }
+            double until = webStart + (double)webScheduled / webRate;
+            if (!webRunning || until < now + 0.005)
+            {
+                // The start, or a frame that took longer than the lead (heard as a gap): begin again
+                // just ahead of the clock, and keep more in hand for a while.
+                webLeadNow = webRunning ? Math.Min(0.3f, Math.Max(webLead, webLeadNow) * 1.5f) : webLead;
+                webStart = now + 0.02;
+                webScheduled = 0;
+                until = webStart;
+                webRunning = true;
+            }
+            else webLeadNow = Math.Max(webLead, webLeadNow - 0.01f * Time.unscaledDeltaTime);
+            int want = Math.Min(webRate / 2, (int)((now + webLeadNow - until) * webRate));
+            if (want < 128) return;
+            while (want > 0)
+            {
+                int frames = Math.Min(4096, want);
+                if (!session.Render(webBlock, frames)) break;
+                if (masterGain != 1f) for (int i = 0; i < frames * 2; i++) webBlock[i] *= masterGain;
+                SatieWebAudio_Push(webBlock, frames, webStart + (double)webScheduled / webRate);
+                webScheduled += frames;
+                want -= frames;
+            }
+            Publish(session);
+        }
+#endif
+
+        /// The session read straight from the asset's own memory: no second copy in a managed array.
+        unsafe SatieSession Open(TextAsset asset, SatieManifest manifest)
+        {
+            Unity.Collections.NativeArray<byte> data = asset.GetData<byte>();
+            IntPtr at = (IntPtr)Unity.Collections.LowLevel.Unsafe.NativeArrayUnsafeUtility.GetUnsafeReadOnlyPtr(data);
+            return new SatieSession(at, data.Length, manifest, OutputRate(), maxVoices);
         }
 
         /// Swap in a newly compiled scene while playing (the same pair of files Awake reads). Signals,
@@ -160,7 +253,7 @@ namespace Satie.Core
         {
             if (Session == null || bytes == null || json == null) return false;
             SatieSession next;
-            try { next = new SatieSession(bytes, JsonUtility.FromJson<SatieManifest>(json), AudioSettings.outputSampleRate, maxVoices); }
+            try { next = new SatieSession(bytes, JsonUtility.FromJson<SatieManifest>(json), OutputRate(), maxVoices); }
             catch (Exception e) { Debug.LogError("Satie: reload refused. " + e.Message); return false; }
             foreach (string line in next.SynthNotes) Debug.LogWarning("Satie: " + line);
             bool objects = voiceNodes.Length > 0;
@@ -280,6 +373,9 @@ namespace Satie.Core
         void OnDestroy()
         {
             live = false;
+#if UNITY_WEBGL && !UNITY_EDITOR
+            if (webRate > 0 && Instance == this) SatieWebAudio_Close();
+#endif
             AudioSource source = GetComponent<AudioSource>();
             if (source != null) source.Stop();
             if (Session != null) { Session.Dispose(); Session = null; }

@@ -215,8 +215,13 @@ Taste rules we settled on by ear (please keep them, or change them on purpose):
 - **Reverb outdoors.** Satie sends any placed sound with no room to the first room in
   the scene. That is why every outdoor sound carries a "no reverb" line. If you add a
   second room, keep this in mind.
-- **Platforms.** Satie's Unity package has native libraries for macOS, Windows x64,
-  Linux x64 and Android arm64. On WebGL or iOS the game is silent for now.
+- **Platforms.** Satie's Unity package plays on macOS, Windows x64, Linux x64,
+  Android arm64 and WebGL (browsers, since package 0.1.2). On iOS the game is silent
+  for now.
+- **WebGL.** In a browser the sound starts at the player's first click or key (a
+  browser rule). The sound bundle is about 130 MB, so the page takes a while to load
+  and uses about 400 MB of memory; fine on a computer, heavy for a phone. A long
+  freeze (a level loading) can be heard as a short gap.
 - **Silent game after a pull?** Run `git lfs pull`.
 
 ## 11. Looking and listening while the game runs
